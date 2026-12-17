@@ -3,15 +3,15 @@
  "filter": {
   "summary": {
    "real": {
-    "flags": 17,
-    "kept": 11
+    "flags": 16,
+    "kept": 15
    },
    "legit": {
     "flags": 14,
-    "kept": 7
+    "kept": 9
    },
    "rule_gap": {
-    "flags": 10,
+    "flags": 11,
     "kept": 4
    }
   },
@@ -24,11 +24,11 @@
     "en": "90",
     "deWords": "n den 20 Fällen, auf die 2016 fast 90 Prozent unserer Rückstel",
     "enWords": "f the 20 cases which accounted for 90 percent of our provision",
-    "deRead": "(no precision word) 90 %",
+    "deRead": "almost 90 %",
     "enRead": "(no precision word) 90 %",
     "label": "real",
-    "verdict": "same",
-    "why": "no change"
+    "verdict": "different",
+    "why": "precision word added"
    },
    {
     "sp": "dev",
@@ -39,10 +39,10 @@
     "deWords": "r unser globales Netzwerk, sind in 60 Ländern vertreten – und ",
     "enWords": "network, we’re represented in some 60 countries – and we don’t",
     "deRead": "(no precision word) 60",
-    "enRead": "(no precision word) 60",
+    "enRead": "around 60",
     "label": "real",
     "verdict": "different",
-    "why": "added 'some'"
+    "why": "added precision word"
    },
    {
     "sp": "dev",
@@ -52,11 +52,11 @@
     "en": "21",
     "deWords": "ergangenes Jahr insgesamt mehr als 21 Milliarden Euro an verlä",
     "enWords": "le businesses together contributed 21 billion euros in relativ",
-    "deRead": "(no precision word) 21 EUR",
+    "deRead": "more than 21 EUR",
     "enRead": "(no precision word) 21 EUR",
     "label": "real",
-    "verdict": "same",
-    "why": "billion scale unchanged"
+    "verdict": "different",
+    "why": "precision word added"
    },
    {
     "sp": "dev",
@@ -94,11 +94,11 @@
     "en": "20",
     "deWords": "n Staaten sind es dagegen mehr als drei von fünf US-Dollar. Und ",
     "enWords": " last 25 years: in Europe not even 20 percent of corporate fun",
-    "deRead": "(no precision word) drei",
+    "deRead": "more than drei",
     "enRead": "(no precision word) 20 %",
     "label": "legit",
     "verdict": "different",
-    "why": "unit and value changed"
+    "why": "precision word added"
    },
    {
     "sp": "dev",
@@ -109,7 +109,7 @@
     "deWords": " sind es dagegen mehr als drei von fünf US-Dollar. Und auch der ",
     "enWords": "rast, this proportion is more than 60 percent. And each time w",
     "deRead": "(no precision word) fünf USD",
-    "enRead": "(no precision word) 60 %",
+    "enRead": "more than 60 %",
     "label": "legit",
     "verdict": "different",
     "why": "unit and value changed"
@@ -150,11 +150,11 @@
     "en": "17",
     "deWords": "Deutsche Bank verlassen. Nach rund 17 Jahren in unserem Haus u",
     "enWords": "y, will leave Deutsche Bank. After 17 years in our bank and th",
-    "deRead": "(no precision word) 17",
+    "deRead": "around 17",
     "enRead": "(no precision word) 17",
     "label": "real",
     "verdict": "different",
-    "why": "added precision word 'rund'"
+    "why": "precision word 'rund' missing"
    },
    {
     "sp": "dev",
@@ -165,7 +165,7 @@
     "deWords": "idende und dem Aktienrückkauf über 1 Milliarde Euro, den wir ",
     "enWords": "dend and the share buyback of over one billion euros, which we ",
     "deRead": "(no precision word) 1 EUR",
-    "enRead": "(no precision word) one EUR",
+    "enRead": "more than one EUR",
     "label": "real",
     "verdict": "same",
     "why": "synonym"
@@ -178,11 +178,11 @@
     "en": "270",
     "deWords": " haben unsere Kapitalquote um rund 270 Basispunkte geschmälert.",
     "enWords": "have had a negative impact of over 270 basis points on our CET1",
-    "deRead": "(no precision word) 270 bp",
-    "enRead": "(no precision word) 270 bp",
+    "deRead": "around 270 bp",
+    "enRead": "more than 270 bp",
     "label": "real",
     "verdict": "different",
-    "why": "added 'over'"
+    "why": "rund vs over"
    },
    {
     "sp": "dev",
@@ -193,10 +193,10 @@
     "deWords": "ine Milliarde Euro, verglichen mit 1,4 Milliarden Euro im Vorja",
     "enWords": "1 billion euros, compared to about 1.4 billion euros in 2022. ",
     "deRead": "(no precision word) 1,4 EUR",
-    "enRead": "(no precision word) 1.4 EUR",
+    "enRead": "around 1.4 EUR",
     "label": "real",
-    "verdict": "same",
-    "why": "scale and unit unchanged"
+    "verdict": "different",
+    "why": "added 'about'"
    },
    {
     "sp": "dev",
@@ -221,10 +221,10 @@
     "deWords": "n auf ein verwaltetes Vermögen von 1,6 Billionen Euro kommen, m",
     "enWords": "sets under management of more than 1.6 trillion euros across th",
     "deRead": "(no precision word) 1,6 EUR",
-    "enRead": "(no precision word) 1.6 EUR",
+    "enRead": "more than 1.6 EUR",
     "label": "real",
     "verdict": "different",
-    "why": "added precision word"
+    "why": "added 'more than'"
    },
    {
     "sp": "dev",
@@ -235,10 +235,10 @@
     "deWords": "edem Jahr gesteigert, insgesamt um sieben Milliarden Euro. Seit 2",
     "enWords": "ank in 2019. We have added around seven billion euros in annual ",
     "deRead": "(no precision word) sieben EUR",
-    "enRead": "(no precision word) seven EUR",
+    "enRead": "around seven EUR",
     "label": "real",
     "verdict": "different",
-    "why": "added 'around'"
+    "why": "added precision word 'around'"
    },
    {
     "sp": "dev",
@@ -249,10 +249,10 @@
     "deWords": "nd übertraf erstmals die Marke von einer Billion Euro – auch dank",
     "enWords": "Assets under management rose above 1 trillion euros for the f",
     "deRead": "(no precision word) einer EUR",
-    "enRead": "(no precision word) 1 EUR",
+    "enRead": "more than 1 EUR",
     "label": "legit",
     "verdict": "different",
-    "why": "Billion vs trillion"
+    "why": "Billion -> Trillion"
    },
    {
     "sp": "dev",
@@ -276,11 +276,11 @@
     "en": null,
     "deWords": "e Eigenkapitalrendite von mehr als zehn Prozent zu erreichen – i",
     "enWords": null,
-    "deRead": "(no precision word) zehn %",
+    "deRead": "more than zehn %",
     "enRead": null,
     "label": "legit",
     "verdict": "same",
-    "why": "synonym"
+    "why": "matching phrase"
    },
    {
     "sp": "dev",
@@ -318,11 +318,11 @@
     "en": "10",
     "deWords": "-Ertrag-Relation und Renditen über 10 Prozent in jedem Geschäf",
     "enWords": " an RoTE above our Group target of 10 percent; all four have m",
-    "deRead": "(no precision word) 10 %",
+    "deRead": "more than 10 %",
     "enRead": "(no precision word) 10 %",
     "label": "legit",
-    "verdict": "same",
-    "why": "no change"
+    "verdict": "different",
+    "why": "precision word added"
    },
    {
     "sp": "dev",
@@ -332,11 +332,11 @@
     "en": "13",
     "deWords": "genau, was wir tun müssen, um über 13 Prozent zu kommen. Wir m",
     "enWords": "actly what we have to do to exceed 13 percent. We must continu",
-    "deRead": "(no precision word) 13 %",
+    "deRead": "more than 13 %",
     "enRead": "(no precision word) 13 %",
     "label": "legit",
-    "verdict": "same",
-    "why": "exceed equals über"
+    "verdict": "different",
+    "why": "precision word added"
    },
    {
     "sp": "dev",
@@ -347,10 +347,10 @@
     "deWords": "n Jahren haben wir ihn bereits auf 40 Prozent verdoppelt, wir ",
     "enWords": "ready doubled this share to around 40 percent, but our goal is",
     "deRead": "(no precision word) 40 %",
-    "enRead": "(no precision word) 40 %",
+    "enRead": "around 40 %",
     "label": "real",
     "verdict": "different",
-    "why": "added 'around'"
+    "why": "added precision word"
    },
    {
     "sp": "holdout",
@@ -361,10 +361,10 @@
     "deWords": null,
     "enWords": "s time and again during its almost 150-year existence. And it h",
     "deRead": null,
-    "enRead": "(no precision word) 150",
+    "enRead": "almost 150",
     "label": "legit",
     "verdict": "different",
-    "why": "added precision word"
+    "why": "added 'almost'"
    },
    {
     "sp": "holdout",
@@ -444,11 +444,11 @@
     "en": "10",
     "deWords": "es hat er sich dann auf knapp über 10 Euro erholt – bis die Co",
     "enWords": "ed to a level a little higher than 10 euros – until the corona",
-    "deRead": "(no precision word) 10 EUR",
+    "deRead": "more than 10 EUR",
     "enRead": "(no precision word) 10 EUR",
     "label": "rule_gap",
     "verdict": "different",
-    "why": "added precision word"
+    "why": "precision word added"
    },
    {
     "sp": "holdout",
@@ -458,8 +458,8 @@
     "en": "240",
     "deWords": "mit 12,8 Prozent zum 31. März rund 2,4 Prozentpunkte über der r",
     "enWords": "l ratio, as at March 31, was about 240 basis points higher than",
-    "deRead": "(no precision word) 2,4 pp",
-    "enRead": "(no precision word) 240 bp",
+    "deRead": "around 2,4 pp",
+    "enRead": "around 240 bp",
     "label": "rule_gap",
     "verdict": "different",
     "why": "unit changed"
@@ -473,10 +473,10 @@
     "deWords": "rträge ohne Sondereffekte sogar um 17 Prozent gestiegen. Mit ",
     "enWords": "ing specific items of no less than 17 percent. Given all that",
     "deRead": "(no precision word) 17 %",
-    "enRead": "(no precision word) 17 %",
+    "enRead": "less than 17 %",
     "label": "rule_gap",
     "verdict": "different",
-    "why": "added 'no less than'"
+    "why": "precision word added"
    },
    {
     "sp": "holdout",
@@ -487,10 +487,10 @@
     "deWords": " wir vergangenes Jahr Kredite über 40 Milliarden Euro an Unter",
     "enWords": "mic progress - so we granted about 40 billion euros in busines",
     "deRead": "(no precision word) 40 EUR",
-    "enRead": "(no precision word) 40 EUR",
+    "enRead": "around 40 EUR",
     "label": "real",
     "verdict": "different",
-    "why": "added 'about'"
+    "why": "added precision word"
    },
    {
     "sp": "holdout",
@@ -515,10 +515,10 @@
     "deWords": null,
     "enWords": "his means annual costs were nearly 4.5 billion euros lower than",
     "deRead": null,
-    "enRead": "(no precision word) 4.5 EUR",
+    "enRead": "almost 4.5 EUR",
     "label": "rule_gap",
     "verdict": "same",
-    "why": "paraphrased"
+    "why": "nearly equals fast viereinhalb"
    },
    {
     "sp": "holdout",
@@ -529,10 +529,10 @@
     "deWords": "fstufung des Ratings gesetzt. Alle drei Agenturen haben dabei au",
     "enWords": "al instruments issue was more than four times oversubscribed whi",
     "deRead": "(no precision word) drei",
-    "enRead": "(no precision word) four",
+    "enRead": "more than four",
     "label": "rule_gap",
     "verdict": "different",
-    "why": "figure not present"
+    "why": "precision word added"
    },
    {
     "sp": "holdout",
@@ -556,11 +556,11 @@
     "en": "100",
     "deWords": "arten wir Jahr für Jahr mindestens 100 Milliarden Euro zusätzli",
     "enWords": "pect to add at least an additional 100 billion euros every year",
-    "deRead": "(no precision word) 100 EUR",
+    "deRead": "at least 100 EUR",
     "enRead": "(no precision word) 100 EUR",
-    "label": "real",
+    "label": "rule_gap",
     "verdict": "same",
-    "why": "synonym"
+    "why": "precision word 'mindestens' translated to 'at least'"
    },
    {
     "sp": "holdout",
@@ -570,11 +570,11 @@
     "en": "300",
     "deWords": "auf ein Gesamtvolumen von mehr als 300 Milliarden Euro. Gleichz",
     "enWords": "of 2024, we are now at a volume of 300 billion euros since the ",
-    "deRead": "(no precision word) 300 EUR",
+    "deRead": "more than 300 EUR",
     "enRead": "(no precision word) 300 EUR",
     "label": "real",
-    "verdict": "same",
-    "why": "scale and unit unchanged"
+    "verdict": "different",
+    "why": "precision word 'more than' missing"
    },
    {
     "sp": "holdout",
@@ -585,7 +585,7 @@
     "deWords": " auf kumulierte Ausschüttungen von 5,4 Milliarden Euro. Wie gep",
     "enWords": "mulative distributions of at least 5.4 billion euros since 2022",
     "deRead": "(no precision word) 5,4 EUR",
-    "enRead": "(no precision word) 5.4 EUR",
+    "enRead": "at least 5.4 EUR",
     "label": "real",
     "verdict": "different",
     "why": "added 'at least'"

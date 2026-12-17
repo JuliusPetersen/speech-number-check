@@ -37,6 +37,6 @@ holdout,agm-2021-ceo,missing_in_en,85,,legit,repetition of 85 Prozent dropped
 holdout,agm-2021-ceo,extra_in_en,,4.5,rule_gap,DE number written as a word not parsed
 holdout,agm-2021-ceo,value,drei,four,rule_gap,wrong pairing; EN says three rating agencies
 holdout,agm-2021-ceo,scale,25,25,rule_gap,25 weitere Milliarden: filler between number and scale
-holdout,agm-2022-ceo,qualifier,100,100,real,mindestens 100 Milliarden -> 100 billion
+holdout,agm-2022-ceo,qualifier,100,100,rule_gap,mindestens 100 Milliarden -> at least an additional 100 billion; the rules miss at least before an additional (relabelled 17 Dec 2026 after review)
 holdout,agm-2024-ceo,qualifier,300,300,real,mehr als 300 Milliarden -> 300 billion
 holdout,agm-2025-ceo,qualifier,"5,4",5.4,real,5,4 Milliarden -> at least 5.4 billion

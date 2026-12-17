@@ -13,7 +13,7 @@ I ran it on 20 speech pairs Deutsche Bank published from 2019 to 2026: CEO and S
 - **Two figures differ.** In the English text of the annual media conference of 29 January 2026, assets under management in Asset Management grow by 74 billion euros and net new money is 52 billion. The German text and the Q4 2025 media release say 73 and 51.
 - **A placeholder stayed in.** The German PDF of the 2024 annual media conference says the dividend rises "auf - Cent je Aktie". The English text says 45 cents.
 - **Über is not always more than.** At the 2026 AGM, "Aktienrückkauf über 1 Milliarde Euro" (a buyback of 1 billion) became "share buyback of over one billion euros".
-- **14 changed precision words**, for example "mindestens 100 Milliarden" became "100 billion" and "mehr als 300 Milliarden" became "300 billion".
+- **13 changed precision words.** The English version adds one in 8 cases ("sieben Milliarden" became "around seven billion"), drops one in 4 ("mehr als 300 Milliarden" became "300 billion") and changes one ("rund 270" became "over 270").
 
 ## How well it works
 
@@ -22,10 +22,12 @@ I ran it on 20 speech pairs Deutsche Bank published from 2019 to 2026: CEO and S
 | Seeded errors, one at a time, in the English texts (digit, swapped digits, lost decimal point, billion vs million, precision word, placeholder, year) | 363 of 364 flagged, 349 as important |
 | Same test on 6 pairs held out during development, run once at the end | 122 of 122 flagged |
 | Real texts: figures in the German texts | 1,908 |
-| Places shown for review | 41, of which 17 are real differences, 14 free but correct translations and 10 gaps in the rules |
+| Places shown for review | 41, of which 16 are real differences, 14 free but correct translations and 11 gaps in the rules |
 | Smaller deviations hidden by default (years, days, small unitless numbers) | 157 |
 
-The labels real, free translation and rule gap are mine alone. Nobody else has checked them yet.
+The labels real, free translation and rule gap are mine alone. One of them was wrong at first: I counted "mindestens 100 Milliarden" vs "100 billion" (AGM 2022) as real, but the English says "at least an additional 100 billion" and my rules missed the "at least". A second pass over the labels caught it, and it is now a rule gap. Nobody else has checked the other labels yet.
+
+The seeded errors sit only at figures the parser already reads, so 363 of 364 measures the alignment, not the reading. The rule gaps show part of what the parser misses.
 
 After the first held-out run I switched the PDF text extraction to pypdf's layout mode, because the older PDFs split words ("Milliard en", "2 019"). The frozen first run is kept in `results/holdout_flags_run1_frozen.json` and `results/seeded_holdout_run1_frozen.json`. The numbers above come from the final version.
 
@@ -35,12 +37,12 @@ I gave each of the 41 places, with both paragraphs, to a model and asked whether
 
 | Variant | Places left | Real ones among them | Real ones dropped |
 |---|---|---|---|
-| Rules only | 41 | 17 | 0 |
-| Llama 3.3 70B, prompt names only the figures | 19 | 3 | 14 |
-| Llama 3.3 70B, prompt quotes the wording | 22 | 11 | 6 |
-| gpt-oss-120b, prompt quotes the wording | 21 | 15 | 2 |
+| Rules only | 41 | 16 | 0 |
+| Llama 3.3 70B, prompt names only the figures | 19 | 3 | 13 |
+| Llama 3.3 70B, prompt quotes the wording | 28 | 15 | 1 |
+| gpt-oss-120b, prompt quotes the wording | 20 | 15 | 1 |
 
-The better model halves the list but drops two real differences. For "mindestens 100 Milliarden" it claimed the English text also says "at least". Without the rules, given two matching paragraphs and asked for every difference, Llama 3.3 70B found 39 of 40 seeded errors but reported differences in 5 of 20 clean paragraphs. My conclusion: a model may sort and explain the list, but it should not delete anything from it.
+With the exact wording both models keep 15 of the 16 real differences, and gpt-oss-120b halves the list. Both drop the same case, "Aktienrückkauf über 1 Milliarde" vs "over one billion": they read "über" as "more than", just like the English version does. The first run of the wording prompts had a bug in my script that told the model "no precision word" for every figure. The numbers above come from the fixed run. Without the rules, given two matching paragraphs and asked for every difference, Llama 3.3 70B found 39 of 40 seeded errors but reported differences in 5 of 20 clean paragraphs. My conclusion: a model may sort and explain the list, but it should not delete anything from it.
 
 ## How it works
 

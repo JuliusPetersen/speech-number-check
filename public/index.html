@@ -20,6 +20,7 @@
   <div class="wrap">
     <h1>Zahlen-Check für Vorstandsreden</h1>
     <p class="lead">Vorstandsreden erscheinen auf Deutsch und auf Englisch. Dieses Werkzeug vergleicht jede Zahl in beiden Fassungen und zeigt die Stellen, an denen sie nicht dasselbe sagen.</p>
+    <p class="byline">Eine Arbeitsprobe von Julius Petersen, Dezember 2026. Unabhängig von der Deutschen Bank.</p>
 
     <figure class="sheets" aria-labelledby="hero-caption">
       <div class="sheet" lang="de">
@@ -36,7 +37,7 @@
       </div>
       <figcaption id="hero-caption">
         <p class="proof-note">73 oder 74? 51 oder 52?</p>
-        <p>Rede zur Jahresmedienkonferenz der Deutschen Bank am 29. Januar 2026, Teil Asset Management. Die Ergebnismitteilung vom selben Tag nennt 73 und 51 Milliarden Euro. Die englische Fassung nennt am 17. Dezember 2026 noch 74 und 52.
+        <p>Ein Beispiel aus der Rede zur Jahresmedienkonferenz der Deutschen Bank am 29. Januar 2026, Teil Asset Management. Die Ergebnismitteilung vom selben Tag nennt 73 und 51 Milliarden Euro.
         <a href="https://www.db.com/files/images/2026/01-JAN/q4/Jahresmedienkonferenz-2026-Rede-Sewing-von-Moltke.pdf">Deutsche Fassung</a>,
         <a href="https://www.db.com/files/images/2026/01-JAN/q4/Annual-Media-Conference-2026-Speech-Sewing-von-Moltke.pdf">englische Fassung</a>,
         <a href="https://investor-relations.db.com/files/documents/quarterly-results/2025/Q4-2025-Media-Release.pdf">Ergebnismitteilung</a>.</p>
@@ -101,7 +102,7 @@
       <a href="https://agm.db.com/files/documents/2026/AGM-2026-Speech-Sewing.pdf">englische Fassung</a>.</p>
 
       <h3>Kleine Wörter, andere Aussage</h3>
-      <p>Die meisten Unterschiede stecken in Genauigkeitswörtern. Wenn aus mehr als 300 Milliarden auf Englisch <span lang="en">300 billion</span> werden, sagen die Fassungen nicht mehr dasselbe. Welche stimmt, weiß nur das Team, das die Rede geschrieben hat.</p>
+      <p>13 der 16 echten Unterschiede stecken in Genauigkeitswörtern. Meist fügt die englische Fassung eines hinzu, in 8 Fällen. In 4 Fällen fehlt es. Wenn aus mehr als 300 Milliarden auf Englisch <span lang="en">300 billion</span> werden, sagen die Fassungen nicht mehr dasselbe. Welche stimmt, weiß nur das Team, das die Rede geschrieben hat.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Geänderte Genauigkeitswörter, Auswahl">
         <table>
           <caption>Geänderte Genauigkeitswörter, Auswahl</caption>
@@ -109,7 +110,6 @@
           <tbody>
             <tr><td>Hauptversammlung 2019</td><td lang="de">fast 90 Prozent</td><td lang="en">90 percent</td></tr>
             <tr><td>Hauptversammlung 2019</td><td lang="de">mehr als 21 Milliarden Euro</td><td lang="en">21 billion euros</td></tr>
-            <tr><td>Hauptversammlung 2022</td><td lang="de">mindestens 100 Milliarden Euro</td><td lang="en">an additional 100 billion euros</td></tr>
             <tr><td>Hauptversammlung 2024</td><td lang="de">mehr als 300 Milliarden Euro</td><td lang="en">300 billion euros</td></tr>
             <tr><td>Hauptversammlung 2025</td><td lang="de">5,4 Milliarden Euro</td><td lang="en">at least 5.4 billion euros</td></tr>
             <tr><td>Jahresmedienkonferenz 2023</td><td lang="de">rund 270 Basispunkte</td><td lang="en">over 270 basis points</td></tr>
@@ -145,7 +145,7 @@
       </div>
 
       <h3>Echte Texte</h3>
-      <p>In den 20 Redenpaaren stehen 1.908 Zahlen im deutschen Text. Der Check zeigt davon 41 Stellen zum Prüfen. 17 davon sind echte Unterschiede zwischen den Fassungen, darunter die zwei falschen Zahlen und der Platzhalter. 14 sind freie, aber richtige Übersetzungen, etwa drei von fünf Dollar als <span lang="en">more than 60 percent</span>. 10 gehen auf Lücken der Regeln zurück, zum Beispiel ausgeschriebene Zahlen wie viereinhalb. Dazu kommen 157 kleine Abweichungen, die standardmäßig verborgen sind.</p>
+      <p>In den 20 Redenpaaren stehen 1.908 Zahlen im deutschen Text. Der Check zeigt davon 41 Stellen zum Prüfen. 16 davon sind echte Unterschiede zwischen den Fassungen, darunter die zwei abweichenden Zahlen und der Platzhalter. 14 sind freie, aber richtige Übersetzungen, etwa drei von fünf Dollar als <span lang="en">more than 60 percent</span>. 11 gehen auf Lücken der Regeln zurück, zum Beispiel ausgeschriebene Zahlen wie viereinhalb. Dazu kommen 157 kleine Abweichungen, die standardmäßig verborgen sind.</p>
 
       <h3>Ein Sprachmodell als zweiter Schritt</h3>
       <p>Ich habe getestet, ob ein Sprachmodell die Liste kürzen kann. Es bekam jede der 41 Stellen mit beiden Absätzen und sollte sagen, ob die Fassungen dasselbe sagen.</p>
@@ -154,14 +154,15 @@
           <caption>Was nach dem Filter übrig bleibt</caption>
           <thead><tr><th scope="col">Variante</th><th scope="col">Stellen</th><th scope="col">Davon echt</th><th scope="col">Echte verworfen</th></tr></thead>
           <tbody>
-            <tr><td>Nur Regeln</td><td>41</td><td>17</td><td>0</td></tr>
-            <tr><td>Llama 3.3 70B, nur die Zahlen genannt</td><td>19</td><td>3</td><td>14</td></tr>
-            <tr><td>Llama 3.3 70B, mit Wortlaut</td><td>22</td><td>11</td><td>6</td></tr>
-            <tr><td>gpt-oss-120b, mit Wortlaut</td><td>21</td><td>15</td><td>2</td></tr>
+            <tr><td>Nur Regeln</td><td>41</td><td>16</td><td>0</td></tr>
+            <tr><td>Llama 3.3 70B, nur die Zahlen genannt</td><td>19</td><td>3</td><td>13</td></tr>
+            <tr><td>Llama 3.3 70B, mit Wortlaut</td><td>28</td><td>15</td><td>1</td></tr>
+            <tr><td>gpt-oss-120b, mit Wortlaut</td><td>20</td><td>15</td><td>1</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Das bessere Modell halbiert die Liste, verwirft aber zwei echte Unterschiede. Eines davon ist mindestens 100 Milliarden, das auf Englisch nur noch <span lang="en">100 billion</span> heißt. Das Modell behauptete, beide Fassungen sagten <span lang="en">at least</span>. Ohne die Regeln, also mit zwei Absätzen und der Frage nach allen Abweichungen, fand Llama 3.3 70B 39 von 40 eingebauten Fehlern. In 5 von 20 fehlerfreien Absätzen meldete es trotzdem Abweichungen. Mein Schluss ist, dass das Modell die Liste sortieren und erklären darf, aber nichts löschen sollte.</p>
+      <p>Mit dem genauen Wortlaut behalten beide Modelle 15 der 16 echten Unterschiede, gpt-oss-120b halbiert dabei die Liste. Beide verwerfen denselben Fall, den Aktienrückkauf über 1 Milliarde. Sie lesen über als mehr als, also genau so, wie es die englische Fassung tut. Ohne die Regeln, also mit zwei Absätzen und der Frage nach allen Abweichungen, fand Llama 3.3 70B 39 von 40 eingebauten Fehlern. In 5 von 20 fehlerfreien Absätzen meldete es trotzdem Abweichungen. Mein Schluss ist, dass das Modell die Liste sortieren und erklären darf, aber nichts löschen sollte.</p>
+      <p>Eine Stelle hatte ich zuerst falsch bewertet. Bei der Hauptversammlung 2022 zählte ich mindestens 100 Milliarden gegen <span lang="en">100 billion</span> als echten Unterschied und das Urteil des Modells als Fehler. Im englischen Text steht aber <span lang="en">at least an additional 100 billion</span>. Das Modell hatte recht, meine Regeln hatten das <span lang="en">at least</span> übersehen.</p>
     </div>
   </section>
 
@@ -184,6 +185,7 @@
         <li>Er liest Ziffern und Zahlwörter bis zwölf. Brüche wie eineinhalb Jahrzehnte erkennt er nicht.</li>
         <li>Er vergleicht nur Deutsch und Englisch.</li>
         <li>Ob eine Stelle echt, frei übersetzt oder eine Regel-Lücke ist, habe ich allein entschieden. Eine zweite Person hat das nicht geprüft.</li>
+        <li>Die eingebauten Fehler sitzen nur an Zahlen, die der Check schon liest. Die 363 von 364 messen also den Abgleich, nicht das Lesen. Wie viele Zahlen er gar nicht erkennt, zeigen die 11 Regel-Lücken nur zum Teil.</li>
       </ul>
 
       <h2>Was es schon gibt</h2>

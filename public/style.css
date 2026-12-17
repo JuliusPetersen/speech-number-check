@@ -42,7 +42,8 @@ p { margin: 0 0 1rem; }
 
 /* hero: two manuscript pages with the figures ringed in red pencil */
 .hero { padding: 3.5rem 0 3rem; }
-.lead { font-size: 1.3rem; line-height: 1.5; max-width: 36rem; margin: 1.25rem 0 2.5rem; }
+.lead { font-size: 1.3rem; line-height: 1.5; max-width: 36rem; margin: 1.25rem 0 0.75rem; }
+.byline { color: var(--graphite); font-size: 0.95rem; margin: 0 0 2.5rem; }
 
 .sheets {
   margin: 0;

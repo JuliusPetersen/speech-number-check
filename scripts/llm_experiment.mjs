@@ -44,7 +44,7 @@ const labels = fs.readFileSync("results/labels_flags.csv", "utf8").trim().split(
   .map(([sp, pair, type, de, en, label]) => ({ sp, pair, type, de, en, label }));
 
 const QW = { approx: "around", above: "more than", almost: "almost", atleast: "at least", upto: "up to", below: "less than" };
-function reading(m) { return [QW[m.q] || "(no precision word)", m.raw, m.unit || ""].join(" ").trim(); }
+function reading(m) { return [QW[m.qualifier] || "(no precision word)", m.raw, m.unit || ""].join(" ").trim(); }
 const flagCases = [];
 for (const sp of ["dev", "holdout"]) {
   for (const pid of split[sp]) {
