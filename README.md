@@ -1,0 +1,83 @@
+# speech-number-check
+
+Compares every figure in a German speech manuscript with its English version and lists the places where the two say different things: another number, another scale (Milliarde vs million), another unit, a changed precision word (rund vs more than), a figure that exists in one language only, or a placeholder left in the text.
+
+Page with the tool and the results (German): https://speech-number-check.bot-pulse.workers.dev
+
+I built it in December 2026 as a work sample for an internship application to the CEO Office of Deutsche Bank. It is an independent project. Deutsche Bank did not ask for it, review it or support it.
+
+## What it found in published speeches
+
+I ran it on 20 speech pairs Deutsche Bank published from 2019 to 2026: CEO and Supervisory Board chair speeches at the AGM and the speeches at the annual media conference. The spoken word always prevails, so this only covers the published manuscripts.
+
+- **Two figures differ.** In the English text of the annual media conference of 29 January 2026, assets under management in Asset Management grow by 74 billion euros and net new money is 52 billion. The German text and the Q4 2025 media release say 73 and 51.
+- **A placeholder stayed in.** The German PDF of the 2024 annual media conference says the dividend rises "auf - Cent je Aktie". The English text says 45 cents.
+- **Über is not always more than.** At the 2026 AGM, "Aktienrückkauf über 1 Milliarde Euro" (a buyback of 1 billion) became "share buyback of over one billion euros".
+- **14 changed precision words**, for example "mindestens 100 Milliarden" became "100 billion" and "mehr als 300 Milliarden" became "300 billion".
+
+## How well it works
+
+| Test | Result |
+|---|---|
+| Seeded errors, one at a time, in the English texts (digit, swapped digits, lost decimal point, billion vs million, precision word, placeholder, year) | 363 of 364 flagged, 349 as important |
+| Same test on 6 pairs held out during development, run once at the end | 122 of 122 flagged |
+| Real texts: figures in the German texts | 1,908 |
+| Places shown for review | 41, of which 17 are real differences, 14 free but correct translations and 10 gaps in the rules |
+| Smaller deviations hidden by default (years, days, small unitless numbers) | 157 |
+
+The labels real, free translation and rule gap are mine alone. Nobody else has checked them yet.
+
+After the first held-out run I switched the PDF text extraction to pypdf's layout mode, because the older PDFs split words ("Milliard en", "2 019"). The frozen first run is kept in `results/holdout_flags_run1_frozen.json` and `results/seeded_holdout_run1_frozen.json`. The numbers above come from the final version.
+
+### A language model as second step
+
+I gave each of the 41 places, with both paragraphs, to a model and asked whether the two versions say the same.
+
+| Variant | Places left | Real ones among them | Real ones dropped |
+|---|---|---|---|
+| Rules only | 41 | 17 | 0 |
+| Llama 3.3 70B, prompt names only the figures | 19 | 3 | 14 |
+| Llama 3.3 70B, prompt quotes the wording | 22 | 11 | 6 |
+| gpt-oss-120b, prompt quotes the wording | 21 | 15 | 2 |
+
+The better model halves the list but drops two real differences. For "mindestens 100 Milliarden" it claimed the English text also says "at least". Without the rules, given two matching paragraphs and asked for every difference, Llama 3.3 70B found 39 of 40 seeded errors but reported differences in 5 of 20 clean paragraphs. My conclusion: a model may sort and explain the list, but it should not delete anything from it.
+
+## How it works
+
+1. `scripts/extract_text.py` turns the PDFs into text with pypdf (layout mode), removes page numbers, tables of contents and footnote markers.
+2. `src/numbers.js` finds every figure in German and English: digit formats (1.234,5 vs 1,234.5), scale words including the false friend Billion = trillion, units (%, percentage points, basis points, EUR, USD), number words up to twelve, and precision words. German "über" counts as "of" after words like Aktienrückkauf or Kredite.
+3. `src/align.js` aligns the two sequences of figures with Needleman-Wunsch, then repairs figures that moved within a sentence, and classifies each pair.
+4. `public/` runs the same engine in the browser. Pasted text is not sent anywhere.
+
+## Run it
+
+Needs Node 20 or newer and Python 3 with pypdf.
+
+```sh
+./scripts/download.sh            # fetches the 58 PDFs listed in data/raw/manifest.csv from db.com
+python3 scripts/extract_text.py  # writes data/text/
+node --test tests/               # unit tests
+node scripts/run_pairs.mjs dev   # flags for the development pairs -> results/dev_flags.json
+node scripts/run_pairs.mjs holdout
+node scripts/seed_errors.mjs dev 3
+./scripts/build_public.sh        # copies the engine into public/js
+```
+
+The model experiments (`scripts/llm_experiment.mjs`) call a local Cloudflare Workers AI endpoint in `proxy/` that runs only under `wrangler dev` and needs a Cloudflare login. Answers are cached in `.cache/llm`, which is not committed.
+
+## What is not validated yet
+
+- I only tested published PDFs, not drafts in Word. Whether the check saves time in a real release process needs a test with people who write and translate speeches.
+- It reads digits and number words up to twelve. Fractions written as words, such as eineinhalb Jahrzehnte, are not read.
+- It compares German and English only.
+- It does not yet check figures against earlier publications such as the results release. That would also catch a wrong figure that appears in both versions.
+
+## What exists already
+
+Translation tools such as Trados and memoQ compare digits between source and target segments but do not understand precision words. Botminds checks translated financial statements figure by figure and, in a second product, checks earnings call answers against published figures. Fraunhofer IAIS published a method for German and English financial reports in 2025 that targets meaning errors rather than figures. I did not find a tool that compares figures and precision words between German and English speech manuscripts and is tested on real speeches (77 searches, 17 December 2026).
+
+## Data and sources
+
+`data/raw/manifest.csv` lists every PDF with its URL on db.com and the date it was retrieved (17 December 2026). The PDFs and their full text belong to Deutsche Bank and are not in this repository. `results/` holds short contexts around each flagged figure, the hand labels and the model answers without the paragraphs sent to the model.
+
+Code under the MIT license. Julius Petersen, December 2026.

@@ -1,0 +1,6 @@
+{
+  // Static site only: public/ is served as it is, no server code.
+  "name": "speech-number-check",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public" }
+}

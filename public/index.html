@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Zahlen-Check für Vorstandsreden</title>
+<meta name="description" content="Vergleicht jede Zahl im deutschen Redemanuskript mit der englischen Fassung. Getestet an 20 veröffentlichten Redenpaaren aus den Jahren 2019 bis 2026.">
+<meta property="og:title" content="Zahlen-Check für Vorstandsreden">
+<meta property="og:description" content="Vergleicht jede Zahl im deutschen Redemanuskript mit der englischen Fassung. Getestet an 20 veröffentlichten Redenpaaren.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f4f5f2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#pruefen">Zum Werkzeug springen</a>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Zahlen-Check für Vorstandsreden</h1>
+    <p class="lead">Vorstandsreden erscheinen auf Deutsch und auf Englisch. Dieses Werkzeug vergleicht jede Zahl in beiden Fassungen und zeigt die Stellen, an denen sie nicht dasselbe sagen.</p>
+
+    <figure class="sheets" aria-labelledby="hero-caption">
+      <div class="sheet" lang="de">
+        <p class="sheet-lang">Deutsche Fassung</p>
+        <blockquote>
+          <p>„Das verwaltete Vermögen wuchs im Jahresverlauf um <span class="ring">73 Milliarden Euro</span> auf fast 1,1 Billionen Euro. Auch hier entfiel der Großteil des Wachstums auf Nettomittelzuflüsse, konkret: <span class="ring">51 Milliarden Euro</span>.“</p>
+        </blockquote>
+      </div>
+      <div class="sheet" lang="en">
+        <p class="sheet-lang">Englische Fassung</p>
+        <blockquote>
+          <p>“Furthermore, the business grew assets under management by <span class="ring">74 billion euros</span> during the year, to just under 1.1 trillion euros. Most of this growth, or <span class="ring">52 billion euros</span>, was net new client money.”</p>
+        </blockquote>
+      </div>
+      <figcaption id="hero-caption">
+        <p class="proof-note">73 oder 74? 51 oder 52?</p>
+        <p>Rede zur Jahresmedienkonferenz der Deutschen Bank am 29. Januar 2026, Teil Asset Management. Die Ergebnismitteilung vom selben Tag nennt 73 und 51 Milliarden Euro. Die englische Fassung nennt am 17. Dezember 2026 noch 74 und 52.
+        <a href="https://www.db.com/files/images/2026/01-JAN/q4/Jahresmedienkonferenz-2026-Rede-Sewing-von-Moltke.pdf">Deutsche Fassung</a>,
+        <a href="https://www.db.com/files/images/2026/01-JAN/q4/Annual-Media-Conference-2026-Speech-Sewing-von-Moltke.pdf">englische Fassung</a>,
+        <a href="https://investor-relations.db.com/files/documents/quarterly-results/2025/Q4-2025-Media-Release.pdf">Ergebnismitteilung</a>.</p>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section id="pruefen" class="tool" aria-labelledby="pruefen-h">
+    <div class="wrap">
+      <h2 id="pruefen-h">Eigene Texte prüfen</h2>
+      <p class="note">Die Prüfung läuft in diesem Browser. Der Text wird nicht gesendet und nicht gespeichert.</p>
+
+      <form id="check" class="panes" novalidate>
+        <div class="pane">
+          <label for="de">Deutsches Original</label>
+          <textarea id="de" lang="de" rows="12" spellcheck="false" placeholder="Redetext auf Deutsch einfügen"></textarea>
+        </div>
+        <div class="pane">
+          <label for="en">Englische Fassung</label>
+          <textarea id="en" lang="en" rows="12" spellcheck="false" placeholder="Paste the English version here"></textarea>
+        </div>
+        <div class="actions">
+          <button type="submit" class="primary">Zahlen vergleichen</button>
+          <button type="button" id="sample">Beispiel einfügen</button>
+          <button type="button" id="clear">Felder leeren</button>
+          <label class="toggle"><input type="checkbox" id="minor"> Auch kleine Abweichungen zeigen</label>
+        </div>
+      </form>
+
+      <p id="status" class="summary" role="status" tabindex="-1"></p>
+      <div id="result" class="result"></div>
+      <p class="legend">Rot markiert eine andere Zahl, Größenordnung oder Einheit und Platzhalter. Gelb markiert ein anderes Genauigkeitswort wie rund, mehr als oder mindestens. Grau markiert Zahlen, die nur in einer Fassung stehen. Kleine Abweichungen sind Jahreszahlen, Tage und Zahlen bis zwölf ohne Einheit.</p>
+    </div>
+  </section>
+
+  <section class="prose" aria-labelledby="funde-h">
+    <div class="wrap">
+      <h2 id="funde-h">Was der Check in veröffentlichten Reden findet</h2>
+      <p>Geprüft habe ich 20 Reden der Deutschen Bank aus den Jahren 2019 bis 2026, jeweils die deutsche und die englische Fassung. Dazu gehören die Reden von Vorstands- und Aufsichtsratsvorsitzendem auf der Hauptversammlung und die Reden zur Jahresmedienkonferenz. Es gilt immer das gesprochene Wort. Geprüft sind nur die veröffentlichten Manuskripte, nicht die Reden selbst.</p>
+
+      <h3>Zwei Zahlen weichen ab</h3>
+      <p>In der englischen Fassung der Jahresmedienkonferenz 2026 wächst das verwaltete Vermögen im Asset Management um 74 statt um 73 Milliarden Euro, die Nettomittelzuflüsse betragen 52 statt 51 Milliarden. Die Ergebnismitteilung der Bank nennt 73 und 51 Milliarden. Der Check markiert beide Stellen als andere Zahl.</p>
+
+      <h3>Ein Platzhalter blieb stehen</h3>
+      <div class="pair">
+        <p lang="de"><span class="tag">Deutsch</span>„die Dividende um 50% auf <span class="ring">-</span> Cent je Aktie anheben“</p>
+        <p lang="en"><span class="tag">Englisch</span>“increase the dividend by half to <span class="ring">45 cents</span> per share”</p>
+      </div>
+      <p>Im deutschen PDF zur Jahresmedienkonferenz 2024 steht auf Seite 17 ein Strich, wo die Zahl hingehört. Die englische Fassung nennt 45 Cent. Für solche Reste aus der Entwurfsphase hat der Check eine eigene Prüfung.
+      <a href="https://db.com/files/documents/2024/02-FEB/Jahresmedienkonferenz-2024--Reden-von-Christian-Sewing-und-James-von-Moltke.pdf">Deutsche Fassung</a>,
+      <a href="https://db.com/files/documents/2024/02-FEB/Annual-Media-Conference-2024--Speeches-by-Christian-Sewing-and-James-von-Moltke.pdf">englische Fassung</a>.</p>
+
+      <h3>Über heißt nicht immer mehr als</h3>
+      <div class="pair">
+        <p lang="de"><span class="tag">Deutsch</span>„dem Aktienrückkauf über 1 Milliarde Euro, den wir im Februar gestartet haben“</p>
+        <p lang="en"><span class="tag">Englisch</span>“the share buyback of over one billion euros, which we launched in February”</p>
+      </div>
+      <p>In der Rede zur Hauptversammlung 2026 heißt über im Umfang von. Die Ergebnismitteilung nennt Aktienrückkäufe von 1 Milliarde Euro. Die englische Fassung macht daraus mehr als eine Milliarde.
+      <a href="https://hauptversammlung.db.com/files/documents/2026/HV-2026-Rede-Sewing.pdf">Deutsche Fassung</a>,
+      <a href="https://agm.db.com/files/documents/2026/AGM-2026-Speech-Sewing.pdf">englische Fassung</a>.</p>
+
+      <h3>Kleine Wörter, andere Aussage</h3>
+      <p>Die meisten Unterschiede stecken in Genauigkeitswörtern. Wenn aus mehr als 300 Milliarden auf Englisch <span lang="en">300 billion</span> werden, sagen die Fassungen nicht mehr dasselbe. Welche stimmt, weiß nur das Team, das die Rede geschrieben hat.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Geänderte Genauigkeitswörter, Auswahl">
+        <table>
+          <caption>Geänderte Genauigkeitswörter, Auswahl</caption>
+          <thead><tr><th scope="col">Rede</th><th scope="col">Deutsch</th><th scope="col">Englisch</th></tr></thead>
+          <tbody>
+            <tr><td>Hauptversammlung 2019</td><td lang="de">fast 90 Prozent</td><td lang="en">90 percent</td></tr>
+            <tr><td>Hauptversammlung 2019</td><td lang="de">mehr als 21 Milliarden Euro</td><td lang="en">21 billion euros</td></tr>
+            <tr><td>Hauptversammlung 2022</td><td lang="de">mindestens 100 Milliarden Euro</td><td lang="en">an additional 100 billion euros</td></tr>
+            <tr><td>Hauptversammlung 2024</td><td lang="de">mehr als 300 Milliarden Euro</td><td lang="en">300 billion euros</td></tr>
+            <tr><td>Hauptversammlung 2025</td><td lang="de">5,4 Milliarden Euro</td><td lang="en">at least 5.4 billion euros</td></tr>
+            <tr><td>Jahresmedienkonferenz 2023</td><td lang="de">rund 270 Basispunkte</td><td lang="en">over 270 basis points</td></tr>
+            <tr><td>Jahresmedienkonferenz 2025</td><td lang="de">1,6 Billionen Euro</td><td lang="en">more than 1.6 trillion euros</td></tr>
+            <tr><td>Jahresmedienkonferenz 2025</td><td lang="de">sieben Milliarden Euro</td><td lang="en">around seven billion euros</td></tr>
+            <tr><td>Jahresmedienkonferenz 2026</td><td lang="de">auf 40 Prozent</td><td lang="en">to around 40 percent</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="prose" aria-labelledby="test-h">
+    <div class="wrap">
+      <h2 id="test-h">Wie gut der Check ist</h2>
+
+      <h3>Eingebaute Fehler</h3>
+      <p>In die englischen Texte habe ich 364 Fehler eingebaut, immer nur einen auf einmal. Der Check hat 363 davon markiert, 349 als wichtig und 14 als kleine Abweichung. Übersehen hat er eine falsche Jahreszahl. Sechs der 20 Redenpaare lagen während der Entwicklung unberührt zur Seite. Dort hat er alle 122 eingebauten Fehler markiert.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Eingebaute Fehler nach Art, alle 20 Redenpaare">
+        <table class="num seeded">
+          <caption>Eingebaute Fehler nach Art, alle 20 Redenpaare</caption>
+          <thead><tr><th scope="col">Art des Fehlers</th><th scope="col">Beispiel</th><th scope="col">Eingebaut</th><th scope="col">Markiert</th></tr></thead>
+          <tbody>
+            <tr><td>Ziffer geändert</td><td>40 wird 60</td><td>58</td><td>58</td></tr>
+            <tr><td>Ziffern vertauscht</td><td>73 wird 37</td><td>60</td><td>60</td></tr>
+            <tr><td>Komma verloren</td><td>13.8 wird 138</td><td>41</td><td>41</td></tr>
+            <tr><td>Größenordnung</td><td>billion wird million</td><td>42</td><td>42</td></tr>
+            <tr><td>Genauigkeitswort</td><td>around wird more than</td><td>52</td><td>52</td></tr>
+            <tr><td>Platzhalter</td><td>45 wird ein Strich</td><td>51</td><td>51</td></tr>
+            <tr><td>Jahreszahl</td><td>2028 wird 2027</td><td>60</td><td>59</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Echte Texte</h3>
+      <p>In den 20 Redenpaaren stehen 1.908 Zahlen im deutschen Text. Der Check zeigt davon 41 Stellen zum Prüfen. 17 davon sind echte Unterschiede zwischen den Fassungen, darunter die zwei falschen Zahlen und der Platzhalter. 14 sind freie, aber richtige Übersetzungen, etwa drei von fünf Dollar als <span lang="en">more than 60 percent</span>. 10 gehen auf Lücken der Regeln zurück, zum Beispiel ausgeschriebene Zahlen wie viereinhalb. Dazu kommen 157 kleine Abweichungen, die standardmäßig verborgen sind.</p>
+
+      <h3>Ein Sprachmodell als zweiter Schritt</h3>
+      <p>Ich habe getestet, ob ein Sprachmodell die Liste kürzen kann. Es bekam jede der 41 Stellen mit beiden Absätzen und sollte sagen, ob die Fassungen dasselbe sagen.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Was nach dem Filter übrig bleibt">
+        <table class="num">
+          <caption>Was nach dem Filter übrig bleibt</caption>
+          <thead><tr><th scope="col">Variante</th><th scope="col">Stellen</th><th scope="col">Davon echt</th><th scope="col">Echte verworfen</th></tr></thead>
+          <tbody>
+            <tr><td>Nur Regeln</td><td>41</td><td>17</td><td>0</td></tr>
+            <tr><td>Llama 3.3 70B, nur die Zahlen genannt</td><td>19</td><td>3</td><td>14</td></tr>
+            <tr><td>Llama 3.3 70B, mit Wortlaut</td><td>22</td><td>11</td><td>6</td></tr>
+            <tr><td>gpt-oss-120b, mit Wortlaut</td><td>21</td><td>15</td><td>2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Das bessere Modell halbiert die Liste, verwirft aber zwei echte Unterschiede. Eines davon ist mindestens 100 Milliarden, das auf Englisch nur noch <span lang="en">100 billion</span> heißt. Das Modell behauptete, beide Fassungen sagten <span lang="en">at least</span>. Ohne die Regeln, also mit zwei Absätzen und der Frage nach allen Abweichungen, fand Llama 3.3 70B 39 von 40 eingebauten Fehlern. In 5 von 20 fehlerfreien Absätzen meldete es trotzdem Abweichungen. Mein Schluss ist, dass das Modell die Liste sortieren und erklären darf, aber nichts löschen sollte.</p>
+    </div>
+  </section>
+
+  <section class="prose" aria-labelledby="nutzen-h">
+    <div class="wrap">
+      <h2 id="nutzen-h">Wie ein Redenteam das nutzen könnte</h2>
+      <ol class="steps">
+        <li><strong>Vor jeder Freigabe.</strong> Der Check läuft über den deutschen Entwurf und die Übersetzung. Das dauert Sekunden, und der Text verlässt den Rechner nicht.</li>
+        <li><strong>Gegen die eigenen Veröffentlichungen.</strong> Jede Zahl wird zusätzlich mit der zuletzt veröffentlichten Quelle abgeglichen, etwa der Ergebnismitteilung. So fiele die 74 auch dann auf, wenn beide Fassungen sie enthielten. Diesen Schritt habe ich noch nicht gebaut.</li>
+        <li><strong>Mit Modell, aber ohne Löschen.</strong> Ein Sprachmodell auf bankinterner Infrastruktur sortiert die Liste nach Dringlichkeit und erklärt jede Stelle. Entscheiden muss ein Mensch.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="prose" aria-labelledby="grenzen-h">
+    <div class="wrap">
+      <h2 id="grenzen-h">Was noch nicht geprüft ist</h2>
+      <ul>
+        <li>Getestet habe ich nur veröffentlichte PDFs, keine Entwürfe. Ob der Check in einer echten Freigabe Zeit spart, zeigt erst ein Test mit Leuten, die Reden schreiben und übersetzen.</li>
+        <li>Er liest Ziffern und Zahlwörter bis zwölf. Brüche wie eineinhalb Jahrzehnte erkennt er nicht.</li>
+        <li>Er vergleicht nur Deutsch und Englisch.</li>
+        <li>Ob eine Stelle echt, frei übersetzt oder eine Regel-Lücke ist, habe ich allein entschieden. Eine zweite Person hat das nicht geprüft.</li>
+      </ul>
+
+      <h2>Was es schon gibt</h2>
+      <p>Übersetzungsprogramme wie Trados und memoQ vergleichen Ziffern zwischen Ausgangs- und Zieltext, kennen aber keine Genauigkeitswörter. Botminds prüft übersetzte Abschlüsse Zahl für Zahl, gedacht für Fonds, die ausländische Berichte lesen. Ein zweites Produkt prüft Antworten in US-Earnings-Calls gegen veröffentlichte Zahlen. Fraunhofer IAIS hat 2025 ein Verfahren veröffentlicht, das deutsche und englische Finanzberichte auf Übersetzungsfehler prüft, mit Fokus auf Bedeutung statt auf Zahlen. Ein Werkzeug, das Zahlen und Genauigkeitswörter zwischen deutschem und englischem Redemanuskript abgleicht und an echten Reden getestet ist, habe ich in 77 Suchen nicht gefunden.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Gebaut von Julius Petersen im Dezember 2026 als Arbeitsprobe für eine Bewerbung bei der Deutschen Bank. Unabhängiges Projekt, nicht mit der Deutschen Bank abgestimmt und nicht von ihr unterstützt. Alle Zitate stammen aus öffentlichen PDFs auf db.com, abgerufen am 17. Dezember 2026.</p>
+    <p><a href="https://github.com/JuliusPetersen/speech-number-check">Code und Messergebnisse auf GitHub</a></p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
