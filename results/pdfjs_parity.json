@@ -1,0 +1,392 @@
+{
+ "note": "Stage 1 flags and stage 2 results on text read by pdf.js in src/extract.js, compared with the pypdf text in data/text.",
+ "pairs_same_flags": 18,
+ "pairs_different": 2,
+ "stage1": [
+  {
+   "pair": "agm-2019-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 14,
+   "flags_pdfjs": 14,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 4,
+   "flags_pdfjs": 4,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 6,
+   "flags_pdfjs": 6,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 3,
+   "flags_pdfjs": 4,
+   "only_python": [],
+   "only_pdfjs": [
+    "extra_in_en||2022"
+   ]
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 6,
+   "flags_pdfjs": 6,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 3,
+   "flags_pdfjs": 3,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 3,
+   "flags_pdfjs": 1,
+   "only_python": [
+    "missing_in_en|acht|",
+    "missing_in_en|Drei|"
+   ],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 0,
+   "flags_pdfjs": 0,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 6,
+   "flags_pdfjs": 6,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 2,
+   "flags_pdfjs": 2,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 24,
+   "flags_pdfjs": 24,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 25,
+   "flags_pdfjs": 25,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 22,
+   "flags_pdfjs": 22,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 22,
+   "flags_pdfjs": 22,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 2,
+   "flags_pdfjs": 2,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 20,
+   "flags_pdfjs": 20,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 19,
+   "flags_pdfjs": 19,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 11,
+   "flags_pdfjs": 12,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 5,
+   "flags_pdfjs": 5,
+   "only_python": [],
+   "only_pdfjs": []
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "roles": [
+    "de",
+    "en"
+   ],
+   "flags_python": 1,
+   "flags_pdfjs": 1,
+   "only_python": [],
+   "only_pdfjs": []
+  }
+ ],
+ "stage2": [
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "source_role": "src",
+   "python": {
+    "belegt": 69,
+    "nur_wert": 37,
+    "abweichung": 0,
+    "nicht_gefunden": 11
+   },
+   "pdfjs": {
+    "belegt": 78,
+    "nur_wert": 30,
+    "abweichung": 0,
+    "nicht_gefunden": 11
+   },
+   "conflicts_python": [],
+   "conflicts_pdfjs": []
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "source_role": "src",
+   "python": {
+    "belegt": 81,
+    "nur_wert": 29,
+    "abweichung": 0,
+    "nicht_gefunden": 10
+   },
+   "pdfjs": {
+    "belegt": 89,
+    "nur_wert": 21,
+    "abweichung": 0,
+    "nicht_gefunden": 10
+   },
+   "conflicts_python": [],
+   "conflicts_pdfjs": []
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "source_role": "src",
+   "python": {
+    "belegt": 57,
+    "nur_wert": 22,
+    "abweichung": 0,
+    "nicht_gefunden": 2
+   },
+   "pdfjs": {
+    "belegt": 57,
+    "nur_wert": 22,
+    "abweichung": 0,
+    "nicht_gefunden": 2
+   },
+   "conflicts_python": [],
+   "conflicts_pdfjs": []
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "source_role": "src",
+   "python": {
+    "belegt": 63,
+    "nur_wert": 15,
+    "abweichung": 0,
+    "nicht_gefunden": 2
+   },
+   "pdfjs": {
+    "belegt": 63,
+    "nur_wert": 15,
+    "abweichung": 0,
+    "nicht_gefunden": 2
+   },
+   "conflicts_python": [],
+   "conflicts_pdfjs": []
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "source_role": "src",
+   "python": {
+    "belegt": 109,
+    "nur_wert": 12,
+    "abweichung": 0,
+    "nicht_gefunden": 4
+   },
+   "pdfjs": {
+    "belegt": 110,
+    "nur_wert": 12,
+    "abweichung": 0,
+    "nicht_gefunden": 3
+   },
+   "conflicts_python": [],
+   "conflicts_pdfjs": []
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "source_role": "src",
+   "python": {
+    "belegt": 105,
+    "nur_wert": 16,
+    "abweichung": 0,
+    "nicht_gefunden": 5
+   },
+   "pdfjs": {
+    "belegt": 106,
+    "nur_wert": 16,
+    "abweichung": 0,
+    "nicht_gefunden": 4
+   },
+   "conflicts_python": [],
+   "conflicts_pdfjs": []
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "source_role": "src",
+   "python": {
+    "belegt": 107,
+    "nur_wert": 21,
+    "abweichung": 0,
+    "nicht_gefunden": 11
+   },
+   "pdfjs": {
+    "belegt": 109,
+    "nur_wert": 20,
+    "abweichung": 0,
+    "nicht_gefunden": 10
+   },
+   "conflicts_python": [],
+   "conflicts_pdfjs": []
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "source_role": "src",
+   "python": {
+    "belegt": 110,
+    "nur_wert": 20,
+    "abweichung": 2,
+    "nicht_gefunden": 10
+   },
+   "pdfjs": {
+    "belegt": 111,
+    "nur_wert": 20,
+    "abweichung": 2,
+    "nicht_gefunden": 9
+   },
+   "conflicts_python": [
+    "74->73",
+    "52->51"
+   ],
+   "conflicts_pdfjs": [
+    "74->73",
+    "52->51"
+   ]
+  }
+ ]
+}

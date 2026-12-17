@@ -20,6 +20,8 @@
   <div class="wrap">
     <h1>Zahlen-Check für Vorstandsreden</h1>
     <p class="lead">Vorstandsreden erscheinen auf Deutsch und auf Englisch. Dieses Werkzeug vergleicht jede Zahl der beiden Fassungen miteinander und auf Wunsch mit der Ergebnismitteilung der Bank. So kann auch ein Fehler auffallen, der in beiden Fassungen steht.</p>
+    <p class="lead">Man zieht die zwei Fassungen und die Ergebnismitteilung als PDF oder Word-Datei hinein. Zurück kommt das ganze Manuskript, in dem jede geprüfte Zahl farbig markiert ist, und eine Belegliste als Excel-Datei.</p>
+    <p class="cta"><a class="button" href="#pruefen">Zum Check</a></p>
     <p class="byline">Eine Arbeitsprobe von Julius Petersen, Dezember 2026. Unabhängig von der Deutschen Bank.</p>
 
     <figure class="sheets" aria-labelledby="hero-caption">
@@ -49,38 +51,74 @@
 <main>
   <section id="pruefen" class="tool" aria-labelledby="pruefen-h">
     <div class="wrap">
-      <h2 id="pruefen-h">Eigene Texte prüfen</h2>
-      <p class="note">Die Prüfung läuft in diesem Browser. Der Text wird nicht gesendet und nicht gespeichert.</p>
+      <h2 id="pruefen-h">Rede prüfen</h2>
+      <p class="note">Die Prüfung läuft in diesem Browser. Dateien und Texte werden nicht gesendet und nicht gespeichert.</p>
 
-      <form id="check" class="panes" novalidate>
-        <div class="pane">
-          <label for="de">Deutsches Original</label>
-          <textarea id="de" lang="de" rows="12" spellcheck="false" placeholder="Redetext auf Deutsch einfügen"></textarea>
-        </div>
-        <div class="pane">
-          <label for="en">Englische Fassung</label>
-          <textarea id="en" lang="en" rows="12" spellcheck="false" placeholder="Paste the English version here"></textarea>
-        </div>
-        <div class="pane source">
-          <label for="src">Veröffentlichte Quelle, optional</label>
-          <p class="hint" id="src-hint">Zum Beispiel die Ergebnismitteilung, auf Englisch. Dann sucht der Check für Beträge, Prozente und Zahlen ab 100 aus beiden Fassungen einen Beleg in dieser Quelle.</p>
-          <textarea id="src" lang="en" rows="6" spellcheck="false" aria-describedby="src-hint" placeholder="Paste the results release here"></textarea>
-        </div>
+      <div class="drop" id="drop">
+        <p class="drop-title">Rede und Ergebnismitteilung hierher ziehen</p>
+        <p class="drop-hint">PDF, Word oder Text. Der Check schätzt, welche Datei die deutsche Fassung, die englische Fassung und die Quelle ist. Das lässt sich danach ändern. Die Quelle muss auf Englisch sein.</p>
+        <label class="pick">Dateien auswählen<input type="file" id="files" multiple accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain"></label>
+      </div>
+      <ul id="filelist" class="filelist" aria-live="polite"></ul>
+      <p class="try">Zum Ausprobieren mit echten Dokumenten lassen sich die <a href="https://www.db.com/files/images/2026/01-JAN/q4/Jahresmedienkonferenz-2026-Rede-Sewing-von-Moltke.pdf">deutsche Rede</a>, die <a href="https://www.db.com/files/images/2026/01-JAN/q4/Annual-Media-Conference-2026-Speech-Sewing-von-Moltke.pdf">englische Rede</a> und die <a href="https://investor-relations.db.com/files/documents/quarterly-results/2025/Q4-2025-Media-Release.pdf">Ergebnismitteilung</a> der Jahresmedienkonferenz vom 29. Januar 2026 von db.com laden und hierher ziehen.</p>
+
+      <form id="check" novalidate>
+        <details id="texts">
+          <summary>Texte ansehen oder selbst einfügen</summary>
+          <div class="panes">
+            <div class="pane">
+              <label for="de">Deutsche Fassung</label>
+              <textarea id="de" lang="de" rows="10" spellcheck="false" placeholder="Redetext auf Deutsch einfügen"></textarea>
+            </div>
+            <div class="pane">
+              <label for="en">Englische Fassung</label>
+              <textarea id="en" lang="en" rows="10" spellcheck="false" placeholder="Paste the English version here"></textarea>
+            </div>
+            <div class="pane source">
+              <label for="src">Veröffentlichte Quelle, optional</label>
+              <p class="hint" id="src-hint">Zum Beispiel die Ergebnismitteilung, auf Englisch. Dann sucht der Check für Beträge, Prozente und Zahlen ab 100 aus beiden Fassungen einen Beleg in dieser Quelle.</p>
+              <textarea id="src" lang="en" rows="5" spellcheck="false" aria-describedby="src-hint" placeholder="Paste the results release here"></textarea>
+            </div>
+          </div>
+        </details>
         <div class="actions">
-          <button type="submit" class="primary">Zahlen vergleichen</button>
-          <button type="button" id="sample">Beispiel einfügen</button>
-          <button type="button" id="clear">Felder leeren</button>
-          <label class="toggle"><input type="checkbox" id="minor"> Auch kleine Abweichungen zeigen</label>
-          <label class="toggle"><input type="checkbox" id="unbacked" checked> Auch Zahlen ohne Beleg zeigen</label>
+          <button type="submit" class="primary">Prüfen</button>
+          <button type="button" id="sample">Auszug von 2026 laden</button>
+          <button type="button" id="clear">Alles leeren</button>
         </div>
+        <p class="note">Der Auszug von 2026 lädt einen Ausschnitt zum Bereich Asset Management aus beiden Reden zur Jahresmedienkonferenz vom 29. Januar 2026 und zwei Stellen aus der Ergebnismitteilung vom selben Tag.</p>
       </form>
 
       <p id="status" class="summary" role="status" tabindex="-1"></p>
-      <div id="result" class="result"></div>
-      <p class="legend">Rot markiert eine andere Zahl, Größenordnung oder Einheit und Platzhalter. Gelb markiert ein anderes Genauigkeitswort wie rund, mehr als oder mindestens. Grau markiert Zahlen, die nur in einer Fassung stehen. Kleine Abweichungen sind Jahreszahlen, Tage und Zahlen bis zwölf ohne Einheit.</p>
-      <p id="src-status" class="summary" role="status"></p>
-      <div id="src-result" class="result"></div>
-      <p class="legend">Beim Abgleich mit der Quelle gilt eine Zahl als belegt, wenn die Quelle denselben oder einen passend gerundeten Wert zum selben Thema nennt. Rot heißt, die Quelle nennt zum selben Thema einen anderen Wert. Eine Zahl ohne Beleg kann trotzdem stimmen. Der Check hat in der Quelle dann nur nichts Passendes gefunden.</p>
+
+      <div id="review" class="review-block" hidden>
+        <h3 id="review-h">Manuskript mit markierten Zahlen</h3>
+        <div class="review-bar">
+          <div class="langs" role="group" aria-label="Fassung">
+            <button type="button" id="show-de" aria-pressed="true">Deutsche Fassung</button>
+            <button type="button" id="show-en" aria-pressed="false">Englische Fassung</button>
+          </div>
+          <button type="button" id="next">Nächste rote oder gelbe Stelle</button>
+          <button type="button" id="export">Belegliste als Excel-Datei</button>
+        </div>
+        <div id="review-sum" class="review-sum"></div>
+        <ul id="key" class="key" aria-label="Legende"></ul>
+        <div class="review">
+          <div id="manuscript" class="manuscript" role="region" tabindex="0" aria-labelledby="review-h"></div>
+          <p id="detail-live" class="sr-only" aria-live="polite"></p>
+          <aside id="detail" class="detail" aria-label="Details zur gewählten Zahl">
+            <p class="detail-empty">Eine markierte Zahl anklicken. Hier erscheinen dann der Satz, die Stelle in der Quelle und die Zahl in der anderen Fassung.</p>
+          </aside>
+        </div>
+      </div>
+
+      <div id="diff" hidden>
+        <h3>Abweichungen zwischen den Fassungen</h3>
+        <label class="toggle"><input type="checkbox" id="minor"> Auch kleine Abweichungen zeigen</label>
+        <div id="result" class="result"></div>
+        <p class="legend">Rot markiert eine andere Zahl, Größenordnung oder Einheit und Platzhalter. Gelb markiert ein anderes Genauigkeitswort wie rund, mehr als oder mindestens. Grau markiert Zahlen, die nur in einer Fassung stehen. Kleine Abweichungen sind Jahreszahlen, Tage und Zahlen bis zwölf ohne Einheit.</p>
+      </div>
+      <p class="legend">Beim Abgleich mit der Quelle heißt grün, dass die Quelle denselben oder einen passend gerundeten Wert in einem Satz zum selben Thema nennt. Ob es dieselbe Kennzahl ist, muss ein Mensch ansehen. In den Reden zur Jahresmedienkonferenz zeigte der Beleg in 17 von 20 Stichproben auf den richtigen Satz. Deshalb zeigt ein Klick auf die Zahl die Stelle in der Quelle. Rot heißt, die Quelle nennt zum selben Thema einen anderen Wert. Eine Zahl ohne Beleg kann trotzdem stimmen. Der Check hat in der Quelle dann nur nichts Passendes gefunden.</p>
     </div>
   </section>
 
@@ -208,9 +246,10 @@
     <div class="wrap">
       <h2 id="nutzen-h">Wie ein Redenteam das nutzen könnte</h2>
       <ol class="steps">
-        <li><strong>Vor jeder Freigabe.</strong> Der Check läuft über den deutschen Entwurf und die Übersetzung. Das dauert Sekunden, und der Text verlässt den Rechner nicht.</li>
-        <li><strong>Abgleich mit den eigenen Veröffentlichungen.</strong> Für die Jahresmedienkonferenz steht die Ergebnismitteilung vor der Rede fest. Der Check gleicht die Zahlen beider Fassungen damit ab. So fiele die 74 auch dann auf, wenn beide Fassungen sie enthielten. Für die Hauptversammlung bräuchte es vorher eine bessere Tabellenauslese für den Geschäftsbericht.</li>
-        <li><strong>Mit Modell, aber ohne Löschen.</strong> Ein Sprachmodell auf bankinterner Infrastruktur sortiert die Liste nach Dringlichkeit und erklärt jede Stelle. Entscheiden muss ein Mensch.</li>
+        <li><strong>Vor jeder Freigabe.</strong> Wer prüft, zieht den deutschen Entwurf, die Übersetzung und die Ergebnismitteilung in den Check. Nach wenigen Sekunden steht das Manuskript mit allen markierten Zahlen da. Die Dateien verlassen den Rechner nicht.</li>
+        <li><strong>Abgleich mit den eigenen Veröffentlichungen.</strong> Für die Jahresmedienkonferenz steht die Ergebnismitteilung vor der Rede fest. So fiele die 74 auch dann auf, wenn beide Fassungen sie enthielten. Für die Hauptversammlung bräuchte es vorher eine bessere Tabellenauslese für den Geschäftsbericht.</li>
+        <li><strong>Belegliste zur Freigabe.</strong> Die Excel-Datei nennt für jede Zahl den Satz, das Ergebnis und die Stelle in der Quelle mit Seite. Sie könnte mit zur Freigabe gehen. Wer freigibt, sieht dann, welche Zahlen einen Beleg haben und welche ohne Beleg geblieben sind.</li>
+        <li><strong>Mit Modell, aber ohne Löschen.</strong> Ein Sprachmodell auf bankinterner Infrastruktur könnte die Liste nach Dringlichkeit sortieren und jede Stelle erklären. Entscheiden müsste ein Mensch.</li>
       </ol>
     </div>
   </section>
@@ -222,6 +261,8 @@
         <li>Getestet habe ich nur veröffentlichte PDFs, keine Entwürfe. Ob der Check in einer echten Freigabe Zeit spart, zeigt erst ein Test mit Leuten, die Reden schreiben und übersetzen.</li>
         <li>Er liest Ziffern und gängige Zahlwörter, aber keine Brüche wie eineinhalb Jahrzehnte.</li>
         <li>Er vergleicht nur Deutsch und Englisch.</li>
+        <li>Dateien liest der Browser selbst, PDFs mit der freien Bibliothek pdf.js. An den 20 Redenpaaren gab diese Auslese in 18 Fällen dieselben Meldungen wie meine Auslese mit Python. Einmal kam eine Jahreszahl aus einer Überschrift dazu. Einmal fielen zwei Meldungen weg, die nur durch Lesefehler der Python-Auslese entstanden waren. Gescannte PDFs ohne Textebene liest er nicht. Bei Word-Dateien mit Änderungsverfolgung liest er den Text so, als wären alle Änderungen angenommen. Kommentare und Fußnoten liest er nicht. Das Lesen von Word-Dateien habe ich nur an zwei selbst erzeugten Dateien getestet.</li>
+        <li>Grün heißt nur, dass die Quelle denselben Wert in einem Satz zum selben Thema nennt. Eigenkapitalrendite und Rendite auf das materielle Eigenkapital gelten dabei als ein Thema. Die deutsche Rede von 2026 nennt für die Vermögensverwaltung eine Eigenkapitalrendite von 29,1 Prozent. Die Ergebnismitteilung nennt 29,1 Prozent als RoTE und 12,9 Prozent als RoE, und der Check zeigt die 29,1 grün. Trifft die Quelle eine Zahl bei einem Ziel, einer Prognose oder einem bereinigten Wert nur ungefähr, zeigt er sie grün gestrichelt. Ein Beispiel ist die Prognose von rund 33 Milliarden Euro Erträgen für 2026. Der Check fand dazu die Erträge 2025 von 32,1 Milliarden Euro.</li>
         <li>Die zweite Stufe kennt nur englische Quellen und rund 30 Themen. Zahlen zu anderen Themen, etwa Spenden oder Kundenzahlen, bleiben ohne Beleg. Den Geschäftsbericht liest sie noch nicht zuverlässig. Mit der Ergebnismitteilung getestet ist sie nur an den vier Reden, an denen ich die Regeln eingestellt habe.</li>
         <li>Ob eine Stelle echt, frei übersetzt oder eine Regel-Lücke ist, habe ich allein entschieden. Dasselbe gilt für die Bewertung der Belege und Widersprüche der zweiten Stufe. Eine zweite Person hat das nicht geprüft.</li>
         <li>Die eingebauten Fehler sitzen nur an Zahlen, die der Check schon liest. Die 363 von 364 messen also den Abgleich, nicht das Lesen. Wie viele Zahlen er gar nicht erkennt, zeigen die 11 Regel-Lücken nur zum Teil.</li>
@@ -229,7 +270,7 @@
 
       <h2>Was es schon gibt</h2>
       <p>Übersetzungsprogramme wie Trados und memoQ vergleichen Ziffern zwischen Ausgangs- und Zieltext, kennen aber keine Genauigkeitswörter. Botminds prüft übersetzte Abschlüsse Zahl für Zahl, gedacht für Fonds, die ausländische Berichte lesen. Ein Beispiel von Botminds zeigt, dass es dabei auch ein geändertes Genauigkeitswort erkennt. Ein zweites Produkt prüft Antworten in US-Earnings-Calls gegen veröffentlichte Zahlen. Fraunhofer IAIS hat 2025 ein Verfahren veröffentlicht, das deutsche und englische Finanzberichte auf Übersetzungsfehler prüft, mit Fokus auf Bedeutung statt auf Zahlen. Ein Werkzeug, das Zahlen und Genauigkeitswörter zwischen deutschem und englischem Redemanuskript abgleicht und an echten Reden getestet ist, habe ich in 77 Suchen nicht gefunden.</p>
-      <p>Zahlen gegen Quellen abzugleichen ist in der Abschlussprüfung Alltag und heißt dort <span lang="en">tick and tie</span>. DataSnipper, Workiva und Suralink bieten das für Abschlüsse und Berichte an. Am nächsten kommt das Botminds-Produkt für Earnings Calls. Ein Werkzeug, das Redemanuskripte in beiden Sprachen mit der Ergebnismitteilung abgleicht, habe ich bei meiner Suche nicht gefunden.</p>
+      <p>Zahlen gegen Quellen abzugleichen ist in der Abschlussprüfung Alltag und heißt dort <span lang="en">tick and tie</span>. DataSnipper, Workiva und Suralink bieten das für Abschlüsse und Berichte an. Am nächsten kommt das Botminds-Produkt für Earnings Calls. Die markierte Ansicht und die Belegliste kennt man aus diesen Werkzeugen. Ein Werkzeug, das Redemanuskripte in beiden Sprachen mit der Ergebnismitteilung abgleicht, habe ich bei meiner Suche nicht gefunden.</p>
     </div>
   </section>
 </main>

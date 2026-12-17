@@ -4,6 +4,8 @@ Compares every figure in a German speech manuscript with its English version and
 
 A second stage checks the amounts, percentages and figures of 100 or more in both versions against what the bank published before the speech, such as the results media release. That can also catch a wrong figure that appears in both versions, and it shows which version matches the release.
 
+In the browser you drop the German speech, the English speech and the results release as PDF, Word or text files. You get back the whole manuscript with every checked figure marked by its result, a click on a figure shows the sentence in the release and the figure in the other language, and an evidence list for Excel lists each figure with its sentence, result, source page and source sentence. Nothing leaves the browser.
+
 Page with the tool and the results (German): https://speech-number-check.bot-pulse.workers.dev
 
 I built it in December 2026 as a work sample for an internship application to the CEO Office of Deutsche Bank. It is an independent project. Deutsche Bank did not ask for it, review it or support it.
@@ -79,7 +81,9 @@ Run it with `scripts/run_sources.mjs`, `scripts/seed_sources.mjs` and `scripts/s
 2. `src/numbers.js` finds every figure in German and English: digit formats (1.234,5 vs 1,234.5), scale words including the false friend Billion = trillion, units (%, percentage points, basis points, EUR, USD), number words up to twelve, and precision words. German "über" counts as "of" after words like Aktienrückkauf or Kredite.
 3. `src/align.js` aligns the two sequences of figures with Needleman-Wunsch, then repairs figures that moved within a sentence, and classifies each pair.
 4. `src/sources.js` indexes a source document page by page, tags each figure with its metric, business unit, period and direction, reads table rows by their label, and checks speech figures against it with rounding rules that follow the decimals spoken.
-5. `public/` runs the same engine in the browser. Pasted text is not sent anywhere.
+5. `src/extract.js` reads dropped files in the browser. PDFs go through pdf.js (vendored in `public/vendor/pdfjs`, Apache 2.0) with the same clean-up as the Python step: running heads and footers, page numbers, footnote lines and markers. Word files are unzipped with the browser's own `DecompressionStream`; tracked deletions are dropped and insertions kept, so the text reads as if all changes were accepted. Comments and footnotes are not read. Word reading is tested on two files I made myself, not on real drafts. It also guesses each file's language and whether it is a speech or a release.
+6. `src/xlsx.js` writes the evidence list as a small .xlsx file without a library. Every cell is text, so Excel does not turn 9.7 into a date or 1,085 into a decimal, and no cell runs as a formula.
+7. `public/` runs the same engine in the browser. Files and pasted text are not sent anywhere.
 
 ## Run it
 
@@ -111,6 +115,8 @@ The model experiments (`scripts/llm_experiment.mjs`) call a local Cloudflare Wor
 - I only tested published PDFs, not drafts in Word. Whether the check saves time in a real release process needs a test with people who write and translate speeches.
 - It reads digits and common number words (up to twelve, and the tens up to fifty). Fractions written as words, such as eineinhalb Jahrzehnte, are not read.
 - It compares German and English only.
+- File reading in the browser (`node scripts/compare_pdfjs.mjs` -> `results/pdfjs_parity.json`). On the 20 speech pairs, pdf.js text gave the same flags as the pypdf text in 18 pairs. In one, a year from a title was added as a minor flag. In the other, two flags disappeared that only came from pypdf reading errors ("acht eten", "Drei -Jahres"). On the four media conference pairs, stage 2 gave the same two conflicts. Scanned PDFs without a text layer are not read.
+- A green mark means the check found the value in a sentence on the same topic. That is not always the same metric. In the 2026 media conference, "returns above 10 percent in every division" is confirmed by "noninterest expenses down 10%". Return on equity and RoTE count as one topic, so the German speech's "Eigenkapitalrendite" of 29.1 percent for Asset Management is confirmed by the release's RoTE of 29.1%, while its RoE is 12.9%. Every green mark therefore shows its source sentence. When a figure next to a target, forecast or adjusted value matches the source only roughly, the page marks it green with a dashed line. One example is the outlook of around 33 billion euros in revenues for 2026, which the check matched to the 2025 revenues of 32.1 billion.
 - Stage 2 reads only English sources and about 30 topics. Figures on other topics, such as donations or client numbers, stay unconfirmed. It does not read the annual report reliably yet: tables need a proper table parser.
 - Stage 2 against the results release is tested only on the four media conference pairs I tuned it on.
 - The labels for stage 2 (right sentence, real conflict) are mine alone as well.
