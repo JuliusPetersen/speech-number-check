@@ -70,7 +70,7 @@ The model experiments (`scripts/llm_experiment.mjs`) call a local Cloudflare Wor
 ## What is not validated yet
 
 - I only tested published PDFs, not drafts in Word. Whether the check saves time in a real release process needs a test with people who write and translate speeches.
-- It reads digits and number words up to twelve. Fractions written as words, such as eineinhalb Jahrzehnte, are not read.
+- It reads digits and common number words (up to twelve, and the tens up to fifty). Fractions written as words, such as eineinhalb Jahrzehnte, are not read.
 - It compares German and English only.
 - It does not yet check figures against earlier publications such as the results release. That would also catch a wrong figure that appears in both versions.
 
