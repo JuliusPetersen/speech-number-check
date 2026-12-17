@@ -7,3 +7,7 @@ node_modules/
 data/raw/*.pdf
 data/text/
 proxy/.wrangler/
+
+# the bank's source PDFs and their text stay local; data/sources/manifest.csv lists where to get them
+data/sources/raw/
+data/sources/text/

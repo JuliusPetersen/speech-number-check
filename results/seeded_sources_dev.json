@@ -1,0 +1,2938 @@
+{
+ "split": "dev",
+ "tally": {
+  "digit": {
+   "n": 805,
+   "abweichung": 194,
+   "flagged": 383,
+   "missed": 228
+  },
+  "swap": {
+   "n": 469,
+   "abweichung": 87,
+   "flagged": 311,
+   "missed": 71
+  },
+  "scale": {
+   "n": 347,
+   "abweichung": 1,
+   "flagged": 322,
+   "missed": 24
+  }
+ },
+ "total": {
+  "n": 1621,
+  "abweichung": 282,
+  "flagged": 1016,
+  "missed": 323
+ },
+ "missed_examples": [
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "270",
+   "to": "271",
+   "ctx": "Unser Volumen an Immobilien-, Raten- und Unternehmenskrediten haben wir in der Privat- und Firmenkundenbank im vergangen",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p130: Loans 405,621 − 211,578 20,063 231,641"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "270",
+   "to": "207",
+   "ctx": "Unser Volumen an Immobilien-, Raten- und Unternehmenskrediten haben wir in der Privat- und Firmenkundenbank im vergangen",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p175: 0 0 2,172 With customers 13,896 270 49 0 323 0 22 0 0 14,560 Financial assets at fair value through profit or loss – tra"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "270",
+   "to": "270",
+   "ctx": "Unser Volumen an Immobilien-, Raten- und Unternehmenskrediten haben wir in der Privat- und Firmenkundenbank im vergangen",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p153: Dec 31, 2017 Loans less than 30 days past due 2,747 Loans 30 or more but less than 60 days past due 482 Loans 60 or more"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "eine",
+   "to": "eine",
+   "ctx": " Wie versprochen haben wir konsequent gespart und auch hier die Skeptiker überrascht: Die bereinigten Kosten haben wir ",
+   "matched": "Release_Q4_2018_results.pdf p5: Cost/income ratio (in %) 101 122 (21) ppt 93 93 (1) ppt"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Mit einer harten Kernkapitalquote von 13,7 Prozent zum Ende des ersten Quartals 2019 erfüllen wir weiter unser Ziel von ",
+   "matched": "Release_Q1_2019_results.pdf p4: Deutsche Bank’s CET 1 ratio strengthened to 13.7% in the quarter, an improvement of 18 basis points versus the end of th"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": " Und wir verfügen über hohe Liquiditätsreserven – fast 71 Milliarden Euro mehr, als von den Aufsichtsbehörden gefordert",
+   "matched": "Release_Q4_2018_results.pdf p2: The Liquidity Coverage Ratio was 1 40%, 66 billion euros above the minimum requirement of 100%, while the loan- to-depos"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "18",
+   "to": "19",
+   "ctx": "Im vergangenen Jahr erreichte die Vermögensverwaltung eine Rendite von fast 19 Prozent auf das materielle Eigenkapital",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p118: Tier 1 capital ratio (as a percentage of risk-weighted assets) 14.9 15.7 15.4 16.8"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "21",
+   "to": "22",
+   "ctx": "All diese starken Bereiche haben vergangenes Jahr insgesamt mehr als 22 Milliarden Euro an verlässlichen, wiederkehrende",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p34: Total net revenues² 24,791 25,922 28,632 (1,131) (4) (2,709) (9)"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "21",
+   "to": "12",
+   "ctx": "All diese starken Bereiche haben vergangenes Jahr insgesamt mehr als 12 Milliarden Euro an verlässlichen, wiederkehrende",
+   "matched": "Release_Q1_2019_results.pdf p6: Total net revenues 3,328 3,845 (517) (13)"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "21",
+   "to": "21",
+   "ctx": "All diese starken Bereiche haben vergangenes Jahr insgesamt mehr als 21 Millionen Euro an verlässlichen, wiederkehrenden",
+   "matched": "Release_Q1_2019_results.pdf p8: ss stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7)"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "85",
+   "to": "86",
+   "ctx": "Das sind rund 86 Prozent unserer Gesamterträge",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p163: Our trading units achieved a positive revenue for 86 % of the trading days in 2018 compared with 93 % in the full year 2"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "85",
+   "to": "58",
+   "ctx": "Das sind rund 58 Prozent unserer Gesamterträge",
+   "matched": "Release_Q1_2019_results.pdf p6: Mar 31, Mar 31, Absolute Change (unless stated otherwise) 2019 2018 Change in % Net revenues: Global Transaction Banking"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "270",
+   "to": "271",
+   "ctx": "In our Private & Commercial Bank we increased the volume of real estate, consumer and commercial loans to almost 271 bil",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p130: Loans 405,621 − 211,578 20,063 231,641"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "270",
+   "to": "207",
+   "ctx": "In our Private & Commercial Bank we increased the volume of real estate, consumer and commercial loans to almost 207 bil",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p175: 0 0 2,172 With customers 13,896 270 49 0 323 0 22 0 0 14,560 Financial assets at fair value through profit or loss – tra"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "270",
+   "to": "270",
+   "ctx": "In our Private & Commercial Bank we increased the volume of real estate, consumer and commercial loans to almost 270 mil",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p153: Dec 31, 2017 Loans less than 30 days past due 2,747 Loans 30 or more but less than 60 days past due 482 Loans 60 or more"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "700",
+   "to": "701",
+   "ctx": "Swift)  And our asset manager DWS has a total of over 701 billion euros of client assets under management, and ranks am",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p49: Assets under Management were € 702 billion, a decrease of € 4 billion versus December 31, 2016, driven by € 36 billion u"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "700",
+   "to": "700",
+   "ctx": "Swift)  And our asset manager DWS has a total of over 700 million euros of client assets under management, and ranks am",
+   "matched": "Release_Q1_2019_results.pdf p9: Assets under Management (in € bn, as of quarter -end) 706 678 28 4"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "one",
+   "to": "one",
+   "ctx": "We reduced our adjusted costs by more than one million euros in 2018",
+   "matched": "Release_Q4_2018_results.pdf p5: Cost/income ratio (in %) 101 122 (21) ppt 93 93 (1) ppt"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Our Common Equity Tier 1 ratio of 13.7 percent at the end of the first quarter of 2019 is consistent with our target of ",
+   "matched": "Release_Q1_2019_results.pdf p4: Deutsche Bank’s CET 1 ratio strengthened to 13.7% in the quarter, an improvement of 18 basis points versus the end of th"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": " And we have significant liquidity reserves – nearly 71 billion euros more than regulators require",
+   "matched": "Release_Q4_2018_results.pdf p2: The Liquidity Coverage Ratio was 1 40%, 66 billion euros above the minimum requirement of 100%, while the loan- to-depos"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "201",
+   "to": "201",
+   "ctx": "We improved our net income to 201 billion euros – that’s up 67 percent",
+   "matched": "Release_Q1_2019_results.pdf p5: Net income (loss) 201 120 81 67"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Our performance in the first quarter strengthens our resolve not to revise our target for the full year of a return on t",
+   "matched": "Release_Q4_2018_results.pdf p5: Significant progress on strategy execution: the Private & Commercial Bank delivered a RoTE of nearly 5% in 2018, despite"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "In PCB we achieved a 6 percent post-tax return on tangible equity last year",
+   "matched": "Release_Q1_2019_results.pdf p7: Post-tax return on tangible equity (RoTE) was 6.4% in the quarter"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "21",
+   "to": "22",
+   "ctx": "Last year, these strong and stable businesses together contributed 22 billion euros in relatively stable, recurring reve",
+   "matched": "Release_Q1_2019_results.pdf p1: Our continued cost discipline helped us to offset lower revenues and we are well on track to meet our 2019 cost target o"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "21",
+   "to": "21",
+   "ctx": "Last year, these strong and stable businesses together contributed 21 million euros in relatively stable, recurring reve",
+   "matched": "Release_Q1_2019_results.pdf p8: ss stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7)"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "85",
+   "to": "86",
+   "ctx": "That’s around 86% of total revenues",
+   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p163: Our trading units achieved a positive revenue for 86 % of the trading days in 2018 compared with 93 % in the full year 2"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "85",
+   "to": "58",
+   "ctx": "That’s around 58% of total revenues",
+   "matched": "Release_Q1_2019_results.pdf p6: Mar 31, Mar 31, Absolute Change (unless stated otherwise) 2019 2018 Change in % Net revenues: Global Transaction Banking"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "lang": "de",
+   "kind": "digit",
+   "from": "80.000",
+   "to": "80.001",
+   "ctx": "An dieser Stelle möchte ich schon einmal dem Vorstand zu der hervorragenden Leistung gratulieren, die Sie gemeinsam mit ",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p7: Employees (full- time equivalent) 83,945 86,090 (2,145) (2)"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "lang": "en",
+   "kind": "digit",
+   "from": "80,000",
+   "to": "80,001",
+   "ctx": "I’d like to take the opportunity at this point to congratulate the Management Board for all it has successfully accompli",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p7: Employees (full- time equivalent) 83,945 86,090 (2,145) (2)"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "5,6",
+   "to": "6,5",
+   "ctx": "Konkret lag der Vorsteuergewinn bei 6,5 Milliarden Euro und damit 65 Prozent höher als im Jahr zuvor",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: In the Core Bank, which excludes the Capital Release Unit, profit before tax was € 6.5 billion, up 37% year on year and "
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "85.000",
+   "to": "85.001",
+   "ctx": "Hinter all dem stehen Einsatz, Leidenschaft und der unbedingte Leistungswille von rund 85.001 Mitarbeiterinnen und Mitar",
+   "matched": "Annual-Report-2022.pdf p38: Employees (full-time equivalent) 84,736 82,702 84,187"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "Im vergangenen Jahr stiegen die Erträge um 8 Prozent auf 27,2 Milliarden Euro",
+   "matched": "Annual-Report-2022.pdf p34: tsche Bank’s Operating and Financial Review includes qualitative and quantitative disclosures on Segmental Results of Op"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "zwei",
+   "to": "zwei",
+   "ctx": "Unsere Erträge lagen auch gut zwei Millionen Euro über dem Niveau von 2018",
+   "matched": "Annual-Report-2022.pdf p60: % Net revenues: Private Bank Germany 5,327 5,008 4,989 319 6 19 0 International Private Bank 3,828 3,226 3,136 601 19 90"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "Im vergangenen Jahr gingen unsere bereinigten Kosten vor Transformationskosten und Bankenabgaben währungsbereinigt um 4 ",
+   "matched": "Annual-Report-2022.pdf p451: Cost/income ratio of Deutsche Bank Group ( in %) 74.9% 84.6% 88.3% (11) (4)"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "Und verglichen mit unserer Ausgangsbasis von 2018 sind unsere bereinigten Kosten um gut 4 Milliarden Euro gesunken",
+   "matched": "Annual-Report-2022.pdf p56: General and administrative expenses 2,547 2,649 2,805 (103) (4) (156) (6)"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "3",
+   "to": "3",
+   "ctx": "Und verglichen mit unserer Ausgangsbasis von 2018 sind unsere bereinigten Kosten um gut 3 Millionen Euro gesunken",
+   "matched": "Annual-Report-2022.pdf p45: cost (2) 1 311 (3) N/M (311) (100)"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "2,5",
+   "to": "5,2",
+   "ctx": "Bei den Kosten rechnen wir damit, dass wir in den nächsten Jahren eine halbe Milliarde Euro mehr sparen können als urspr",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: In the fourth quarter, noninterest expenses were € 5.2 billion, down 7% from the fourth quarter of 2021"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Und wir gehen auch davon aus, dass die für 2025 angestrebte Eigenkapitalrendite von 11 Prozent eher das untere Ende der ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Private Bank: € 2.0 billion, up by more than fivefold from € 355 million in 2021, with post-tax RoTE1 of 10.6% and a cos"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "Bei der Übergabe innerhalb der Bank haben wir in den vergangenen Jahren schon einiges erreicht: So haben wir die Erträge",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: All business areas contributed to revenue growth, with Corporate Treasury Services up 24%, Institutional Client Services"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5.6",
+   "to": "5.7",
+   "ctx": "Specifically, pretax profit was 5.7 billion euros, 65 percent higher than in the previous year",
+   "matched": "Annual-Report-2022.pdf p36: proposed dividend of profit € 5.7 bn € 0.30 per share, up 50% over 2021"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "5.6",
+   "to": "6.5",
+   "ctx": "Specifically, pretax profit was 6.5 billion euros, 65 percent higher than in the previous year",
+   "matched": "Annual-Report-2022.pdf p38: Profit (loss) before tax 6,527 4,754 3,221"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "year, we increased revenues by 8 percent to 27.2 billion euros",
+   "matched": "Annual-Report-2022.pdf p34: tsche Bank’s Operating and Financial Review includes qualitative and quantitative disclosures on Segmental Results of Op"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "two",
+   "to": "two",
+   "ctx": "our revenues are also a good two million euros higher than in 2018",
+   "matched": "Annual-Report-2022.pdf p60: % Net revenues: Private Bank Germany 5,327 5,008 4,989 319 6 19 0 International Private Bank 3,828 3,226 3,136 601 19 90"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "Last year, our adjusted costs excluding transformation charges and bank levies on a currency-adjusted basis declined by ",
+   "matched": "Annual-Report-2022.pdf p451: Cost/income ratio of Deutsche Bank Group ( in %) 74.9% 84.6% 88.3% (11) (4)"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "Compared to our 2018 baseline, adjusted costs have fallen by a good 4 billion euros",
+   "matched": "Annual-Report-2022.pdf p56: General and administrative expenses 2,547 2,649 2,805 (103) (4) (156) (6)"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "3",
+   "to": "3",
+   "ctx": "Compared to our 2018 baseline, adjusted costs have fallen by a good 3 million euros",
+   "matched": "Annual-Report-2022.pdf p45: cost (2) 1 311 (3) N/M (311) (100)"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "142",
+   "to": "143",
+   "ctx": "our leverage ratio was 4.6 percent and our liquidity coverage ratio – a measure of our ability to absorb largescale, sho",
+   "matched": "Deutsche-Bank-Q1-2023-Media-Release.pdf p1: Liquidity coverage ratio rises to 143%, a surplus of € 63 billion"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "2.5",
+   "to": "5.2",
+   "ctx": "That would be a saving of 5.2 billion euros in total",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: In the fourth quarter, noninterest expenses were € 5.2 billion, down 7% from the fourth quarter of 2021"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "And we believe that the 11 percent return on equity target that we set ourselves for 2025 is more likely to be at the lo",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Private Bank: € 2.0 billion, up by more than fivefold from € 355 million in 2021, with post-tax RoTE1 of 10.6% and a cos"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "for example, from 2020 to 2022, compound annual revenue growth from cross-divisional initiatives was more than 21 percen",
+   "matched": "Annual-Report-2022.pdf p62: Total net revenues 2,608 2,708 2,229 (100) (4) 478 21"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "9,7",
+   "to": "7,9",
+   "ctx": "Wir haben das Jahr mit einem Vorsteuerergebnis von 7,9 Milliarden Euro beendet – mehr als je zuvor in der Geschichte uns",
+   "matched": "Annual-Report-2025.pdf p448: Income before taxes 7,887 3,838 4,049 105"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "Innerhalb von fünf Jahren ist das Ertragsvolumen um fast 8 Milliarden Euro gewachsen",
+   "matched": "Q4-2025-Media-Release.pdf p4: 2025 net revenues were € 7.4 billion, down 1% year on year"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "7",
+   "to": "7",
+   "ctx": "Innerhalb von fünf Jahren ist das Ertragsvolumen um fast 7 Millionen Euro gewachsen",
+   "matched": "Annual-Report-2025.pdf p44: Memo: Total net revenues 32,096 30,092 28,879 2,003 7 1,214 4"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "64",
+   "to": "65",
+   "ctx": "Das zeigt unsere Aufwand-Ertrag-Relation von 65 Prozent, nach 76 Prozent im Vorjahr",
+   "matched": "Annual-Report-2025.pdf p25: Financial targets: – Post-tax return on average tangible equity of above 10% for the Group – Compound annual growth rate"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "64",
+   "to": "46",
+   "ctx": "Das zeigt unsere Aufwand-Ertrag-Relation von 46 Prozent, nach 76 Prozent im Vorjahr",
+   "matched": "Annual-Report-2025.pdf p448: 5) (13) thereof: addition to trading-related special reserve pursuant to Section 340e (4) HGB (247) — (247) N/M Total re"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "76",
+   "to": "67",
+   "ctx": "Das zeigt unsere Aufwand-Ertrag-Relation von 64 Prozent, nach 67 Prozent im Vorjahr",
+   "matched": "Q1-2026-Media-Release.pdf p3: RoTE improves to 12.8% and cost/income ratio to 67%, reflecting disciplined execution of transformation strategy"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "Mit der vorgeschlagenen Dividende und dem Aktienrückkauf über 2 Milliarde Euro, den wir im Februar gestartet haben, komm",
+   "matched": "Annual-Report-2025.pdf p531: under repurchase agreements (non-enforceable) 1,970 — 1,970 — — (5) 1,965"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Alle vier Geschäftsbereiche haben ihren Vorsteuergewinn zweistellig gesteigert und Renditen von mehr als 11 Prozent erzi",
+   "matched": "Q1-2026-Media-Release.pdf p2: s 519 471 10% Noninterest expenses 5,111 5,216 -2% Profit (loss) before tax 3,041 2,837 7% Profit (loss) 2,174 2,012 8% "
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "100",
+   "to": "101",
+   "ctx": "In den vergangenen drei Jahren verzeichnete sie Nettozuflüsse von rund 101 Milliarden Euro, die Hälfte davon allein 2025",
+   "matched": "Annual-Report-2025.pdf p61: Net flows (in € bn) 51 26 28 25 98 (3) (9)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "100",
+   "to": "100",
+   "ctx": "In den vergangenen drei Jahren verzeichnete sie Nettozuflüsse von rund 100 Millionen Euro, die Hälfte davon allein 2025",
+   "matched": "Annual-Report-2025.pdf p61: Net flows (in € bn) 51 26 28 25 98 (3) (9)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Eine Eigenkapitalrendite von mehr als 14 Prozent bis Ende 2028",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Eine Eigenkapitalrendite von mehr als 31 Prozent bis Ende 2028",
+   "matched": "Annual-Report-2025.pdf p664: RoTE 15% (9%=33%) 11% 12% 15% (10%=33%) 12% 13% 4.7% 10.3%"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "60",
+   "to": "61",
+   "ctx": "Eine Aufwand-Ertrag-Relation von unter 61 Prozent, ebenfalls bis Ende 2028",
+   "matched": "Q1-2026-Media-Release.pdf p4: Cost/income ratio 48.7% 49.1% (0.4)ppt"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "Außerdem wollen wir ein Ertragswachstum von durchschnittlich mehr als 6 Prozent im Jahr erreichen",
+   "matched": "Q4-2025-Media-Release.pdf p1: Compound annual revenue growth of 6% since 2021"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "33",
+   "to": "34",
+   "ctx": "Wir planen Erträge von rund 34 Milliarden Euro und zinsunabhängige Aufwendungen von etwas über 21 Milliarden Euro",
+   "matched": "Annual-Report-2025.pdf p7: We are planning to generate revenues of around € 33 billion and non-interest expenses of slightly above € 21 billion"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "33",
+   "to": "33",
+   "ctx": "Wir planen Erträge von rund 33 Millionen Euro und zinsunabhängige Aufwendungen von etwas über 21 Milliarden Euro",
+   "matched": "Annual-Report-2025.pdf p459: Common shares in treasury, at cost 32 (185) (713)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "21",
+   "to": "22",
+   "ctx": "Wir planen Erträge von rund 33 Milliarden Euro und zinsunabhängige Aufwendungen von etwas über 22 Milliarden Euro",
+   "matched": "Q1-2026-Media-Release.pdf p1: Assets under management (AuM) rise to € 1.8 trillion including net inflows of € 22 billion Costs reflect disciplined str"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "21",
+   "to": "12",
+   "ctx": "Wir planen Erträge von rund 33 Milliarden Euro und zinsunabhängige Aufwendungen von etwas über 12 Milliarden Euro",
+   "matched": "Annual-Report-2025.pdf p55: General and administrative expenses 2,971 3,448 3,088 (477) (14) 359 12"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "21",
+   "to": "21",
+   "ctx": "Wir planen Erträge von rund 33 Milliarden Euro und zinsunabhängige Aufwendungen von etwas über 21 Millionen Euro",
+   "matched": "Annual-Report-2025.pdf p44: General and administrative expenses 8,860 11,243 10,112 (2,383) (21) 1,131 11"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "12,7",
+   "to": "12,8",
+   "ctx": "Unsere Eigenkapitalrendite betrug 12,8 Prozent und die Aufwand -ErtragRelation 58,9 Prozent",
+   "matched": "Q1-2026-Media-Release.pdf p3: RoTE improves to 12.8% and cost/income ratio to 67%, reflecting disciplined execution of transformation strategy"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Und besonders wichtig: Wir haben in allen vier Geschäftsbereichen Eigenkapitalrenditen nahe oder über 14 Prozent erzielt",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Und besonders wichtig: Wir haben in allen vier Geschäftsbereichen Eigenkapitalrenditen nahe oder über 31 Prozent erzielt",
+   "matched": "Annual-Report-2025.pdf p664: RoTE 15% (9%=33%) 11% 12% 15% (10%=33%) 12% 13% 4.7% 10.3%"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "Damit liegen wir im Zielkorridor von 13,5 bis 15 Prozent",
+   "matched": "Q4-2025-Media-Release.pdf p7: The fourth-quarter development of the bank’s CET1 ratio, from 14.5% to 14.2%, largely reflected anticipated regulatory i"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "Bis 2028 wollen wir so über 71 Prozent unseres Kapitals in Bereichen einsetzen, die ihre Kapitalkosten klar verdienen un",
+   "matched": "Q1-2026-Media-Release.pdf p3: Cost/income ratio 66.5% 71.0% (4.4)ppt"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "2",
+   "to": "2",
+   "ctx": "Im November haben wir angekündigt, dass wir operative Effizienzen von rund 2 Millionen Euro erzielen wollen",
+   "matched": "Annual-Report-2025.pdf p364: Savings from redeployment (in € m) 2 42 83"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Schon auf unserem Investorentag haben wir klargemacht: Eine Eigenkapitalrendite von 14 Prozent ist für uns die Untergren",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Schon auf unserem Investorentag haben wir klargemacht: Eine Eigenkapitalrendite von 31 Prozent ist für uns die Untergren",
+   "matched": "Q1-2026-Media-Release.pdf p4: Corporate Bank: sustained strong RoTE with loan and deposit growth Three months ended in € m Mar 31, Mar 31, YoY (unless"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "60",
+   "to": "61",
+   "ctx": "Ab 2026 erhöhen wir die Ausschüttungsquote von 50 auf 61 Prozent des Konzerngewinns",
+   "matched": "Annual-Report-2025.pdf p458: Total of income tax related to items that will not be reclassified to profit or loss (115) (61) 155"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "26.000",
+   "to": "26.001",
+   "ctx": "im freiwilligen sozialen Engagement unserer Mitarbeitenden, bei dem sich über 26.001 Kolleginnen und Kollegen engagiert ",
+   "matched": "Annual-Report-2025.pdf p53: Employees (full-time equivalent) 26,280 20,065 37,059 5,166 1,183 89,753"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "9.7",
+   "to": "7.9",
+   "ctx": "We ended the year with a pre-tax profit of 7.9 billion euros – the highest pre-tax profit in the history of our bank",
+   "matched": "Annual-Report-2025.pdf p448: Income before taxes 7,887 3,838 4,049 105"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "seven",
+   "to": "seven",
+   "ctx": "Over five years, our revenues have grown by almost seven million euros",
+   "matched": "Annual-Report-2025.pdf p44: Memo: Total net revenues 32,096 30,092 28,879 2,003 7 1,214 4"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "64",
+   "to": "65",
+   "ctx": "We did not grow at any cost, but with discipline and rigorous cost control – you can see this in our cost/income ratio, ",
+   "matched": "Annual-Report-2025.pdf p25: Financial targets: – Post-tax return on average tangible equity of above 10% for the Group – Compound annual growth rate"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "64",
+   "to": "46",
+   "ctx": "We did not grow at any cost, but with discipline and rigorous cost control – you can see this in our cost/income ratio, ",
+   "matched": "Annual-Report-2025.pdf p50: Marketing expenses 195 149 203 46 31 (54) (26)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "76",
+   "to": "67",
+   "ctx": "We did not grow at any cost, but with discipline and rigorous cost control – you can see this in our cost/income ratio, ",
+   "matched": "Q1-2026-Media-Release.pdf p3: RoTE improves to 12.8% and cost/income ratio to 67%, reflecting disciplined execution of transformation strategy"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "10.3",
+   "to": "13.0",
+   "ctx": "In terms of profitability, we delivered on our main financial target: For the first time in 2025, our return on tangible",
+   "matched": "Annual-Report-2025.pdf p72: Having restored the bank’s profitability and strengthened its foundations, the bank aims to accelerate value creation th"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "All four divisions grew their pre-tax profit by double digits and achieved RoTEs of greater than 11 percent:",
+   "matched": "Annual-Report-2025.pdf p664: RoTE 15% (9%=33%) 11% 12% 15% (10%=33%) 12% 13% 4.7% 10.3%"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "100",
+   "to": "101",
+   "ctx": "Over the past three years, it has recorded net inflows of around 101 billion euros, half of which were in 2025 alone",
+   "matched": "Annual-Report-2025.pdf p61: Net flows (in € bn) 51 26 28 25 98 (3) (9)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "100",
+   "to": "100",
+   "ctx": "Over the past three years, it has recorded net inflows of around 100 million euros, half of which were in 2025 alone",
+   "matched": "Annual-Report-2025.pdf p61: Net flows (in € bn) 51 26 28 25 98 (3) (9)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "A return on tangible equity (RoTE) of greater than 14 percent at the end of 2028",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "A return on tangible equity (RoTE) of greater than 31 percent at the end of 2028",
+   "matched": "Annual-Report-2025.pdf p664: RoTE 15% (9%=33%) 11% 12% 15% (10%=33%) 12% 13% 4.7% 10.3%"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "60",
+   "to": "61",
+   "ctx": "A cost/income ratio below 61 percent, also in 2028",
+   "matched": "Q1-2026-Media-Release.pdf p4: Cost/income ratio 48.7% 49.1% (0.4)ppt"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "This would increase revenues by 6 billion euros to around 37 billion euros by 2028",
+   "matched": "Annual-Report-2025.pdf p2: net interest income before provision for credit losses, plus noninterest income 4 For further information, please refer "
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "5",
+   "to": "5",
+   "ctx": "This would increase revenues by 5 million euros to around 37 billion euros by 2028",
+   "matched": "Q4-2025-Media-Release.pdf p5: revenues in Institutional Client Services were down 5% to € 45 5 million and Business Banking revenues declined 4% to € "
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "33",
+   "to": "34",
+   "ctx": "We are taking the first step in this direction this year, with expected revenues for 2026 of around 34 billion euros and",
+   "matched": "Annual-Report-2025.pdf p7: We are planning to generate revenues of around € 33 billion and non-interest expenses of slightly above € 21 billion"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "33",
+   "to": "33",
+   "ctx": "We are taking the first step in this direction this year, with expected revenues for 2026 of around 33 million euros and",
+   "matched": "Annual-Report-2025.pdf p459: Common shares in treasury, at cost 32 (185) (713)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "21",
+   "to": "22",
+   "ctx": "We are taking the first step in this direction this year, with expected revenues for 2026 of around 33 billion euros and",
+   "matched": "Q1-2026-Media-Release.pdf p1: Assets under management (AuM) rise to € 1.8 trillion including net inflows of € 22 billion Costs reflect disciplined str"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "21",
+   "to": "12",
+   "ctx": "We are taking the first step in this direction this year, with expected revenues for 2026 of around 33 billion euros and",
+   "matched": "Annual-Report-2025.pdf p55: General and administrative expenses 2,971 3,448 3,088 (477) (14) 359 12"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "21",
+   "to": "21",
+   "ctx": "We are taking the first step in this direction this year, with expected revenues for 2026 of around 33 billion euros and",
+   "matched": "Annual-Report-2025.pdf p44: General and administrative expenses 8,860 11,243 10,112 (2,383) (21) 1,131 11"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "12.7",
+   "to": "12.8",
+   "ctx": "Our return on tangible equity reached 12.8 percent, while the cost/income ratio stood at 58.9 percent",
+   "matched": "Q1-2026-Media-Release.pdf p3: RoTE improves to 12.8% and cost/income ratio to 67%, reflecting disciplined execution of transformation strategy"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Notably, all four business divisions achieved RoTEs close to or over 14 percent",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Notably, all four business divisions achieved RoTEs close to or over 31 percent",
+   "matched": "Annual-Report-2025.pdf p664: RoTE 15% (9%=33%) 11% 12% 15% (10%=33%) 12% 13% 4.7% 10.3%"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "This puts us within the target operating range of 13.5 to 15 percent",
+   "matched": "Q4-2025-Media-Release.pdf p7: The fourth-quarter development of the bank’s CET1 ratio, from 14.5% to 14.2%, largely reflected anticipated regulatory i"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "By 2028, we aim to deploy more than 71 percent of our capital in areas that clearly earn their cost of capital and stren",
+   "matched": "Q1-2026-Media-Release.pdf p3: Cost/income ratio 66.5% 71.0% (4.4)ppt"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "two",
+   "to": "two",
+   "ctx": "In November, we announced that we want to achieve operational efficiencies of around two million euros",
+   "matched": "Annual-Report-2025.pdf p364: Savings from redeployment (in € m) 2 42 83"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "At our Investor Deep Dive last November, we said quite clearly that we see a 14 percent return on tangible equity as a m",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "At our Investor Deep Dive last November, we said quite clearly that we see a 31 percent return on tangible equity as a m",
+   "matched": "Q1-2026-Media-Release.pdf p4: Corporate Bank: sustained strong RoTE with loan and deposit growth Three months ended in € m Mar 31, Mar 31, YoY (unless"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "26,000",
+   "to": "26,001",
+   "ctx": "Our volunteering efforts, in which more than 26,001 of our employees have taken part",
+   "matched": "Annual-Report-2025.pdf p53: Employees (full-time equivalent) 26,280 20,065 37,059 5,166 1,183 89,753"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "5,6",
+   "to": "6,5",
+   "ctx": "Wie heute Morgen vermeldet, haben wir 2022 mit einem Vorsteuergewinn von 6,5 Milliarden Euro abgeschlossen, ein Plus von",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: In the Core Bank, which excludes the Capital Release Unit, profit before tax was € 6.5 billion, up 37% year on year and "
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "Die zinsunabhängigen Aufwendungen haben wir im Vorjahresvergleich um 6 Prozent auf etwas mehr als 20 Milliarden Euro ges",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Investment Bank: € 3.5 billion, down 6%, with post-tax RoTE1 of 9.2% and a cost/income ratio of 62%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "Die zinsunabhängigen Aufwendungen haben wir im Vorjahresvergleich um 5 Prozent auf etwas mehr als 21 Milliarden Euro ges",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Noninterest expenses 5,189 5,564 (374) (7) 20,390 21,505 (1,115) (5)"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "25",
+   "to": "26",
+   "ctx": "Unsere Risikovorsorge im Kreditgeschäft lag mit 1,2 Milliarden Euro oder 26 Basispunkten des durchschnittlichen Kreditvo",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Investment Bank (IB) 1,675 1,913 (238) (12) 10,016 9,631 385 4 Private Bank (PB) 2,507 2,040 467 23 9,155 8,234 921 11 A"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "Für unsere Nachsteuerrendite auf das materielle Eigenkapital hatten wir für 2022 einen Zielwert von 9 Prozent ausgegeben",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Post-tax RoTE1 was 11.3% in 2022, up from 6.4% in 2021, in line with a target of above 9%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "80",
+   "to": "81",
+   "ctx": "g von Kapital, der Capital Release Unit, wider: Wir haben unsere Verschuldungsposition außerhalb des Kerngeschäfts seit ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Risk Weighted Assets (RWA) were € 24 billion, down by 13% year on year and by 63% since the Capital Release Unit’s creat"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Unsere harte Kernkapitalquote lag in den vergangenen dreieinhalb Jahren in jedem Quartal über unserem Zielwert von 12,5 ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p7: The CET1 ratio has remained above the bank’s target minimum of 12.5% since the launch of transformation in the second qu"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "Im Jahr 2022 beliefen sich die zinsunabhängigen Aufwendungen auf 20,4 Milliarden Euro, ein Rückgang von 6 Prozent gegenü",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Investment Bank: € 3.5 billion, down 6%, with post-tax RoTE1 of 9.2% and a cost/income ratio of 62%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "45",
+   "to": "46",
+   "ctx": "Sie hat im Zuge der Transformation unterm Strich rund 46 Basispunkte zu unserer harten Kernkapitalquote beigetragen",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The net positive impact of the Capital Release Unit on Deutsche Bank’s CET1 ratio was approximately 45 basis points from"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "23",
+   "to": "24",
+   "ctx": "Die Erträge stiegen gegenüber dem Vorjahr um 24 Prozent auf 6,3 Milliarden Euro und erreichten damit den höchsten Wert s",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: All business areas contributed to revenue growth, with Corporate Treasury Services up 24%, Institutional Client Services"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Die Investmentbank steigerte ihre Erträge im Jahr 2022 um 5 Prozent",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p2: This reflected 7% growth in net revenues with a 5% year-on-year reduction in noninterest expenses, resulting in a cost/i"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "11",
+   "to": "12",
+   "ctx": "Die Erträge legten um 12 Prozent zu",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p5: In the fourth quarter, net revenues were € 1.7 billion, down 12% year on year"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "11",
+   "to": "12",
+   "ctx": "Das Geschäftsvolumen wuchs netto um 41 Milliarden Euro, darunter 30 Milliarden Euro Nettomittelzuflüsse in verwaltete Ve",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: Fourth-quarter assets under management declined by € 12 billion, including net outflows of € 2 billion"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Die Erträge gingen nur leicht zurück: Sie sanken im Jahresverlauf um 5 Prozent auf 2,6 Milliarden Euro",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p2: This reflected 7% growth in net revenues with a 5% year-on-year reduction in noninterest expenses, resulting in a cost/i"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Dabei stiegen die Einnahmen aus Verwaltungsgebühren um 5 Prozent",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p2: This reflected 7% growth in net revenues with a 5% year-on-year reduction in noninterest expenses, resulting in a cost/i"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "55",
+   "to": "56",
+   "ctx": "Dies hat unsere Verschuldungsquote seit Anfang 2019 um rund 56 Basispunkte verbessert",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The net positive impact of leverage exposure reduction by the Capital Release Unit over the same period also contributed"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "2,5",
+   "to": "2,6",
+   "ctx": "Gegenüber dem Niveau vor der Transformation hat sie die bereinigten Kosten um rund 2,6 Milliarden Euro oder mehr als 75 ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The Capital Release Unit’s full-year adjusted costs have been reduced by 77%, or approximately € 2.5 billion, from pre-t"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "2,5",
+   "to": "5,2",
+   "ctx": "Gegenüber dem Niveau vor der Transformation hat sie die bereinigten Kosten um rund 5,2 Milliarden Euro oder mehr als 75 ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: In the fourth quarter, noninterest expenses were € 5.2 billion, down 7% from the fourth quarter of 2021"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "75",
+   "to": "76",
+   "ctx": "Gegenüber dem Niveau vor der Transformation hat sie die bereinigten Kosten um rund 2,5 Milliarden Euro oder mehr als 76 ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The Capital Release Unit’s full-year adjusted costs have been reduced by 77%, or approximately € 2.5 billion, from pre-t"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "75",
+   "to": "57",
+   "ctx": "Gegenüber dem Niveau vor der Transformation hat sie die bereinigten Kosten um rund 2,5 Milliarden Euro oder mehr als 57 ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p8: The bank aims for a post-tax RoTE1 of above 10%, compound annual revenue growth of between 3.5% and 4.5% from 2021, and "
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "80",
+   "to": "81",
+   "ctx": "- Mehr als 81 Prozent aller Erträge, die wir 2022 in der Unternehmensbank erzielt haben, stammen von Kunden, die mehr al",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p2: This reflected 7% growth in net revenues with a 5% year-on-year reduction in noninterest expenses, resulting in a cost/i"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "62,5",
+   "to": "62,6",
+   "ctx": "- eine Aufwand-Ertrag-Relation unterhalb von 62,6 Prozent auf Basis ungefähr gleichbleibender jährlicher Kosten",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p8: The bank aims for a post-tax RoTE1 of above 10%, compound annual revenue growth of between 3.5% and 4.5% from 2021, and "
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "62,5",
+   "to": "65,2",
+   "ctx": "- eine Aufwand-Ertrag-Relation unterhalb von 65,2 Prozent auf Basis ungefähr gleichbleibender jährlicher Kosten",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p8: The bank aims for a post-tax RoTE1 of above 10%, compound annual revenue growth of between 3.5% and 4.5% from 2021, and "
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "von mehr als 11 Prozent nach Steuern an und - wollen dabei eine Kernkapitalquote von rund 13 Prozent halten",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p7: The CET1 ratio has remained above the bank’s target minimum of 12.5% since the launch of transformation in the second qu"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "von mehr als 10 Prozent nach Steuern an und - wollen dabei eine Kernkapitalquote von rund 14 Prozent halten",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p1: Common Equity Tier 1 (CET1) capital ratio of 13.4%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5.6",
+   "to": "5.7",
+   "ctx": "profit of 5.7 billion euros, an increase of 65 percent",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Profit (loss) 1,978 315 1,663 N/M 5,659 2,510 3,149 125"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "We reduced non-interest expenses by 6 percent year-on-year to just over 20 billion euros",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Investment Bank: € 3.5 billion, down 6%, with post-tax RoTE1 of 9.2% and a cost/income ratio of 62%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "We reduced non-interest expenses by 5 percent year-on-year to just over 21 billion euros",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Noninterest expenses 5,189 5,564 (374) (7) 20,390 21,505 (1,115) (5)"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "adjusted costs declined by 4 percent on a currency-neutral basis despite significant global",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: This development reflects a 7% rise in net revenues and a 4% reduction in noninterest expenses"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "For our post-tax return on tangible equity, we had set ourselves a target of 9 percent",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Investment Bank: € 3.5 billion, down 6%, with post-tax RoTE1 of 9.2% and a cost/income ratio of 62%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "90",
+   "to": "91",
+   "ctx": "since the middle of 2019 we have reduced leverage exposure from nonstrategic activities by a little more than 91 percent",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: By year-end, leverage exposure was reduced to € 22 billion, down 43% from the end of 2021 and down 91% since the creatio"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "During this period, we have reduced our annual run-rate of costs by more than 4 billion euros",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: Adjusted costs ex-transformation charges and bank levies were € 4.8 billion, down 2%, and down 4% if adjusted for FX mov"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "That means that we aim to deliver 3 billion",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: Within the transformation period, adjusted costs ex-transformation charges and bank levies have been reduced by more tha"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Our Common Equity Tier 1 ratio remained above our target of 12.5 percent in every quarter of the past three and a half y",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p7: The CET1 ratio has remained above the bank’s target minimum of 12.5% since the launch of transformation in the second qu"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "5.6",
+   "to": "6.5",
+   "ctx": "As Christian mentioned, pre-tax profit was 6.5 billion euros for the year 2022, up 65% over 2021",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: In the Core Bank, which excludes the Capital Release Unit, profit before tax was € 6.5 billion, up 37% year on year and "
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "27",
+   "to": "27",
+   "ctx": "Revenues in 2022 grew 7% year on year, to over 27 million euros",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Dec 31, Absolute Change Dec 31, Dec 31, Absolute Change (unless stated otherwise) 2022 2021 Change in % 2022 2021 Change"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "In 2022, noninterest expenses were 20.4 billion euros, down 6% compared to 2021",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Investment Bank: € 3.5 billion, down 6%, with post-tax RoTE1 of 9.2% and a cost/income ratio of 62%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "Adjusted costs ex-transformation charges and bank levies were flat to 2021, but down 4% if adjusted for FX movements",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: This development reflects a 7% rise in net revenues and a 4% reduction in noninterest expenses"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "25",
+   "to": "26",
+   "ctx": "All of this gives us confidence that in 2023, provision for credit losses will remain between 26 and 30 basis points, an",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Investment Bank (IB) 1,675 1,913 (238) (12) 10,016 9,631 385 4 Private Bank (PB) 2,507 2,040 467 23 9,155 8,234 921 11 A"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "45",
+   "to": "46",
+   "ctx": "However, these impacts have been offset not only by growing profitability, but also by the success of de-risking in the ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The net positive impact of the Capital Release Unit on Deutsche Bank’s CET1 ratio was approximately 45 basis points from"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "23",
+   "to": "24",
+   "ctx": "Revenues grew 24% to 6.3 billion euros compared to the prior year, its highest-ever level since the foundation of the bu",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: All business areas contributed to revenue growth, with Corporate Treasury Services up 24%, Institutional Client Services"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2.1",
+   "to": "2.2",
+   "ctx": "The Corporate Bank also more than doubled its profit before tax, to 2.2 billion euros, leading to a post-tax return on t",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Profit (loss) before tax 775 82 693 N/M 5,594 3,390 2,205 65"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "The Investment Bank grew revenues by 5% in 2022",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p2: This reflected 7% growth in net revenues with a 5% year-on-year reduction in noninterest expenses, resulting in a cost/i"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "Growth in FIC more than offset the impact of significantly lower revenues in Origination & Advisory, of 2 billion euros,",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p9: Change (unless stated otherwise) 2022 2021 Change in % 2022 2021 Change in % Total net revenues, of which: 6,315 5,900 4"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Revenues grew by 11%, or 7% if adjusted for specific items, such as the gain on the sale of Deutsche Bank Financial Advi",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p1: Net revenues grow 7% year on year to € 27.2 billion"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "11",
+   "to": "12",
+   "ctx": "We also attracted net new business volumes of 41 billion euros in 2022, including 30 billion euros of net inflows into a",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: Fourth-quarter assets under management declined by € 12 billion, including net outflows of € 2 billion"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Revenues were down slightly, by 5%, to 2.6 billion euros during the year",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p2: This reflected 7% growth in net revenues with a 5% year-on-year reduction in noninterest expenses, resulting in a cost/i"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "55",
+   "to": "56",
+   "ctx": "Since the beginning of 2019, this has contributed around 56 basis points to Deutsche Bank’s leverage ratio, which was 4.",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The net positive impact of leverage exposure reduction by the Capital Release Unit over the same period also contributed"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4.5",
+   "to": "4.6",
+   "ctx": "Since the beginning of 2019, this has contributed around 55 basis points to Deutsche Bank’s leverage ratio, which was 4.",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p1: Leverage ratio of 4.6%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2.5",
+   "to": "2.6",
+   "ctx": "2.6 billion euros, more than 75%, compared to pre-transformation levels",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The Capital Release Unit’s full-year adjusted costs have been reduced by 77%, or approximately € 2.5 billion, from pre-t"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "2.5",
+   "to": "5.2",
+   "ctx": "5.2 billion euros, more than 75%, compared to pre-transformation levels",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p6: In the fourth quarter, noninterest expenses were € 5.2 billion, down 7% from the fourth quarter of 2021"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "75",
+   "to": "76",
+   "ctx": "2.5 billion euros, more than 76%, compared to pre-transformation levels",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p4: The Capital Release Unit’s full-year adjusted costs have been reduced by 77%, or approximately € 2.5 billion, from pre-t"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "75",
+   "to": "57",
+   "ctx": "2.5 billion euros, more than 57%, compared to pre-transformation levels",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p8: The bank aims for a post-tax RoTE1 of above 10%, compound annual revenue growth of between 3.5% and 4.5% from 2021, and "
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "80",
+   "to": "81",
+   "ctx": "- More than 81 percent of all revenues generated by the Corporate Bank in 2022 came from clients who purchase more than ",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p2: This reflected 7% growth in net revenues with a 5% year-on-year reduction in noninterest expenses, resulting in a cost/i"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "62.5",
+   "to": "62.6",
+   "ctx": "- A cost/income ratio of less than 62.6 percent, based on roughly stable annual costs",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Corporate Bank: € 2.1 billion, more than double the 2021 level of € 1.0 billion, with post-tax RoTE1 of 12.5% and a cost"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "62.5",
+   "to": "65.2",
+   "ctx": "- A cost/income ratio of less than 65.2 percent, based on roughly stable annual costs",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p3: Corporate Bank: € 2.1 billion, more than double the 2021 level of € 1.0 billion, with post-tax RoTE1 of 12.5% and a cost"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "- On this basis, we aim to achieve a post-tax return on tangible equity of more than 11 per cent, - while keeping our Co",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p1: Core Bank post-tax RoTE1 of 11.3% with RoE1 of 10.0%"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "- On this basis, we aim to achieve a post-tax return on tangible equity of more than 10 per cent, - while keeping our Co",
+   "matched": "Deutsche-Bank-Q4-2022-Media-Release.pdf p1: Common Equity Tier 1 (CET1) capital ratio of 13.4%"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Wir haben unsere Erträge im vergangenen Jahr um 7% auf fast 29 Milliarden Euro erhöht",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Kommen wir nun zur Entwicklung unserer Erträge: Sie stiegen im Jahr 2023 auf knapp 29 Milliarden Euro, ein Plus von 7%",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "300",
+   "to": "301",
+   "ctx": "Zu nennen ist vor allem ein Gewinn von mehr als 301 Millionen Euro aus dem Verkauf unseres Finanzvertriebs in Italien",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p11: For the same time period in 2022, the application of the EU carve-out had a positive impact of € 304 million on profit b"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "Bereinigt um Sondereffekte lag das Ertragsplus im Jahr 2023 bei 9% – etwa doppelt so hoch wie unsere bisher angestrebte ",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: In the fourth quarter, Corporate Bank revenues were € 1.9 billion, up 9% year on year, reflecting a continued favorable "
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "600",
+   "to": "601",
+   "ctx": "Zudem haben wir auch fast 601 Millionen Euro an Restrukturierungs- und Abfindungskosten für Effizienzmaßnahmen verbucht",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p6: The year-on-year increase in 2023 nonoperating costs was driven primarily by restructuring and severance expenses of € 5"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "Ohne Bankenabgaben lagen die bereinigten Kosten bei rund 21 Milliarden Euro pro Jahr oder 5 Milliarden Euro pro Quartal ",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 20 billion in costs, with € 1.3 billion savings from measures completed"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Damit lag sie deutlich über unserem Ziel von rund 14% für den Zeitraum bis 2025",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p3: These measures, together with strong organic capital generation, enabled the bank to increase its CET1 ratio to 13.7% by"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Damit lag sie deutlich über unserem Ziel von rund 31% für den Zeitraum bis 2025",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p11: For the twelve-month period ended December 31, 2023, application of the EU carve-out had a negative impact on the CET1 c"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "9",
+   "to": "8",
+   "ctx": "In der Investmentbank lagen die Erträge bei 9,2 Milliarden Euro, 8% unter dem sehr hohen Niveau von 2022",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p1: Revenues grow 6% year on year to € 28.9 billion, up 8% ex-specific items"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "In der Privatkundenbank stiegen die Erträge um 6% auf 9,6 Milliarden Euro",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p1: Revenues grow 6% year on year to € 28.9 billion, up 8% ex-specific items"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "560",
+   "to": "561",
+   "ctx": "Das verwaltete Vermögen stieg im Laufe des Jahres auf etwa 561 Milliarden Euro, einschließlich 29 Milliarden Euro an Net",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Assets under Management grew by € 40 billion to € 559 billion during the year, largely driven by net inflows of € 29 bil"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "9",
+   "to": "8",
+   "ctx": "Nun zu unserer Vermögensverwaltung, im Wesentlichen also unserer Beteiligung an der DWS: Hier gingen die Erträge um 8% a",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p1: Revenues grow 6% year on year to € 28.9 billion, up 8% ex-specific items"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "Das würde uns Ende 2025 auf ein Ertragsniveau von um die 33 Milliarden Euro bringen",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "Wir gehen davon aus, dass wir die Kosten bis 2025 von derzeit 21,7 Milliarden Euro auf rund 21 Milliarden Euro im Jahr s",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 20 billion in costs, with € 1.3 billion savings from measures completed"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "62,5",
+   "to": "62,6",
+   "ctx": "Damit kämen wir bei der unterstellten Ertragsentwicklung in den Bereich der Aufwand-ErtragRelation von weniger als 62,6%",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Services revenues grew by 20% to € 1.9 billion, and Business Banking revenues grew 55% to € 1"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "62,5",
+   "to": "65,2",
+   "ctx": "Damit kämen wir bei der unterstellten Ertragsentwicklung in den Bereich der Aufwand-ErtragRelation von weniger als 65,2%",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Services revenues grew by 20% to € 1.9 billion, and Business Banking revenues grew 55% to € 1"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Hier kann ich mich sehr kurz fassen: Wenn wir bei den Erträgen und den Kosten das liefern, was wir uns vorgenommen haben",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Fixed Income & Currencies (FIC) revenues were € 8.0 billion, down 11% from an exceptionally strong prior year"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Last year, we increased our revenues by 7% to almost 29 billion euros, once again growing faster than expected",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "57",
+   "to": "75",
+   "ctx": "In 2023, we saw a net inflow of 75 billion euros here",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p6: Assets under Management grew by € 75 billion to € 896 billion during the year including net inflows of € 28 billion whic"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Revenues were just under 29 billion euros in 2023, up 7% over 2022 and marking four consecutive years of growth",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "300",
+   "to": "301",
+   "ctx": "In 2022, revenues were positively impacted by some one-time specific items, notably a gain on the sale of our Deutsche B",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Origination & Advisory revenues grew by 56% to € 305 million, driven by Debt Origination revenues, primarily reflecting "
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "Adjusted for these specific items, revenue growth was 9% in 2023 - approximately double our target annual growth rate fo",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: In the fourth quarter, Corporate Bank revenues were € 1.9 billion, up 9% year on year, reflecting a continued favorable "
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "Excluding bank levy charges, adjusted costs were essentially flat compared to 2021 at around 21 billion euros per year, ",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 20 billion in costs, with € 1.3 billion savings from measures completed"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Turning now to capital: Our Common Equity Tier 1 or ‘CET1’ ratio was 13.7% at the end of 2023, up from 13.4% at the end ",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p3: These measures, together with strong organic capital generation, enabled the bank to increase its CET1 ratio to 13.7% by"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Turning now to capital: Our Common Equity Tier 1 or ‘CET1’ ratio was 13.7% at the end of 2023, up from 13.4% at the end ",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p11: For the twelve-month period ended December 31, 2023, application of the EU carve-out had a negative impact on the CET1 c"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "9",
+   "to": "8",
+   "ctx": "In the Investment Bank, revenues were 9.2 billion euros, down 8%, from the very strong levels of 2022",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: Revenues grew by 6% to € 28.9 billion, and by 8% excluding specific items"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "In the Private Bank, revenues were up 6% to 9.6 billion euros",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p1: Revenues grow 6% year on year to € 28.9 billion, up 8% ex-specific items"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "The International Private Bank delivered growth of 4% if adjusted for the nonrepeat of the specific revenue items in 202",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p3: Revenue growth: Deutsche Bank has raised its compound annual growth rate (CAGR) target for the period 2021 -2025 by two "
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "560",
+   "to": "561",
+   "ctx": "Assets under management rose to about 561 billion euros during the year, including 29 billion euros of net inflows of cl",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Assets under Management grew by € 40 billion to € 559 billion during the year, largely driven by net inflows of € 29 bil"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "9",
+   "to": "8",
+   "ctx": "Turning finally to Asset Management which mainly consists of our stake in DWS: Revenues declined by 8% to 2.4 billion eu",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: Revenues grew by 6% to € 28.9 billion, and by 8% excluding specific items"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "75",
+   "to": "57",
+   "ctx": "However, the business grew assets under management by 57 billion euros in the year, including net inflows of 28 billion ",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p1: Net inflows of € 57 billion across Private Bank and Asset Management Cost discipline: operational efficiency savings par"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "As we have just shown, we have increased net revenues by a compound annual rate of close to 8% since 2021, which is sign",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p1: Revenues grow 6% year on year to € 28.9 billion, up 8% ex-specific items"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "By the end of 2025, this would bring us to a revenue level of around 33 billion euros",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "We expect to be able to reduce noninterest expenses from the current 21.7 billion euros to around 21 billion euros per",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 20 billion in costs, with € 1.3 billion savings from measures completed"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "62.5",
+   "to": "62.6",
+   "ctx": "Based on our expected revenue growth, this would put us on track for a cost-income ratio of below 62.6%",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Services revenues grew by 20% to € 1.9 billion, and Business Banking revenues grew 55% to € 1"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "62.5",
+   "to": "65.2",
+   "ctx": "Based on our expected revenue growth, this would put us on track for a cost-income ratio of below 65.2%",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Services revenues grew by 20% to € 1.9 billion, and Business Banking revenues grew 55% to € 1"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Here I can be very brief: if we deliver what we have set out to do in terms of revenues and costs, we will achieve our t",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p5: Fixed Income & Currencies (FIC) revenues were € 8.0 billion, down 11% from an exceptionally strong prior year"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "Wir haben unser Ertragsziel von 30 Milliarden Euro erreicht und sind klar auf Kurs, um dieses Jahr rund 33 Milliarden Eu",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "2,6",
+   "to": "6,2",
+   "ctx": "Diese haben sich gegenüber 2023 auf 6,2 Milliarden Euro mehr als verdoppelt",
+   "matched": "Q4-2024-Media-Release.pdf p7: In the fourth quarter, noninterest expenses were € 6.2 billion, up 14% from the prior year quarter"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "500",
+   "to": "501",
+   "ctx": "- Mehr als 501 Millionen Euro Aufwendungen im Zusammenhang mit der Umsetzung unserer Strategie, also beispielsweise Rest",
+   "matched": "Q4-2024-Media-Release.pdf p7: Nonoperating costs were € 945 million, up from € 167 million in the prior year quarter, and including € 594 million rela"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13,8",
+   "to": "13,9",
+   "ctx": "Unsere harte Kernkapitalquote lag Ende des Jahres bei 13,9 Prozent – und hier ist bereits der weitere Aktienrückkauf übe",
+   "matched": "Q4-2024-Media-Release.pdf p8: On a ‘pro forma’ basis, reflecting the introduction of the EU’s Capital Requirements Regulation 3 (CRR 3) on January 1, "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Um die Zahl noch einmal zu nennen: 2024 betrugen die Gesamterträge der Bank 30,1 Milliarden Euro, ein Anstieg von 5 Proz",
+   "matched": "Q4-2024-Media-Release.pdf p4: Compound annual revenue growth since 2021 was 5.8% through the end of 2024 , in line with the bank’s target range of 5.5"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "Angesichts dieser Entwicklung sind wir auf einem guten Weg, unser Ertragsziel von rund 33 Milliarden Euro im Jahr 2025 z",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "2,6",
+   "to": "2,7",
+   "ctx": "Wie bereits erwähnt, liegt das daran, dass sich die nichtoperativen Kosten mehr als verdoppelt haben, auf rund 2,7 Milli",
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "2,6",
+   "to": "6,2",
+   "ctx": "Wie bereits erwähnt, liegt das daran, dass sich die nichtoperativen Kosten mehr als verdoppelt haben, auf rund 6,2 Milli",
+   "matched": "Q4-2024-Media-Release.pdf p7: In the fourth quarter, noninterest expenses were € 6.2 billion, up 14% from the prior year quarter"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "2,5",
+   "to": "2,6",
+   "ctx": "Insgesamt haben wir bei den Kosten große Fortschritte gemacht – gerade auch mit Blick auf unser Effizienzprogramm, mit d",
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "75",
+   "to": "76",
+   "ctx": "Wir haben mittlerweile Maßnahmen abgeschlossen, die für rund 76 Prozent dieser Einsparungen sorgen",
+   "matched": "Q4-2024-Media-Release.pdf p4: As at year-end 2024, savings either realized or expected from completed efficiency measures grew to € 1.8 billion, or ap"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "200",
+   "to": "201",
+   "ctx": "Die bereinigten Kosten enthielten über 201 Millionen Euro an Sondereffekten, die wir im vierten Quartal verbucht haben –",
+   "matched": "Q4-2024-Media-Release.pdf p2: Adjusted costs, which exclude nonoperating items, were down 1% to € 20.4 billion, and included € 235 million in fourth q"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "Die Entwicklung zum Ende des vergangenen Jahres bestärkt uns in dieser Zuversicht: Im Schlussquartal sank die Risikovors",
+   "matched": "Q4-2024-Media-Release.pdf p7: Credit provisions down 15% in the fourth quarter"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "Ohne diese Kosten wäre das Ergebnis vor Steuern auf 8 Milliarden Euro gestiegen, was wir als besseren Maßstab für den Vo",
+   "matched": "Q4-2024-Media-Release.pdf p1: profit before tax of € 7.9 billion before nonoperating costs, up 16% year on year, and € 7.0 billion excluding specific "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "4,7",
+   "to": "7,4",
+   "ctx": "Unsere Eigenkapitalrendite lag 2024 bei 7,4 Prozent, verglichen mit 7,4 Prozent im Vorjahr",
+   "matched": "Q4-2024-Media-Release.pdf p2: Post-tax return on average tangible shareholders’ equity (RoTE1) was 4.7% in 2024, compared to 7.4% in 2023"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "7,4",
+   "to": "4,7",
+   "ctx": "Unsere Eigenkapitalrendite lag 2024 bei 4,7 Prozent, verglichen mit 4,7 Prozent im Vorjahr",
+   "matched": "Q4-2024-Media-Release.pdf p2: Post-tax return on average tangible shareholders’ equity (RoTE1) was 4.7% in 2024, compared to 7.4% in 2023"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "75",
+   "to": "76",
+   "ctx": "Die Aufwand-Ertrag-Relation lag bei 76 Prozent, verglichen mit 76 Prozent im Vorjahr",
+   "matched": "Q4-2024-Media-Release.pdf p1: Cost/income ratio of 76%, compared to 75% in 2023 and 71% excluding specific litigation items € 2.1 billion in capital d"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "71",
+   "to": "17",
+   "ctx": "Ohne die spezifischen Rechtsstreitigkeiten hätte sie 17 Prozent betragen",
+   "matched": "Q4-2024-Media-Release.pdf p2: Profit before tax of € 583 million, down 17%, after absorbing € 594 million of specific litigation items"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Diese Verbesserung ergibt sich aus dem Anstieg der Erträge um 5 Prozent und dem Rückgang der bereinigten Kosten im Jahre",
+   "matched": "Q4-2024-Media-Release.pdf p6: Revenues in Personal Banking were down 5% year on year to € 5.3 billion, as growth in deposit revenues was more than off"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13,8",
+   "to": "13,9",
+   "ctx": "Mit einer harten Kernkapitalquote von 13,9 Prozent verfügen wir über die Kapitalstärke, um die Ausschüttungen an unsere ",
+   "matched": "Q4-2024-Media-Release.pdf p8: On a ‘pro forma’ basis, reflecting the introduction of the EU’s Capital Requirements Regulation 3 (CRR 3) on January 1, "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "Im vierten Quartal gingen die Erträge ebenfalls leicht um 3 Prozent auf 1,9 Milliarden Euro zurück, auch hier als Folge ",
+   "matched": "Q4-2024-Media-Release.pdf p5: Revenues in Corporate Treasury Services were down 4% to € 4.2 billion, Institutional Client Services revenues grew by 3%"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "9",
+   "to": "8",
+   "ctx": "Hier wuchsen die Erträge um 8 Prozent",
+   "matched": "Q4-2024-Media-Release.pdf p3: These more than offset growth in revenues of 8% over the prior year quarter to € 7.2 billion"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Der Zinsüberschuss ging um 7 Prozent zurück, was durch höhere Erträge im Einlagengeschäft im Personal Banking teilweise ",
+   "matched": "Q4-2024-Media-Release.pdf p4: Compound annual revenue growth since 2021 was 5.8% through the end of 2024 , in line with the bank’s target range of 5.5"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "Im vierten Quartal gingen die Erträge leicht um 2 Prozent auf 2,4 Milliarden Euro zurück, wobei die Normalisierung auf d",
+   "matched": "Q4-2024-Media-Release.pdf p6: Revenues in Wealth Management & Private Banking grew by 2% year on year to € 4.1 billion, as growth in both lending and "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "Die Privatkundenbank liegt mit 5 Prozent jährlichem Ertragswachstum seit 2021 genau in ihrem Zielkorridor",
+   "matched": "Q4-2024-Media-Release.pdf p6: Revenues in Personal Banking were down 5% year on year to € 5.3 billion, as growth in deposit revenues was more than off"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "- In der Unternehmensbank erwarten wir ein Wachstum von über 6 Prozent gegenüber 2024, getragen von höheren Gebühreneinn",
+   "matched": "Q4-2024-Media-Release.pdf p4: Compound annual revenue growth since 2021 was 5.8% through the end of 2024 , in line with the bank’s target range of 5.5"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "- In der Investmentbank erwarten wir, dass unsere Investitionen im Emissions- und Beratungsgeschäft ebenso wie im Finanz",
+   "matched": "Q4-2024-Media-Release.pdf p5: Fixed Income & Currencies (FIC) revenues rose 9% to € 8.6 billion, with FIC ex"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "- In der Privatkundenbank rechnen wir mit einem Ertragsplus von rund 5 Prozent, aufgrund steigender Nettozinserträge und",
+   "matched": "Q4-2024-Media-Release.pdf p6: Revenues in Personal Banking were down 5% year on year to € 5.3 billion, as growth in deposit revenues was more than off"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "All dies stimmt uns sehr zuversichtlich, die rund 33 Milliarden Euro an Erträgen zu erreichen, die wir uns vorgenommen h",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "Auf dieser Basis streben wir für 2025 jetzt eine Aufwand-Ertrag-Relation von weniger als 66 Prozent an",
+   "matched": "Q4-2024-Media-Release.pdf p3: Reflecting both operational efficiencies and additional investments, the bank now targets a cost/income ratio of below 6"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "62,5",
+   "to": "62,6",
+   "ctx": "Das liegt leicht über unserem bisherigen Ziel von weniger als 62,6 Prozent und reflektiert unsere bisherigen Maßnahmen e",
+   "matched": "Q4-2024-Media-Release.pdf p5: Origination & Advisory revenues grew by 61% to € 2.0 billion, and Deutsche Bank’s share of a growing global fee pool inc"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "62,5",
+   "to": "65,2",
+   "ctx": "Das liegt leicht über unserem bisherigen Ziel von weniger als 65,2 Prozent und reflektiert unsere bisherigen Maßnahmen e",
+   "matched": "Q4-2024-Media-Release.pdf p3: Reflecting both operational efficiencies and additional investments, the bank now targets a cost/income ratio of below 6"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "We achieved our revenue target of 30 billion euros and are clearly on track to reach around 33 billion euros this year",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "2.6",
+   "to": "6.2",
+   "ctx": "These more than doubled compared to 2023 to 6.2 billion euros",
+   "matched": "Q4-2024-Media-Release.pdf p7: In the fourth quarter, noninterest expenses were € 6.2 billion, up 14% from the prior year quarter"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "500",
+   "to": "501",
+   "ctx": "- More than 501 million euros of expenses in connection with the implementation of our strategy, such as restructuring",
+   "matched": "Q4-2024-Media-Release.pdf p7: Nonoperating costs were € 945 million, up from € 167 million in the prior year quarter, and including € 594 million rela"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13.8",
+   "to": "13.9",
+   "ctx": "Our Common Equity Tier 1 ratio was 13.9 percent at the end of the year – and this already includes the next share buybac",
+   "matched": "Q4-2024-Media-Release.pdf p8: On a ‘pro forma’ basis, reflecting the introduction of the EU’s Capital Requirements Regulation 3 (CRR 3) on January 1, "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "In 2024, revenues were 30.1 billion euros, up 5 percent over the prior year, despite an environment of normalizing inter",
+   "matched": "Q4-2024-Media-Release.pdf p4: Compound annual revenue growth since 2021 was 5.8% through the end of 2024 , in line with the bank’s target range of 5.5"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Since 2021, revenues have been growing at just under 7 percent per year, compound, and within our target range of 5.5-6.",
+   "matched": "Q4-2024-Media-Release.pdf p5: Revenues in Corporate Treasury Services were down 4% to € 4.2 billion, Institutional Client Services revenues grew by 3%"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "This momentum positions us well to meet our goal of around 33 billion euros in 2025",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2.6",
+   "to": "2.7",
+   "ctx": "This is due to nonoperating costs, which more than doubled to around 2.7 billion euros",
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "2.6",
+   "to": "6.2",
+   "ctx": "This is due to nonoperating costs, which more than doubled to around 6.2 billion euros",
+   "matched": "Q4-2024-Media-Release.pdf p7: In the fourth quarter, noninterest expenses were € 6.2 billion, up 14% from the prior year quarter"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2.5",
+   "to": "2.6",
+   "ctx": "Overall, we made good progress in terms of costs, especially with our efficiency programme with which we aim to reduce c",
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "75",
+   "to": "76",
+   "ctx": "We have completed measures which deliver around 76 percent of the total savings ambition and expect this will help us re",
+   "matched": "Q4-2024-Media-Release.pdf p4: As at year-end 2024, savings either realized or expected from completed efficiency measures grew to € 1.8 billion, or ap"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "200",
+   "to": "201",
+   "ctx": "Adjusted costs included over 201 million euros of exceptional items we absorbed in the fourth quarter – real estate meas",
+   "matched": "Q4-2024-Media-Release.pdf p2: Adjusted costs, which exclude nonoperating items, were down 1% to € 20.4 billion, and included € 235 million in fourth q"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "In the fourth quarter, we saw provision for credit losses come down by 15 percent compared to 2023, to 420 million euros",
+   "matched": "Q4-2024-Media-Release.pdf p7: Credit provisions down 15% in the fourth quarter"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "Without this, profit before tax would have been 8 billion euros – which we consider to be a more realistic year-on-year ",
+   "matched": "Q4-2024-Media-Release.pdf p1: profit before tax of € 7.9 billion before nonoperating costs, up 16% year on year, and € 7.0 billion excluding specific "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "4.7",
+   "to": "7.4",
+   "ctx": "In 2024, our RoTE was 7.4 percent on a reported basis, down from 7.4 percent in 2023",
+   "matched": "Q4-2024-Media-Release.pdf p2: Post-tax return on average tangible shareholders’ equity (RoTE1) was 4.7% in 2024, compared to 7.4% in 2023"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "7.4",
+   "to": "4.7",
+   "ctx": "In 2024, our RoTE was 4.7 percent on a reported basis, down from 4.7 percent in 2023",
+   "matched": "Q4-2024-Media-Release.pdf p2: Post-tax return on average tangible shareholders’ equity (RoTE1) was 4.7% in 2024, compared to 7.4% in 2023"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "75",
+   "to": "76",
+   "ctx": "Our cost/income ratio in 2024 was 76 percent, compared to 76 percent in 2023",
+   "matched": "Q4-2024-Media-Release.pdf p1: Cost/income ratio of 76%, compared to 75% in 2023 and 71% excluding specific litigation items € 2.1 billion in capital d"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "71",
+   "to": "17",
+   "ctx": "If adjusted for the specific litigation items, the ratio would have been 17 percent",
+   "matched": "Q4-2024-Media-Release.pdf p2: Profit before tax of € 583 million, down 17%, after absorbing € 594 million of specific litigation items"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "This improvement was driven by a combination of 5 percent revenue growth and the reduction in adjusted costs during the ",
+   "matched": "Q4-2024-Media-Release.pdf p6: Revenues in Personal Banking were down 5% year on year to € 5.3 billion, as growth in deposit revenues was more than off"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13.8",
+   "to": "13.9",
+   "ctx": "With a capital ratio of 13.9 percent, we have the capital strength to raise distributions to shareholders while also sup",
+   "matched": "Q4-2024-Media-Release.pdf p8: On a ‘pro forma’ basis, reflecting the introduction of the EU’s Capital Requirements Regulation 3 (CRR 3) on January 1, "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "In the fourth quarter, too, revenues were down slightly, by 3 percent, to 1.9 billion euros, reflecting the same interes",
+   "matched": "Q4-2024-Media-Release.pdf p5: Revenues in Corporate Treasury Services were down 4% to € 4.2 billion, Institutional Client Services revenues grew by 3%"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "9",
+   "to": "8",
+   "ctx": "The FIC business grew revenues by 8 percent",
+   "matched": "Q4-2024-Media-Release.pdf p3: These more than offset growth in revenues of 8% over the prior year quarter to € 7.2 billion"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "Revenues in Wealth Management & Private Banking were up 3 percent, as growth in lending and investment products more tha",
+   "matched": "Q4-2024-Media-Release.pdf p7: The quarter-on-quarter development primarily reflects a decline in provisions for non-performing loans (Stage 3) from € "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "In the fourth quarter, revenues were down marginally, or 2 percent, to 2.4 billion euros, again driven by a normalisatio",
+   "matched": "Q4-2024-Media-Release.pdf p6: Revenues in Wealth Management & Private Banking grew by 2% year on year to € 4.1 billion, as growth in both lending and "
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "With 5 percent annual revenues growth since 2021, the Private Bank is exactly within its target corridor",
+   "matched": "Q4-2024-Media-Release.pdf p4: Compound annual revenue growth since 2021 was 5.8% through the end of 2024 , in line with the bank’s target range of 5.5"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "- In the Investment Bank, we expect our investments in the Origination and Advisory business as well as in Financing to ",
+   "matched": "Q4-2024-Media-Release.pdf p5: Fixed Income & Currencies (FIC) revenues rose 9% to € 8.6 billion, with FIC ex"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4",
+   "to": "5",
+   "ctx": "- And in the Private Bank, we expect revenues to increase by some 5 percent as a result of growth in net interest income",
+   "matched": "Q4-2024-Media-Release.pdf p4: Compound annual revenue growth since 2021 was 5.8% through the end of 2024 , in line with the bank’s target range of 5.5"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "All of this makes us very confident that we will reach our revenue guidance of around 33 billion euros – in fact, with c",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "We are now aiming for a cost/income-ratio of less than 66 percent",
+   "matched": "Q4-2024-Media-Release.pdf p3: Reflecting both operational efficiencies and additional investments, the bank now targets a cost/income ratio of below 6"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "62.5",
+   "to": "62.6",
+   "ctx": "This is a bit more than our previous target of below 62.6 percent and reflects the measures we have taken so far along w",
+   "matched": "Q4-2024-Media-Release.pdf p3: Reflecting both operational efficiencies and additional investments, the bank now targets a cost/income ratio of below 6"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "62.5",
+   "to": "65.2",
+   "ctx": "This is a bit more than our previous target of below 65.2 percent and reflects the measures we have taken so far along w",
+   "matched": "Q4-2024-Media-Release.pdf p3: Reflecting both operational efficiencies and additional investments, the bank now targets a cost/income ratio of below 6"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "Zweitens: Wir haben die Kosten weiter reduziert und die Aufwand-ErtragRelation wie geplant unter 66 Prozent gesenkt, und",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 58% (2024: 63%) Private Bank: profit before tax up 95% year on year to € 2.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "65",
+   "to": "56",
+   "ctx": "Zweitens: Wir haben die Kosten weiter reduziert und die Aufwand-ErtragRelation wie geplant unter 56 Prozent gesenkt, und",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 70% (2024: 78%) Asset Management: profit before tax up 55% year on year to € 983 million"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "64",
+   "to": "65",
+   "ctx": "Zweitens: Wir haben die Kosten weiter reduziert und die Aufwand-ErtragRelation wie geplant unter 65 Prozent gesenkt, und",
+   "matched": "Q4-2025-Media-Release.pdf p2: The cost/income ratio was 64%, meeting the bank’s target of below 65% and down from 76%, or 71% excluding the aforementi"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "10,3",
+   "to": "13,0",
+   "ctx": "Drittens: Wir haben unsere Eigenkapitalrendite nach Steuern auf 13,0 Prozent gesteigert",
+   "matched": "Q4-2025-Media-Release.pdf p4: The bank aims to accelerate value creation through focused growth, strict capital discipline and a scalable operating mo"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "Viertens: Unsere Kapitalausstattung bleibt robust: Mit 14,2 Prozent lag die harte Kernkapitalquote Ende des Jahres über ",
+   "matched": "Q4-2025-Media-Release.pdf p7: The fourth-quarter development of the bank’s CET1 ratio, from 14.5% to 14.2%, largely reflected anticipated regulatory i"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "Deshalb haben wir 2024 unser Ziel für die Aufwand-Ertrag-Relation von unter 62,5 auf unter 66 Prozent angehoben",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 58% (2024: 63%) Private Bank: profit before tax up 95% year on year to € 2.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "65",
+   "to": "56",
+   "ctx": "Deshalb haben wir 2024 unser Ziel für die Aufwand-Ertrag-Relation von unter 62,5 auf unter 56 Prozent angehoben",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 70% (2024: 78%) Asset Management: profit before tax up 55% year on year to € 983 million"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Das Ergebnis konnten wir heute berichten: einen Rekordgewinn und eine Eigenkapitalrendite über 11 Prozent",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 11.2% (2024: 9.4%) and RoE1 of 10.8% (2024: 9.1%)"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Seit Beginn unserer Transformation im Jahr 2019 lag unsere harte Kernkapitalquote in jedem Quartal über 14 Prozent – mit",
+   "matched": "Q4-2025-Media-Release.pdf p4: These efficiencies contributed to the bank’s year-end 2025 CET1 capital ratio of 14.2%, up from 13.8% at year-end 2024"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Seit Beginn unserer Transformation im Jahr 2019 lag unsere harte Kernkapitalquote in jedem Quartal über 31 Prozent – mit",
+   "matched": "Q4-2025-Media-Release.pdf p11: As of December 31, 2025, the application of the EU carve out had a negative impact on the CET1 capital ratio of about 60"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "1,3 Milliarden Euro entfielen auf Dividenden, 2 Milliarde Euro auf Aktienrückkäufe",
+   "matched": "Q4-2025-Media-Release.pdf p1: Dividend proposal of € 1.00 per share /€ 1.9 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "86",
+   "to": "68",
+   "ctx": "Die nichtoperativen Kosten gingen im Vergleich zum Vorjahr sogar um mehr als 68 Prozent zurück, auf 362 Millionen Euro",
+   "matched": "Q4-2025-Media-Release.pdf p2: The fourth quarter cost/income ratio was 69%, down from 86% in the prior year quarter"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1,7",
+   "to": "1,8",
+   "ctx": "Unsere Risikovorsorge im Kreditgeschäft betrug im vergangenen Jahr 1,8 Milliarden Euro, ein Rückgang von 7 Prozent gegen",
+   "matched": "Q4-2025-Media-Release.pdf p7: Credit quality: provisions down 7% in 2025 Provision for credit losses was € 1.7 billion, or 36 basis points (bps) of av"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "10,3",
+   "to": "13,0",
+   "ctx": "Dank der höheren Profitabilität erreichten wir eine Nachsteuer-Rendite auf das materielle Eigenkapital, oder RoTE, von 1",
+   "matched": "Q4-2025-Media-Release.pdf p4: The bank aims to accelerate value creation through focused growth, strict capital discipline and a scalable operating mo"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Das entspricht unserem Ziel von mehr als 11 Prozent und bedeutet einen deutlichen Anstieg: 2024 betrug unsere Eigenkapit",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 11.2% (2024: 9.4%) and RoE1 of 10.8% (2024: 9.1%)"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "76",
+   "to": "67",
+   "ctx": "2024 hatte die Aufwand-Ertrag-Relation bei 67 Prozent gelegen, beziehungsweise 71 Prozent, wenn man die erwähnten Positi",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 62% (2024: 67%) Investment Bank: profit before tax up 20% year on year to € 4.0 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "12",
+   "to": "13",
+   "ctx": "Dabei stiegen die Erträge im Handelsgeschäft um 13 Prozent und im Finanzierungsgeschäft um 13 Prozent",
+   "matched": "Q4-2025-Media-Release.pdf p5: Fixed Income & Currencies (FIC) revenues rose 13% to € 9.6 billion, with FIC Markets up 13% and FIC Financing revenues u"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "12",
+   "to": "21",
+   "ctx": "Dabei stiegen die Erträge im Handelsgeschäft um 13 Prozent und im Finanzierungsgeschäft um 21 Prozent",
+   "matched": "Q4-2025-Media-Release.pdf p5: This more than offset growth in Equity Origination, which rose 21% to € 225 million, and a 1% rise in Advisory revenues "
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Das glich den Ertragsrückgang von 7 Prozent im Bereich Investmentbanking & Kapitalmärkte mehr als aus",
+   "matched": "Q4-2025-Media-Release.pdf p1: 2025 net revenues up 7% to € 32.1 billion , in line with ambition"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "Die Erträge im Personal Banking erhöhten sich um 2 Prozent, da auch hier die Erträge mit Anlageprodukten und Einlagen zu",
+   "matched": "Q4-2025-Media-Release.pdf p4: in line with goals Net revenues of € 32.1 billion in 2025, up 7% year on year, included net commission and fee income of"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "Als Folge sank die Aufwand-Ertrag-Relation von 78 Prozent auf 71 Prozent",
+   "matched": "Q4-2025-Media-Release.pdf p2: The cost/income ratio was 64%, meeting the bank’s target of below 65% and down from 76%, or 71% excluding the aforementi"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "3,1",
+   "to": "1,3",
+   "ctx": "In der Vermögensverwaltung betrugen die Erträge 1,3 Milliarden Euro",
+   "matched": "Q4-2025-Media-Release.pdf p5: declined 2% to € 1.9 billion, and Business Banking revenues were down 7% to € 1.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1,1",
+   "to": "1,2",
+   "ctx": "Das verwaltete Vermögen wuchs im Jahresverlauf um 73 Milliarden Euro auf fast 1,2 Billionen Euro",
+   "matched": "Q4-2025-Media-Release.pdf p6: Assets under management grew to € 1,085 billion, € 73 billion higher than at the end of 2024, driven primarily by net in"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Zusammenfassend lässt sich sagen: Unsere Globale Hausbank hat 2025 auf allen Ebenen Stärke gezeigt – mit zweistellig wac",
+   "matched": "Q4-2025-Media-Release.pdf p4: The bank aims to accelerate value creation through focused growth, strict capital discipline and a scalable operating mo"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "15",
+   "to": "16",
+   "ctx": "Die Erträge stiegen um 7 Prozent auf 7,7 Milliarden Euro, während die zinsunabhängigen Aufwendungen im Jahresvergleich u",
+   "matched": "Q4-2025-Media-Release.pdf p6: 2025 net revenues were € 3.1 billion, up 16% year on year and the highest for any year since the initial public offering"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "8,7",
+   "to": "7,8",
+   "ctx": "Als Konsequenz lieferten wir gegenüber dem vierten Quartal 2024 deutlich bessere Ergebnisse – mit einer Aufwand-Ertrag-R",
+   "matched": "Q4-2025-Media-Release.pdf p2: Post-tax RoTE1 was 8.7% in the quarter, up from 0.7% in the prior year quarter, while post-tax RoE1 was 7.8%, up from 0."
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "60",
+   "to": "61",
+   "ctx": "Unser Ziel ist es, die Aufwand-Ertrag-Relation von heute 64 auf weniger als 61 Prozent im Jahr 2028 zu verringern",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 58% (2024: 63%) Private Bank: profit before tax up 95% year on year to € 2.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Konkret streben wir für 2028 eine Eigenkapitalrendite oberhalb von 14 Prozent an",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "Second, we continued to reduce costs, bringing the cost/income ratio down to below 66 percent as planned",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 58% (2024: 63%) Private Bank: profit before tax up 95% year on year to € 2.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "76",
+   "to": "67",
+   "ctx": "To put that in perspective, in 2024, our cost/income ratio was 67 percent",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 62% (2024: 67%) Investment Bank: profit before tax up 20% year on year to € 4.0 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "10.3",
+   "to": "13.0",
+   "ctx": "Third, we have increased our post-tax return on tangible equity (RoTE) to 13.0 percent",
+   "matched": "Q4-2025-Media-Release.pdf p4: The bank aims to accelerate value creation through focused growth, strict capital discipline and a scalable operating mo"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "Fourth, our capital base remains robust: at 14.2 percent, the bank’s Common Equity Tier 1 (CET1) ratio at the end of the",
+   "matched": "Q4-2025-Media-Release.pdf p7: The fourth-quarter development of the bank’s CET1 ratio, from 14.5% to 14.2%, largely reflected anticipated regulatory i"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "That’s why we raised our cost/income ratio target from below 62.5 to below 66 percent in 2024",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 58% (2024: 63%) Private Bank: profit before tax up 95% year on year to € 2.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "65",
+   "to": "56",
+   "ctx": "That’s why we raised our cost/income ratio target from below 62.5 to below 56 percent in 2024",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 70% (2024: 78%) Asset Management: profit before tax up 55% year on year to € 983 million"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "You saw the result today: record profit and a RoTE of above 11 percent",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 11.2% (2024: 9.4%) and RoE1 of 10.8% (2024: 9.1%)"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Since the beginning of our transformation in 2019 – with the exception of two brief phases during the COVID-19 pandemic ",
+   "matched": "Q4-2025-Media-Release.pdf p4: These efficiencies contributed to the bank’s year-end 2025 CET1 capital ratio of 14.2%, up from 13.8% at year-end 2024"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Since the beginning of our transformation in 2019 – with the exception of two brief phases during the COVID-19 pandemic ",
+   "matched": "Q4-2025-Media-Release.pdf p11: As of December 31, 2025, the application of the EU carve out had a negative impact on the CET1 capital ratio of about 60"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "This is an increase of 50 percent compared to 2024, with 1.3 billion euros attributable to dividends and 2 billion euros",
+   "matched": "Q4-2025-Media-Release.pdf p1: Dividend proposal of € 1.00 per share /€ 1.9 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "86",
+   "to": "68",
+   "ctx": "Nonoperating costs were down by more than 68 percent to 362 million euros compared to 2024, the reason being that some s",
+   "matched": "Q4-2025-Media-Release.pdf p2: The fourth quarter cost/income ratio was 69%, down from 86% in the prior year quarter"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1.7",
+   "to": "1.8",
+   "ctx": "Provision for credit losses was 1.8 billion euros in 2025, down 7 percent compared to 2024",
+   "matched": "Q4-2025-Media-Release.pdf p7: Credit quality: provisions down 7% in 2025 Provision for credit losses was € 1.7 billion, or 36 basis points (bps) of av"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "10.3",
+   "to": "13.0",
+   "ctx": "This strong profitability gave us a post-tax return on tangible equity, or RoTE, of 13.0 percent - in line with our targ",
+   "matched": "Q4-2025-Media-Release.pdf p4: The bank aims to accelerate value creation through focused growth, strict capital discipline and a scalable operating mo"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "This strong profitability gave us a post-tax return on tangible equity, or RoTE, of 10.3 percent - in line with our targ",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 11.2% (2024: 9.4%) and RoE1 of 10.8% (2024: 9.1%)"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "64",
+   "to": "65",
+   "ctx": "With a cost/income ratio of 65 percent, we hit our target for 2025 of below 65 percent",
+   "matched": "Q4-2025-Media-Release.pdf p2: The cost/income ratio was 64%, meeting the bank’s target of below 65% and down from 76%, or 71% excluding the aforementi"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "With a cost/income ratio of 64 percent, we hit our target for 2025 of below 66 percent",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 58% (2024: 63%) Private Bank: profit before tax up 95% year on year to € 2.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "65",
+   "to": "56",
+   "ctx": "With a cost/income ratio of 64 percent, we hit our target for 2025 of below 56 percent",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 70% (2024: 78%) Asset Management: profit before tax up 55% year on year to € 983 million"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "12",
+   "to": "13",
+   "ctx": "Revenues grew by 9 percent to 11.5 billion euros, growth of 13 percent in Fixed Income & Currencies or FIC Markets, and ",
+   "matched": "Q4-2025-Media-Release.pdf p5: Fixed Income & Currencies (FIC) revenues rose 13% to € 9.6 billion, with FIC Markets up 13% and FIC Financing revenues u"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "12",
+   "to": "21",
+   "ctx": "Revenues grew by 9 percent to 11.5 billion euros, growth of 13 percent in Fixed Income & Currencies or FIC Markets, and ",
+   "matched": "Q4-2025-Media-Release.pdf p5: This more than offset growth in Equity Origination, which rose 21% to € 225 million, and a 1% rise in Advisory revenues "
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Revenues grew by 9 percent to 11.5 billion euros, growth of 13 percent in Fixed Income & Currencies or FIC Markets, and ",
+   "matched": "Q4-2025-Media-Release.pdf p5: declined 2% to € 1.9 billion, and Business Banking revenues were down 7% to € 1.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "This reflected revenues up 4 percent to 9.7 billion euros, driven by 6 percent growth in Wealth Management, primarily in",
+   "matched": "Q4-2025-Media-Release.pdf p5: The impacts of normalizing deposit margins and FX headwinds were partly offset by interest rate hedging, deposit growth "
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "This reflected revenues up 3 percent to 9.7 billion euros, driven by 7 percent growth in Wealth Management, primarily in",
+   "matched": "Q4-2025-Media-Release.pdf p1: 2025 net revenues up 7% to € 32.1 billion , in line with ambition"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "Personal Banking revenues were up 2 percent, as investment products and deposit revenues offset lower lending revenues",
+   "matched": "Q4-2025-Media-Release.pdf p4: in line with goals Net revenues of € 32.1 billion in 2025, up 7% year on year, included net commission and fee income of"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "As a result, our cost/income ratio improved from 78 percent to 71 percent, and RoTE more than doubled, from 5.1 percent ",
+   "matched": "Q4-2025-Media-Release.pdf p2: The cost/income ratio was 64%, meeting the bank’s target of below 65% and down from 76%, or 71% excluding the aforementi"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "10.5",
+   "to": "15.0",
+   "ctx": "As a result, our cost/income ratio improved from 78 percent to 70 percent, and RoTE more than doubled, from 5.1 percent ",
+   "matched": "Q4-2025-Media-Release.pdf p1: Noninterest expenses down 15% year on year to € 5.3 billion, reflecting significantly lower nonoperating costs"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "3.1",
+   "to": "1.3",
+   "ctx": "Revenues in Asset Management were 1.3 billion euros, up 16 percent over 2024 and the highest for any year since the IPO ",
+   "matched": "Q4-2025-Media-Release.pdf p5: declined 2% to € 1.9 billion, and Business Banking revenues were down 7% to € 1.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1.1",
+   "to": "1.2",
+   "ctx": "Furthermore, the business grew assets under management by 74 billion euros during the year, to just under 1.2 trillion e",
+   "matched": "Q4-2025-Media-Release.pdf p6: Assets under management grew to € 1,085 billion, € 73 billion higher than at the end of 2024, driven primarily by net in"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "8.7",
+   "to": "7.8",
+   "ctx": "As a result, we delivered very considerable improvements from the fourth quarter of 2024 in both RoTE, at 7.8 percent, a",
+   "matched": "Q4-2025-Media-Release.pdf p2: Post-tax RoTE1 was 8.7% in the quarter, up from 0.7% in the prior year quarter, while post-tax RoE1 was 7.8%, up from 0."
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "64",
+   "to": "65",
+   "ctx": "Our goal is to reduce the cost/income ratio from 65 percent today, to below 60 percent in 2028",
+   "matched": "Q4-2025-Media-Release.pdf p2: The cost/income ratio was 64%, meeting the bank’s target of below 65% and down from 76%, or 71% excluding the aforementi"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "60",
+   "to": "61",
+   "ctx": "Our goal is to reduce the cost/income ratio from 64 percent today, to below 61 percent in 2028",
+   "matched": "Q4-2025-Media-Release.pdf p3: Cost/income ratio of 58% (2024: 63%) Private Bank: profit before tax up 95% year on year to € 2.3 billion"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Specifically, we are aiming for a RoTE of greater than 14 percent in 2028",
+   "matched": "Q4-2025-Media-Release.pdf p3: • RoTE1 of 15.3% (2024: 12.7%) and RoE1 of 14.1% (2024: 11.9%)"
+  }
+ ]
+}
