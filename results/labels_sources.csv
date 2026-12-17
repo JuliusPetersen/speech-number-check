@@ -1,0 +1,65 @@
+kind,n,split,pair,lang,figure,source_doc,source_page,source_value,label,note
+belegt_sample,1,dev,agm-2026-ceo,de,7,Annual-Report-2025.pdf,2,6,wrong_source,"footnote number in the annual report, not the revenue growth"
+belegt_sample,2,dev,mc-2025-ceo-cfo,en,2.1,Q4-2024-Media-Release.pdf,1,2.1,right_source,
+belegt_sample,3,dev,mc-2024-ceo-cfo,de,14,20240201-Q4-Media-Release-eng.pdf,5,14,right_source,
+belegt_sample,4,dev,mc-2024-ceo-cfo,en,29,20240201-Q4-Media-Release-eng.pdf,5,29,right_source,
+belegt_sample,5,dev,agm-2023-ceo,en,65,Deutsche-Bank-Q4-2022-Media-Release.pdf,9,65,right_source,
+belegt_sample,6,dev,mc-2023-ceo-cfo,en,80,Deutsche-Bank-Q4-2022-Media-Release.pdf,2,85,wrong_source,"cost/income sentence, not the revenue share of clients"
+belegt_sample,7,dev,mc-2024-ceo-cfo,en,13,20240201-Q4-Media-Release-eng.pdf,1,13,right_source,
+belegt_sample,8,dev,mc-2023-ceo-cfo,de,75,Deutsche-Bank-Q4-2022-Media-Release.pdf,2,75,right_source,
+belegt_sample,9,dev,mc-2026-ceo-cfo,en,6.0,Q4-2025-Media-Release.pdf,1,6,right_source,
+belegt_sample,10,dev,agm-2023-ceo,de,"5,6",Deutsche-Bank-Q4-2022-Media-Release.pdf,1,5.6,right_source,
+belegt_sample,11,dev,mc-2024-ceo-cfo,de,"9,2",20240201-Q4-Media-Release-eng.pdf,5,9.2,right_source,
+belegt_sample,12,dev,agm-2023-ceo,de,zwei,Annual-Report-2022.pdf,60,2,wrong_source,bare table cell 2
+belegt_sample,13,dev,mc-2026-ceo-cfo,en,51,Q4-2025-Media-Release.pdf,5,51,right_source,
+belegt_sample,14,dev,mc-2026-ceo-cfo,en,2.6,Q4-2025-Media-Release.pdf,6,2.6,wrong_source,"nonoperating costs 2024, not Corporate Bank profit"
+belegt_sample,15,dev,agm-2023-ceo,en,2.5,Deutsche-Bank-Q4-2022-Media-Release.pdf,4,2.5,wrong_source,"Capital Release Unit cost cut, not the savings target"
+belegt_sample,16,dev,mc-2024-ceo-cfo,en,3,20240201-Q4-Media-Release-eng.pdf,1,3,right_source,
+belegt_sample,17,dev,mc-2025-ceo-cfo,de,einer,Q4-2024-Media-Release.pdf,6,"1,012",right_source,
+belegt_sample,18,dev,mc-2024-ceo-cfo,en,14,20240201-Q4-Media-Release-eng.pdf,5,14,right_source,
+belegt_sample,19,dev,mc-2025-ceo-cfo,de,32,Q4-2024-Media-Release.pdf,2,32,right_source,
+belegt_sample,20,dev,mc-2025-ceo-cfo,en,4,Q4-2024-Media-Release.pdf,1,4,right_source,
+belegt_sample,21,dev,mc-2023-ceo-cfo,en,2.6,Deutsche-Bank-Q4-2022-Media-Release.pdf,5,2.6,right_source,
+belegt_sample,22,dev,mc-2025-ceo-cfo,de,5,Q4-2024-Media-Release.pdf,4,5.5,wrong_source,"group revenue growth target, not the Corporate Bank outlook"
+belegt_sample,23,dev,mc-2026-ceo-cfo,en,3,Q4-2025-Media-Release.pdf,5,3,right_source,
+belegt_sample,24,dev,mc-2023-ceo-cfo,en,65,Deutsche-Bank-Q4-2022-Media-Release.pdf,1,65,right_source,
+belegt_sample,25,dev,mc-2026-ceo-cfo,de,15,Q4-2025-Media-Release.pdf,2,15,right_source,
+belegt_sample,26,holdout,agm-2021-ceo,de,einer,Q4_2020_Release_ENG_04.02.2021.pdf,12,1,wrong_source,bare table cell 1 in the restructuring row
+belegt_sample,27,holdout,agm-2025-ceo,de,"2,1",Q4-2024-Media-Release.pdf,8,2.1,right_source,
+belegt_sample,28,holdout,agm-2021-ceo,en,7.2,Q1_2021_Release_engl._28.4.2021.pdf,3,7.2,right_source,
+belegt_sample,29,holdout,agm-2022-ceo,de,2,Q4 2021_Media Release_27.01.2022.pdf,11,2,wrong_source,percent change cell (2) in a cost table
+belegt_sample,30,holdout,agm-2019-sb-chair,en,13.7,Release_Q1_2019_results.pdf,1,13.7,right_source,
+belegt_sample,31,holdout,agm-2021-ceo,de,elf,Q4_2020_Release_ENG_04.02.2021.pdf,10,11,wrong_source,"bare table cell 11, not the core bank return (run 1: page 13, also a table cell)"
+belegt_sample,32,holdout,agm-2025-ceo,en,13.0,Annual-Report-2024.pdf,25,13,right_source,
+belegt_sample,33,holdout,agm-2021-ceo,de,einer,Annual_Report_2020.pdf,5,1,wrong_source,"2020 pre-tax profit, not Q1 2021 net profit"
+belegt_sample,34,holdout,agm-2021-ceo,de,eine,Q4_2020_Release_ENG_04.02.2021.pdf,12,1,wrong_source,bare table cell 1 in the restructuring row
+belegt_sample,35,holdout,agm-2020-ceo,en,30,Deutsche_Bank_Annual_Report_2019.pdf,8,30,wrong_source,other figure in the CEO letter
+belegt_sample,36,holdout,agm-2021-ceo,en,75,Annual_Report_2020.pdf,6,75,right_source,
+belegt_sample,37,holdout,agm-2022-ceo,en,70,Deutsche_Bank_Q1_2022_Media_Release.pdf,2,70,right_source,
+belegt_sample,38,holdout,agm-2024-ceo,de,"3,5",Annual-Report-2023.pdf,7,3.5,right_source,
+belegt_sample,39,holdout,agm-2025-ceo,en,1.7,Q4-2024-Media-Release.pdf,1,1.7,right_source,
+belegt_sample,40,holdout,agm-2024-ceo,de,vier,Annual-Report-2023.pdf,307,"4,997",wrong_source,"Level 3 valuation table, not the DWS market value"
+belegt_sample_run1_only,41,holdout,agm-2020-ceo,de,70,Release_Q4_2019_results.pdf,3,72,wrong_source,"Capital Release Unit RWA, not DWS ESG assets; no longer confirmed after the RWA fix"
+belegt_sample,42,holdout,agm-2022-ceo,en,7.3,Deutsche_Bank_Q1_2022_Media_Release.pdf,3,7.3,right_source,
+belegt_sample,43,holdout,agm-2021-ceo,de,"1,6",Q1_2021_Release_engl._28.4.2021.pdf,2,1.6,right_source,
+belegt_sample,44,holdout,agm-2020-ceo,de,60,Deutsche_Bank_Annual_Report_2019.pdf,363,60,wrong_source,"liabilities table cell, not the share of mortgages"
+belegt_sample,45,holdout,agm-2020-ceo,en,70,Deutsche_Bank_Annual_Report_2019.pdf,24,70,wrong_source,"cost/income target 70%, not the share of transformation costs"
+belegt_sample,46,holdout,agm-2025-ceo,en,6.5,Annual-Report-2024.pdf,36,6.5,right_source,
+belegt_sample,47,holdout,agm-2024-ceo,en,"90,000",Annual-Report-2023.pdf,387,"87,777",right_source,
+belegt_sample,48,holdout,agm-2024-ceo,de,64,Annual-Report-2023.pdf,2,64,wrong_source,"loan table cell, not sustainable finance volume"
+belegt_sample,49,holdout,agm-2025-ceo,en,5.3,Annual-Report-2024.pdf,194,"5,285",wrong_source,"impairment table cell, not the cost figure"
+belegt_sample,50,holdout,agm-2025-ceo,de,sieben,Q4-2024-Media-Release.pdf,1,7,right_source,
+conflict,1,dev,mc-2026-ceo-cfo,en,74,Q4-2025-Media-Release.pdf,6,73,real_error,English text says 74 bn AuM growth; release and German text say 73
+conflict,2,dev,mc-2026-ceo-cfo,en,52,Q4-2025-Media-Release.pdf,6,51,real_error,English text says 52 bn net new money; release and German text say 51
+conflict,3,holdout,agm-2020-ceo,de,205,Deutsche_Bank_Annual_Report_2019.pdf,181,243,false_alarm,"speech right: Q1 2020 release states 205 bn, but its PDF text reads ""20 5"" so the parser missed it"
+conflict,4,holdout,agm-2020-ceo,en,205,Deutsche_Bank_Annual_Report_2019.pdf,181,243,false_alarm,same as German
+conflict,5,holdout,agm-2021-ceo,de,40,Annual_Report_2020.pdf,167,30.9,false_alarm,different fact (corporate loans granted vs credit risk mitigation)
+conflict,6,holdout,agm-2021-ceo,de,83,Annual_Report_2020.pdf,5,80,false_alarm,"speech right: Q1 2021 release states 83 bn, printed as ""83billion"" so the parser missed it"
+conflict,7,holdout,agm-2021-ceo,de,100,Annual_Report_2020.pdf,45,119,false_alarm,"100 is a count of clients, 119 a table cell"
+conflict,8,holdout,agm-2021-ceo,en,83,Annual_Report_2020.pdf,5,80,false_alarm,same as German
+conflict,9,holdout,agm-2021-ceo,en,100,Annual_Report_2020.pdf,45,119,false_alarm,same as German
+conflict,10,holdout,agm-2021-ceo,en,46,Q4_2020_Release_ENG_04.02.2021.pdf,5,40,false_alarm,"release says more than 40 bn, so 46 bn agrees"
+conflict,11,holdout,agm-2022-ceo,de,"24,5",Annual_Report_2021.pdf,393,24.4,unclear,speech: 2019 estimate of 24.5 bn revenue; annual report: board pay plan of around 24.4 bn; July 2019 release said about 25 bn for the core bank
+conflict,12,holdout,agm-2022-ceo,en,24.5,Annual_Report_2021.pdf,393,24.4,unclear,same as German
+conflict,51,holdout,agm-2021-ceo,de,30,Q4_2020_Release_ENG_04.02.2021.pdf,3,32,false_alarm,"new after the sign fix: FIC revenues with the 100 largest institutional clients, not Investment Bank net revenues; the 30 is in none of the sources"
+conflict,52,holdout,agm-2021-ceo,en,30,Q4_2020_Release_ENG_04.02.2021.pdf,3,32,false_alarm,same as German

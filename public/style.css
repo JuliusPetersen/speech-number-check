@@ -81,6 +81,10 @@ p { margin: 0 0 1rem; }
 .note { font-size: 0.95rem; color: var(--graphite); }
 .panes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.5rem; }
 .pane label { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.4rem; }
+.pane.source { grid-column: 1 / -1; }
+.prose .wrap > .table-scroll.wide { max-width: 50rem; }
+.pane .hint { font-size: 0.9rem; color: var(--graphite); margin: 0 0 0.5rem; max-width: 46rem; }
+.pane.source textarea { min-height: 7rem; }
 textarea {
   width: 100%;
   font: 1rem/1.55 var(--serif);

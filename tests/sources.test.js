@@ -44,3 +44,34 @@ test("percent and euro values never support each other", () => {
   const r = status("Der Vorsteuergewinn stieg um 9,7 Prozent.", "de");
   assert.notEqual(r[0][1], "belegt");
 });
+
+// found in code review
+test("a falling value in the source does not confirm a rise", () => {
+  const src = indexSource("In € m\nNet revenues 30,064 32,326 (2,262) (7) %\nProfit before tax € -1.2 billion\n", { name: "t" });
+  assert.notEqual(checkSpeech("Die Erträge stiegen um 7 Prozent.", "de", src)[0].status, "belegt");
+  assert.equal(checkSpeech("Die Erträge sanken um 7 Prozent.", "de", src)[0].status, "belegt");
+  assert.notEqual(checkSpeech("Der Gewinn vor Steuern lag bei 1,2 Milliarden Euro.", "de", src)[0].status, "belegt");
+  assert.equal(checkSpeech("Vor Steuern stand ein Verlust von 1,2 Milliarden Euro.", "de", src)[0].status, "belegt");
+});
+
+test("a range is not a negative number", () => {
+  const src = indexSource("Capital efficiency: € 15  -20 billion of RWA reductions\n", { name: "t" });
+  assert.equal(checkSpeech("Die risikogewichteten Aktiva wollen wir um 15 bis 20 Milliarden Euro senken.", "de", src)[1].status, "belegt");
+});
+
+test("source positions count from the start of the whole text, across pages", () => {
+  const text = "Assets under management grew by € 73 billion.\fNet inflows were € 51 billion.\n";
+  const r = checkSpeech("Die Nettomittelzuflüsse betrugen 51 Milliarden Euro.", "de", indexSource(text, { name: "t" }))[0];
+  assert.equal(r.status, "belegt");
+  assert.equal(text.slice(r.source.start, r.source.end).trim(), "51 billion");
+});
+
+test("a list of footnote marks is not a figure", () => {
+  const src = indexSource("Assets under Management (in € bn)1,3 896 821\n", { name: "t" });
+  assert.notEqual(checkSpeech("Das verwaltete Vermögen stieg um 3 Milliarden Euro.", "de", src)[0].status, "belegt");
+});
+
+test("RWA inside a German word is no metric", () => {
+  const src = indexSource("Risk-weighted assets were € 18 billion.\n", { name: "t" });
+  assert.notEqual(checkSpeech("Die Vermögensverwaltung erzielte 18 Milliarden Euro.", "de", src)[0].status, "belegt");
+});

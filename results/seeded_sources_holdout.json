@@ -1,0 +1,1947 @@
+{
+ "split": "holdout",
+ "tally": {
+  "digit": {
+   "n": 232,
+   "abweichung": 50,
+   "flagged": 64,
+   "missed": 118
+  },
+  "swap": {
+   "n": 142,
+   "abweichung": 28,
+   "flagged": 62,
+   "missed": 52
+  },
+  "scale": {
+   "n": 123,
+   "abweichung": 9,
+   "flagged": 72,
+   "missed": 42
+  }
+ },
+ "by_event": {
+  "agm": {
+   "n": 497,
+   "abweichung": 87,
+   "flagged": 198,
+   "missed": 212
+  }
+ },
+ "total": {
+  "n": 497,
+  "abweichung": 87,
+  "flagged": 198,
+  "missed": 212
+ },
+ "missed_examples": [
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "21,5",
+   "to": "21,6",
+   "ctx": " Die bereinigten Kosten1 haben wir wie geplant auf 21,6 Milliarden Euro gesenkt",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p4: Adjusted costs ex. transformation charges, in € bn.2 21.6 22.8"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "21,5",
+   "to": "25,1",
+   "ctx": " Die bereinigten Kosten1 haben wir wie geplant auf 25,1 Milliarden Euro gesenkt",
+   "matched": "Release_Q4_2019_results.pdf p2: Noninterest expenses of 25.1 billion euros in 2019 including transformation charges of 1.1 billion euros, goodwill impai"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "Aber wichtig ist: Von den bis 2022 erwarteten Transformationskosten haben wir 71 Prozent bereits in den Ergebnissen von ",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p46: Cost/income ratio 72 % 81 % 93 % 71% N/M N/M 93 %"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "2,8",
+   "to": "2,9",
+   "ctx": "Und weil wir gleichzeitig konsequent die Kosten gesenkt haben, war das Ergebnis unterm Strich noch freundlicher: Der ber",
+   "matched": "Release_Q1_2020_results.pdf p6: General and administrative expenses 2,875 3,070 (196) (6)"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "2,8",
+   "to": "8,2",
+   "ctx": "Und weil wir gleichzeitig konsequent die Kosten gesenkt haben, war das Ergebnis unterm Strich noch freundlicher: Der ber",
+   "matched": "Release_Q4_2019_results.pdf p10: Total noninterest expenses 2,150 1,954 197 10 8,168 7,593 575 8"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "25",
+   "to": "25",
+   "ctx": "In mehreren Geschäftsfeldern haben wir Marktanteile gewonnen, und unser Vermögensverwalter DWS verzeichnete Nettomittelz",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p53: Net flows (in € bn) 25 (23) 16 48 N/M (38) N/M"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "60",
+   "to": "61",
+   "ctx": "Die Hälfte unserer Darlehen haben wir in Deutschland vergeben, und rund 61 Prozent davon sind gut besicherte private Bau",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p363: 63 508 1 0 Securities loaned 3,358 3 0 0 0 Other short-term borrowings 11,067 2,258 1,622 0 0 Long-term debt 3 34,449 16"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "506",
+   "to": "507",
+   "ctx": "So ist die Risikovorsorge im ersten Quartal zwar auf 507 Millionen Euro gestiegen",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p162: Provision for Credit Losses excluding country risk¹ 66 78 379 (17) 507"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "506",
+   "to": "506",
+   "ctx": "So ist die Risikovorsorge im ersten Quartal zwar auf 506 Milliarden Euro gestiegen",
+   "matched": "Release_Q1_2020_results.pdf p6: Provision for credit losses 506 140 366 N/M"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "25",
+   "to": "25",
+   "ctx": "Im ersten Quartal dieses Jahres haben wir bereits zusätzliche Kredite von 25 Millionen Euro ausgereicht, um so unseren K",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p186: Loans 3 312 574 426 171 96 606 2,877 25 5,092"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "40",
+   "to": "41",
+   "ctx": " Wir konnten im ersten Quartal die Erträge mit unseren 100 größten institutionellen Kunden weltweit im Jahresvergleich ",
+   "matched": "Release_Q4_2019_results.pdf p9: ange in % Change in % Net revenues: Fixed Income, Currency (FIC) Sales & Trading 1,188 909 280 31 5,534 5,646 (111) (2) "
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "17",
+   "to": "18",
+   "ctx": "Im Wealth Management, also dem Geschäft mit vermögenden Kunden, sind unsere Erträge ohne Sondereffekte sogar um 18 Proze",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p267: The Group applied the revenue recognition requirements of IAS 18, “Revenue” (IAS 18) in 2017"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "fünf",
+   "to": "fünf",
+   "ctx": "Über unsere Unternehmensbank wurden bereits rund 6.500 FördermittelKredite mit einem Gesamtvolumen von etwa fünf Million",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p47: Loans (gross of allowance for loan losses, in € bn) 118 113 112 5 5 1 1"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Wir haben bereits heute 31 Prozent weniger Managing Directors, also Kolleginnen und Kollegen auf der obersten Hierarchie",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p226: FTE (full-time equivalent) as of December 31, 2019"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "21,5",
+   "to": "25,1",
+   "ctx": "Deshalb halten wir auch an dem Ziel fest, die bereinigten Kosten bis 2022 von 25,1 Milliarden Euro im vergangenen Jahr a",
+   "matched": "Release_Q4_2019_results.pdf p2: Noninterest expenses of 25.1 billion euros in 2019 including transformation charges of 1.1 billion euros, goodwill impai"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "17",
+   "to": "18",
+   "ctx": "Deshalb halten wir auch an dem Ziel fest, die bereinigten Kosten bis 2022 von 21,5 Milliarden Euro im vergangenen Jahr a",
+   "matched": "Release_Q4_2019_results.pdf p9: goodwill and other intangible assets 0 0 0 N/M 0 0 0 N/M Restructuring activities 65 24 41 169 169 200 (31) (15) Total n"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "17",
+   "to": "71",
+   "ctx": "Deshalb halten wir auch an dem Ziel fest, die bereinigten Kosten bis 2022 von 21,5 Milliarden Euro im vergangenen Jahr a",
+   "matched": "Release_Q4_2019_results.pdf p13: lute Change (unless stated otherwise) Change in % Change in % Net revenues (179) 294 (473) N/M 208 1,878 (1,670) (89) Pr"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "17",
+   "to": "17",
+   "ctx": "Deshalb halten wir auch an dem Ziel fest, die bereinigten Kosten bis 2022 von 21,5 Milliarden Euro im vergangenen Jahr a",
+   "matched": "Release_Q1_2020_results.pdf p6: losses 506 140 366 N/M Noninterest expenses: Compensation and benefits 2,689 2,866 (176) (6) General and administrative "
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "30",
+   "to": "31",
+   "ctx": " Rund 31 Prozent der Erträge in unserem Währungsgeschäft gehen auf technologische Innovationen aus den vergangenen fünf",
+   "matched": "Release_Q4_2019_results.pdf p10: Fourth-quarter net revenueswere 671 million euros, up 31%, while f ull- year net revenues were 2.3 bil lion euros, up 7%"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "21.5",
+   "to": "21.6",
+   "ctx": " As planned, we reduced our adjusted costs to 21.6 billion euros",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p4: Adjusted costs ex. transformation charges, in € bn.2 21.6 22.8"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "21.5",
+   "to": "25.1",
+   "ctx": " As planned, we reduced our adjusted costs to 25.1 billion euros",
+   "matched": "Release_Q4_2019_results.pdf p2: Noninterest expenses of 25.1 billion euros in 2019 including transformation charges of 1.1 billion euros, goodwill impai"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "But what is important is that our 2019 results already absorbed 71 percent of the expected transformation-related costs ",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p46: Cost/income ratio 72 % 81 % 93 % 71% N/M N/M 93 %"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "And because we achieved disciplined cost-cutting at the same time, the picture for results looks even more encouraging: ",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p49: irment of goodwill and other intangible assets 0 0 0 0 N/M 0 N/M Restructuring activities 169 200 40 (31) (15) 160 N/M T"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2.8",
+   "to": "2.9",
+   "ctx": "And because we achieved disciplined cost-cutting at the same time, the picture for results looks even more encouraging: ",
+   "matched": "Release_Q1_2020_results.pdf p6: General and administrative expenses 2,875 3,070 (196) (6)"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "2.8",
+   "to": "8.2",
+   "ctx": "And because we achieved disciplined cost-cutting at the same time, the picture for results looks even more encouraging: ",
+   "matched": "Release_Q4_2019_results.pdf p10: Total noninterest expenses 2,150 1,954 197 10 8,168 7,593 575 8"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "25",
+   "to": "25",
+   "ctx": "In several businesses areas we have won market share and our asset manager DWS recorded net inflows of 25 million euros",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p53: Net flows (in € bn) 25 (23) 16 48 N/M (38) N/M"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "60",
+   "to": "61",
+   "ctx": "Half of our loans are to borrowers in Germany and some 61 percent of these are solid private mortgages",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p363: 63 508 1 0 Securities loaned 3,358 3 0 0 0 Other short-term borrowings 11,067 2,258 1,622 0 0 Long-term debt 3 34,449 16"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "240",
+   "to": "241",
+   "ctx": "At 12.8 percent, our Common Equity Tier 1 (CET1) capital ratio, as at March 31, was about 241 basis points higher than t",
+   "matched": "Release_Q1_2020_results.pdf p4: The CET1 capital ratiowas 12.8% a t quarter-end, compared to 13.6% at the end of 2019, and approximately 240 basis point"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "25",
+   "to": "25",
+   "ctx": "We already increased our loan volume by 25 million euros in the first quarter to help our clients through this difficult",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p186: Loans 3 312 574 426 171 96 606 2,877 25 5,092"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "7",
+   "to": "8",
+   "ctx": "We even managed to increase our first-quarter revenues in the Core Bank by 8 percent to 6.4 billion euros",
+   "matched": "Release_Q4_2019_results.pdf p3: Fourth -quarter revenues were 5.5 billion euros, up 5 % year-on-year, or 8% adjusted for specific revenue items"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "40",
+   "to": "41",
+   "ctx": " In the first quarter we managed to increase our revenues with our 100 most important institutional clients by over 41 ",
+   "matched": "Release_Q4_2019_results.pdf p9: ange in % Change in % Net revenues: Fixed Income, Currency (FIC) Sales & Trading 1,188 909 280 31 5,534 5,646 (111) (2) "
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "17",
+   "to": "18",
+   "ctx": "Wealth Management reported a rise in revenues excluding specific items of no less than 18 percent",
+   "matched": "Release_Q1_2020_results.pdf p8: Total net revenues 2,339 1,988 351 18"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "17",
+   "to": "71",
+   "ctx": "Wealth Management reported a rise in revenues excluding specific items of no less than 71 percent",
+   "matched": "Release_Q1_2020_results.pdf p11: in € m Absolute Change (unless stated otherwise) Q1 2020 Q1 2019 Change in % Net revenues: Management Fees 553 509 44 9 "
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "Our Corporate Bank has already handled applications for some 6,500 support loans with a total volume of around 6 billion",
+   "matched": "Release_Q4_2019_results.pdf p7: Total assets (in € bn) 228 215 13 6 228 215 13 6 Loans (gross of allowance for loan losses, in € bn) 118 113 5 5 118 113"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "5",
+   "to": "5",
+   "ctx": "Our Corporate Bank has already handled applications for some 6,500 support loans with a total volume of around 5 million",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p47: Loans (gross of allowance for loan losses, in € bn) 118 113 112 5 5 1 1"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "21.5",
+   "to": "21.6",
+   "ctx": "That’s why we're also sticking to our target to reduce adjusted costs from 21.6 billion euros last year to 17 billion eu",
+   "matched": "Deutsche_Bank_Annual_Report_2019.pdf p4: Adjusted costs ex. transformation charges, in € bn.2 21.6 22.8"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "21.5",
+   "to": "25.1",
+   "ctx": "That’s why we're also sticking to our target to reduce adjusted costs from 25.1 billion euros last year to 17 billion eu",
+   "matched": "Release_Q4_2019_results.pdf p2: Noninterest expenses of 25.1 billion euros in 2019 including transformation charges of 1.1 billion euros, goodwill impai"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "17",
+   "to": "18",
+   "ctx": "That’s why we're also sticking to our target to reduce adjusted costs from 21.5 billion euros last year to 18 billion eu",
+   "matched": "Release_Q4_2019_results.pdf p9: goodwill and other intangible assets 0 0 0 N/M 0 0 0 N/M Restructuring activities 65 24 41 169 169 200 (31) (15) Total n"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "17",
+   "to": "71",
+   "ctx": "That’s why we're also sticking to our target to reduce adjusted costs from 21.5 billion euros last year to 71 billion eu",
+   "matched": "Release_Q4_2019_results.pdf p13: lute Change (unless stated otherwise) Change in % Change in % Net revenues (179) 294 (473) N/M 208 1,878 (1,670) (89) Pr"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "17",
+   "to": "17",
+   "ctx": "That’s why we're also sticking to our target to reduce adjusted costs from 21.5 billion euros last year to 17 million eu",
+   "matched": "Release_Q1_2020_results.pdf p6: losses 506 140 366 N/M Noninterest expenses: Compensation and benefits 2,689 2,866 (176) (6) General and administrative "
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "30",
+   "to": "31",
+   "ctx": " About 31 percent of our FX revenues are based on technological innovations we implemented in the past five years",
+   "matched": "Release_Q4_2019_results.pdf p10: Fourth-quarter net revenueswere 671 million euros, up 31%, while f ull- year net revenues were 2.3 bil lion euros, up 7%"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "eine",
+   "to": "eine",
+   "ctx": "Weil wir im vergangenen Jahr mehr als eine Million Vorsteuergewinn erreicht haben",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: and other intangible assets 0 (0) 0 N/M 0 545 (545) N/M Restructuring activities 95 165 (70) (42) 413 126 287 N/M Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": " Wir haben in den 15 Monaten bis Ende März dieses Jahres mehr als 71 Milliarden Euro an nachhaltigen Finanzierungen und",
+   "matched": "Annual_Report_2020.pdf p22: We helped our clients raise more than € 83 billion of funding in sustainable bond instruments, of which Deutsche Bank un"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13.000",
+   "to": "13.001",
+   "ctx": "Fast 13.001 Mitarbeiter haben an rund 20.000 Tagen ehrenamtlich in sozialen Projekten gearbeitet",
+   "matched": "Annual_Report_2020.pdf p292: Accordingly, approximately 11,600 full-time equivalent employees (FTEs) moved from the Investment Bank, Private Bank and"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "16",
+   "to": "17",
+   "ctx": "So verzeichnete die Privatkundenbank in allen vier Quartalen 2020 Nettozuflüsse bei Anlageprodukten, die sich auf insges",
+   "matched": "Annual_Report_2020.pdf p50: Net Flows 2 (7) (2) (3) 20 17 4 30"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "16",
+   "to": "16",
+   "ctx": "So verzeichnete die Privatkundenbank in allen vier Quartalen 2020 Nettozuflüsse bei Anlageprodukten, die sich auf insges",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: Net flows (in € bn) 5 (6) 10 N/M 16 4 12 N/M"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "Außerdem verbuchte sie Nettoneukredite von 14 Milliarden Euro",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: Total assets (in € bn) 574 502 72 14 574 502 72 14 Loans (gross of allowance for loan losses, in € bn) 69 75 (6) (8) 69 "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "Außerdem verbuchte sie Nettoneukredite von 31 Milliarden Euro",
+   "matched": "Annual_Report_2020.pdf p167: As of year-end 2020, SCL mitigated the credit risk of € 30.9 billion of loans and lending- related commitments through s"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "793",
+   "to": "793",
+   "ctx": "Bei der DWS blicken wir ebenfalls auf ein erfolgreiches Jahr zurück: Unsere Vermögensverwaltung kam zum Jahresende auf e",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p13: Assets under Management (in € bn) 1 793 768 25 3 793 768 25 3"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1,8",
+   "to": "1,9",
+   "ctx": "Deshalb ist unsere Risikovorsorge im vergangenen Jahr auf 1,9 Milliarden Euro gestiegen",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: 34 Other (26) (6) (20) N/M (3) (144) 142 (98) Total net revenues 1,888 1,525 363 24 9,283 7,019 2,265 32 Provision for c"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1.600",
+   "to": "1.601",
+   "ctx": "In den vergangenen zwei Jahren haben wir zwei Milliarden Euro für unsere Kontrollbereiche aufgewendet, in Technologie in",
+   "matched": "Annual_Report_2020.pdf p234: Number of MRTs (FTE) 31 36 925 165 256 26 53 216 292 1,999 2,101"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "einer",
+   "to": "einer",
+   "ctx": "Insofern macht uns das Ergebnis stolz: Wir waren im Rezessionsjahr 2020 profitabel – mit einem Vorsteuergewinn von über ",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: and other intangible assets 0 (0) 0 N/M 0 545 (545) N/M Restructuring activities 95 165 (70) (42) 413 126 287 N/M Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "52",
+   "to": "25",
+   "ctx": "Besonders wichtig ist dabei: Unsere Geschäftsfelder, die wir fortführen wollen und als „Kernbank“ bezeichnen, haben ein ",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p1: Capital Release Unit maintains progress on de-risking  Risk weighted assets of 34 billion euros at year-end, down 25% i"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "1,6",
+   "to": "1,7",
+   "ctx": "Wir haben einen Quartalsgewinn von 1,7 Milliarden Euro vor Steuern und einer Milliarde Euro nach Steuern erreicht",
+   "matched": "Annual_Report_2020.pdf p316: tions 4,625 769 Price based Price 0 % 200 % Held for trading 2,813 2 Discounted cash flow Credit spread (bps) 21 544 Cor"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "1,6",
+   "to": "6,1",
+   "ctx": "Wir haben einen Quartalsgewinn von 6,1 Milliarden Euro vor Steuern und einer Milliarde Euro nach Steuern erreicht",
+   "matched": "Annual_Report_2020.pdf p186: through profit or loss 14,415 39,543 6,189 2,971 593 912 1,461 3,980 6,057 76,121"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "einer",
+   "to": "einer",
+   "ctx": "Wir haben einen Quartalsgewinn von 1,6 Milliarden Euro vor Steuern und einer Million Euro nach Steuern erreicht",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: and other intangible assets 0 (0) 0 N/M 0 545 (545) N/M Restructuring activities 95 165 (70) (42) 413 126 287 N/M Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "zwei",
+   "to": "zwei",
+   "ctx": "Und in der Kernbank lagen wir mit einem Vorsteuergewinn von zwei Millionen Euro im ersten Quartal sogar bei fast elf Pro",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p14: of goodwill and other intangible assets 0 0 0 N/M 0 0 0 N/M Restructuring activities (0) 0 (0) N/M 3 40 (38) (93) Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "Dabei konnten wir unsere Erträge gegenüber dem bereits guten Vorjahresquartal noch einmal um 15 Prozent auf 7,2 Milliard",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p1:  Full year 2020 Group net revenues rose 4% to 24.0 billion euros  Fourth quarter Group net revenues grew 2% to 5.5 bil"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "14",
+   "to": "41",
+   "ctx": "Dabei konnten wir unsere Erträge gegenüber dem bereits guten Vorjahresquartal noch einmal um 41 Prozent auf 7,2 Milliard",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p16: (unless stated otherwise) 2020 2019 Change in % 2020 2019 Change in % Net revenues (65) (180) 114 (64) (225) 217 (442) N"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "7,2",
+   "to": "2,7",
+   "ctx": "Dabei konnten wir unsere Erträge gegenüber dem bereits guten Vorjahresquartal noch einmal um 14 Prozent auf 2,7 Milliard",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p6: 637 519 118 23 Capital Release Unit (CRU) 81 (57) 138 N/M Corporate & Other (C&O) (74) 43 (116) N/M Total net revenues 7"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "25",
+   "to": "26",
+   "ctx": "Bereits in den jüngsten vier Quartalen haben wir in unserer Kernbank ohne Sondereffekte Erträge von 26 Milliarden Euro e",
+   "matched": "Annual_Report_2020.pdf p460: Total net revenues 24,028 23,165 25,316 26,447 30,014"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "25",
+   "to": "52",
+   "ctx": "Bereits in den jüngsten vier Quartalen haben wir in unserer Kernbank ohne Sondereffekte Erträge von 52 Milliarden Euro e",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: & Trading 1,382 1,181 201 17 7,088 5,525 1,563 28 Debt Origination 316 261 56 21 1,542 1,119 423 38 Equity Origination 1"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "25",
+   "to": "25",
+   "ctx": "Bereits in den jüngsten vier Quartalen haben wir in unserer Kernbank ohne Sondereffekte Erträge von 25 Millionen Euro er",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: evenues: Fixed Income, Currency (FIC) Sales & Trading 1,382 1,181 201 17 7,088 5,525 1,563 28 Debt Origination 316 261 5"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "600",
+   "to": "601",
+   "ctx": "Dieses Jahr kostet uns das im Jahresvergleich in beiden Sparten schätzungsweise mehr als 601 Millionen Euro an Erträgen",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p11: First-quarter net revenues were € 637 million, a 23% increase over the prior year period"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "600",
+   "to": "600",
+   "ctx": "Dieses Jahr kostet uns das im Jahresvergleich in beiden Sparten schätzungsweise mehr als 600 Milliarden Euro an Erträgen",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p12: Total net revenues 637 519 118 23"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "e unser Anleihen- und Währungsgeschäft mit Kunden ausbauen, mit denen wir besonders intensiv zusammenarbeiten: Bei unser",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p1: 24.0 billion euros  Fourth quarter Group net revenues grew 2% to 5.5 billion euros  Core Bank full year net revenues u"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "30",
+   "to": "31",
+   "ctx": "Auch im Beratungs- und Emissionsgeschäft sind wir besser unterwegs als das Gros der Wettbewerber: Im ersten Quartal habe",
+   "matched": "Annual_Report_2020.pdf p379: interests (share of capital). Third parties also hold ownership interests in 208 (2019 : 207) of the consolidated entiti"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "64",
+   "to": "65",
+   "ctx": "Bereits 2020 lag die bereinigte Kosten-Ertrags-Quote der DWS bei 65 Prozent",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: ion and benefits 429 504 (75) (15) 1,906 1,983 (76) (4) General and administrative expenses 831 978 (147) (15) 3,493 4,2"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "64",
+   "to": "46",
+   "ctx": "Bereits 2020 lag die bereinigte Kosten-Ertrags-Quote der DWS bei 46 Prozent",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p7: 78 2,167 11 0 Asset Management (AM) 637 519 118 23 Corporate & Other (C&O) (74) 43 (116) N/M Total net revenues 7,152 6,"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "And not just because we reported a pre-tax profit of more than 2 billion euros in 2020, started 2021 with the best quart",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p9: 95 (3) (1) General and administrative expenses 1,113 977 136 14 Impairment of goodwill and other intangible assets 0 0 0"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "1",
+   "to": "1",
+   "ctx": "And not just because we reported a pre-tax profit of more than 1 million euros in 2020, started 2021 with the best quart",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: and other intangible assets 0 (0) 0 N/M 0 545 (545) N/M Restructuring activities 95 165 (70) (42) 413 126 287 N/M Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "40",
+   "to": "41",
+   "ctx": " We finance investments in economic progress - so we granted about 41 billion euros in business loans last year",
+   "matched": "Annual_Report_2020.pdf p2: Ratios Post-tax return on average shareholders’ equity 0.2 % (9.5) % Provision for credit losses as % of average loans, "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "40",
+   "to": "40",
+   "ctx": " We finance investments in economic progress - so we granted about 40 million euros in business loans last year",
+   "matched": "Annual_Report_2020.pdf p252: Loans to banks 38 56 51 (18) (33)"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "12",
+   "to": "13",
+   "ctx": " We were the most active bank in the KfW loan programme, helping our clients gain access to more than 13 billion euros",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p4: This included net inflows of investment products, across four consecutive quarters, of 16 billion euros, net new client "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "12",
+   "to": "21",
+   "ctx": " We were the most active bank in the KfW loan programme, helping our clients gain access to more than 21 billion euros",
+   "matched": "Annual_Report_2020.pdf p152: Revocable and irrevocable lending commitments and other credit related commitments⁷ 215,877 214,898 − 15,345 5,779 21,12"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "12",
+   "to": "12",
+   "ctx": " We were the most active bank in the KfW loan programme, helping our clients gain access to more than 12 million euros",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p9: Total assets (in € bn) 574 653 (79) (12) Loans (gross of allowance for loan losses, in € bn) 71 87 (16) (18) Employees ("
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": " In the 15 months to the end of March this year, we facilitated more than 71 billion euros in sustainable finance and s",
+   "matched": "Annual_Report_2020.pdf p22: We helped our clients raise more than € 83 billion of funding in sustainable bond instruments, of which Deutsche Bank un"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13,000",
+   "to": "13,001",
+   "ctx": " Despite the substantial professional and personal challenges that everyone working at our bank faced, we continued to ",
+   "matched": "Annual_Report_2020.pdf p292: Accordingly, approximately 11,600 full-time equivalent employees (FTEs) moved from the Investment Bank, Private Bank and"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3.7",
+   "to": "3.8",
+   "ctx": "challenges that everyone working at our bank faced, we continued to engage in social initiatives last year, investing al",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p8: Total assets (in € bn) 237 229 9 4 237 229 9 4 Loans (gross of allowance for loan losses, in € bn) 114 119 (5) (4) 114 1"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "3.7",
+   "to": "7.3",
+   "ctx": "challenges that everyone working at our bank faced, we continued to engage in social initiatives last year, investing al",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p8: Total assets (in € bn) 237 229 9 4 237 229 9 4 Loans (gross of allowance for loan losses, in € bn) 114 119 (5) (4) 114 1"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "3.7",
+   "to": "3.7",
+   "ctx": "challenges that everyone working at our bank faced, we continued to engage in social initiatives last year, investing al",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p12: Employees (full- time equivalent) 3,945 3,889 56 1"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "16",
+   "to": "17",
+   "ctx": "In all four quarters last year we saw net inflows into investment products in our Private Bank, totalling 17 billion eur",
+   "matched": "Annual_Report_2020.pdf p50: Net Flows 2 (7) (2) (3) 20 17 4 30"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "16",
+   "to": "16",
+   "ctx": "In all four quarters last year we saw net inflows into investment products in our Private Bank, totalling 16 million eur",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: Net flows (in € bn) 5 (6) 10 N/M 16 4 12 N/M"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13",
+   "to": "14",
+   "ctx": "It also achieved net new client loans of 14 billion euros",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: Total assets (in € bn) 574 502 72 14 574 502 72 14 Loans (gross of allowance for loan losses, in € bn) 69 75 (6) (8) 69 "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "13",
+   "to": "31",
+   "ctx": "It also achieved net new client loans of 31 billion euros",
+   "matched": "Annual_Report_2020.pdf p167: As of year-end 2020, SCL mitigated the credit risk of € 30.9 billion of loans and lending- related commitments through s"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "793",
+   "to": "793",
+   "ctx": "Assets under management in our Asset Management division rose to 793 million euros at the end of 2020",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p13: Assets under Management (in € bn) 1 793 768 25 3 793 768 25 3"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "4.5",
+   "to": "4.6",
+   "ctx": "This means annual costs were nearly 4.6 billion euros lower than in 2017",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: (20) N/M (3) (144) 142 (98) Total net revenues 1,888 1,525 363 24 9,283 7,019 2,265 32 Provision for credit losses 30 38"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "4.5",
+   "to": "5.4",
+   "ctx": "This means annual costs were nearly 5.4 billion euros lower than in 2017",
+   "matched": "Annual_Report_2020.pdf p298: Total interest expense measured at amortized cost 4,633 8,030 7,534"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "4.5",
+   "to": "4.5",
+   "ctx": "This means annual costs were nearly 4.5 million euros lower than in 2017",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: (20) N/M (3) (144) 142 (98) Total net revenues 1,888 1,525 363 24 9,283 7,019 2,265 32 Provision for credit losses 30 38"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1.8",
+   "to": "1.9",
+   "ctx": "That is why our credit loss provisions for 2020 increased to 1.9 billion euros",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: 34 Other (26) (6) (20) N/M (3) (144) 142 (98) Total net revenues 1,888 1,525 363 24 9,283 7,019 2,265 32 Provision for c"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "75",
+   "to": "76",
+   "ctx": "Capital Release Unit has continued to shrink its balance sheet, more than halving its risk-weighted assets compared with",
+   "matched": "Annual_Report_2020.pdf p2: 69 73 Leverage exposure, in € bn"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1,600",
+   "to": "1,601",
+   "ctx": "In the past two years we have spent 2 billion euros on our control functions, invested in technology and hired more peop",
+   "matched": "Annual_Report_2020.pdf p234: Number of MRTs (FTE) 31 36 925 165 256 26 53 216 292 1,999 2,101"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "So we are proud of our results: we were profitable in 2020, a year of recession, with a pre-tax profit of more than 2 bi",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p9: 95 (3) (1) General and administrative expenses 1,113 977 136 14 Impairment of goodwill and other intangible assets 0 0 0"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "1",
+   "to": "1",
+   "ctx": "So we are proud of our results: we were profitable in 2020, a year of recession, with a pre-tax profit of more than 1 mi",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: and other intangible assets 0 (0) 0 N/M 0 545 (545) N/M Restructuring activities 95 165 (70) (42) 413 126 287 N/M Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "624",
+   "to": "624",
+   "ctx": "So we are proud of our results: we were profitable in 2020, a year of recession, with a pre-tax profit of more than 1 bi",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p6: Profit (loss) 189 (1,483) 1,672 N/M 624 (5,265) 5,888 N/M"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "52",
+   "to": "25",
+   "ctx": "One especially important element here is that those businesses that we want to continue, our Core Bank, generated adjust",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p1: Capital Release Unit maintains progress on de-risking  Risk weighted assets of 34 billion euros at year-end, down 25% i"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1.6",
+   "to": "1.7",
+   "ctx": "We reported a quarterly profit for the Group of 1.7 billion euros before tax and 1 billion euros after tax",
+   "matched": "Annual_Report_2020.pdf p316: tions 4,625 769 Price based Price 0 % 200 % Held for trading 2,813 2 Discounted cash flow Credit spread (bps) 21 544 Cor"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "1.6",
+   "to": "6.1",
+   "ctx": "We reported a quarterly profit for the Group of 6.1 billion euros before tax and 1 billion euros after tax",
+   "matched": "Annual_Report_2020.pdf p186: through profit or loss 14,415 39,543 6,189 2,971 593 912 1,461 3,980 6,057 76,121"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1",
+   "to": "2",
+   "ctx": "We reported a quarterly profit for the Group of 1.6 billion euros before tax and 2 billion euros after tax",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p9: 95 (3) (1) General and administrative expenses 1,113 977 136 14 Impairment of goodwill and other intangible assets 0 0 0"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "1",
+   "to": "1",
+   "ctx": "We reported a quarterly profit for the Group of 1.6 billion euros before tax and 1 million euros after tax",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p12: and other intangible assets 0 (0) 0 N/M 0 545 (545) N/M Restructuring activities 95 165 (70) (42) 413 126 287 N/M Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "600",
+   "to": "601",
+   "ctx": "These were the best results in seven years, despite booking almost 601 million euros in bank levies in the first quarter",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p13: Profit (loss) before tax 157 177 (20) (11) 544 468 76 16"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "600",
+   "to": "600",
+   "ctx": "These were the best results in seven years, despite booking almost 600 billion euros in bank levies in the first quarter",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p13: Profit (loss) before tax 157 177 (20) (11) 544 468 76 16"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "In the Core Bank, with pre-tax profit at 3 billion euros, our Q1 return on tangible equity is almost 11 percent, which t",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p9: credit losses 0 243 (242) (100) Noninterest expenses: Compensation and benefits 492 495 (3) (1) General and administrati"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "2",
+   "to": "2",
+   "ctx": "In the Core Bank, with pre-tax profit at 2 million euros, our Q1 return on tangible equity is almost 11 percent, which t",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p14: of goodwill and other intangible assets 0 0 0 N/M 0 0 0 N/M Restructuring activities (0) 0 (0) N/M 3 40 (38) (93) Total "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "11",
+   "to": "12",
+   "ctx": "In the Core Bank, with pre-tax profit at 2 billion euros, our Q1 return on tangible equity is almost 12 percent, which t",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p2: sted profit before tax , which excludes specific revenue items, transformation charges, impairments of goodwill and inta"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "7.2",
+   "to": "7.3",
+   "ctx": "At the same time, we managed to grow our revenues to 7.3 billion euros in Q1 2021, a 14 percent increase on what was alr",
+   "matched": "Annual_Report_2020.pdf p456: Revenues excluding specific items 5,221 7,295 8,153 2,187 1,911 (142) 24,625"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "7.2",
+   "to": "2.7",
+   "ctx": "At the same time, we managed to grow our revenues to 2.7 billion euros in Q1 2021, a 14 percent increase on what was alr",
+   "matched": "Q1_2021_Release_engl._28.4.2021.pdf p6: 637 519 118 23 Capital Release Unit (CRU) 81 (57) 138 N/M Corporate & Other (C&O) (74) 43 (116) N/M Total net revenues 7"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "14",
+   "to": "15",
+   "ctx": "At the same time, we managed to grow our revenues to 7.2 billion euros in Q1 2021, a 15 percent increase on what was alr",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: 560 34 Other (26) (6) (20) N/M (3) (144) 142 (98) Total net revenues 1,888 1,525 363 24 9,283 7,019 2,265 32 Provision f"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "14",
+   "to": "41",
+   "ctx": "At the same time, we managed to grow our revenues to 7.2 billion euros in Q1 2021, a 41 percent increase on what was alr",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p16: (unless stated otherwise) 2020 2019 Change in % 2020 2019 Change in % Net revenues (65) (180) 114 (64) (225) 217 (442) N"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "It is a phase in which we aim to achieve two main goals: we strive to achieve a post-tax return on tangible equity of 9 ",
+   "matched": "Annual_Report_2020.pdf p24: IB’s strategy will continue to focus upon the core priorities, building on the franchise’s key strengths and optimizing "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "25",
+   "to": "26",
+   "ctx": "Over the most recent four quarters our Core Bank already booked revenues of 26 billion euros before adjustments for spec",
+   "matched": "Annual_Report_2020.pdf p460: Total net revenues 24,028 23,165 25,316 26,447 30,014"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "25",
+   "to": "52",
+   "ctx": "Over the most recent four quarters our Core Bank already booked revenues of 52 billion euros before adjustments for spec",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: & Trading 1,382 1,181 201 17 7,088 5,525 1,563 28 Debt Origination 316 261 56 21 1,542 1,119 423 38 Equity Origination 1"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "25",
+   "to": "25",
+   "ctx": "Over the most recent four quarters our Core Bank already booked revenues of 25 million euros before adjustments for spec",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: evenues: Fixed Income, Currency (FIC) Sales & Trading 1,382 1,181 201 17 7,088 5,525 1,563 28 Debt Origination 316 261 5"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "600",
+   "to": "601",
+   "ctx": "This year, this is expected to cost us more than 601 million euros in revenues year on year in these divisions",
+   "matched": "Annual_Report_2020.pdf p29: Adjusting for transformation charges of € 328 million, restructuring and severance expenses of € 671 million and specifi"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "600",
+   "to": "600",
+   "ctx": "This year, this is expected to cost us more than 600 billion euros in revenues year on year in these divisions",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p6: PB) 1,982 2,003 (21) (1) 8,126 8,206 (80) (1) Asset Management (AM) 599 671 (72) (11) 2,229 2,332 (103) (4) Capital Rele"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "15",
+   "to": "16",
+   "ctx": "In the first quarter, net new business ran to 16 billion euros, a record number and already halfway towards our ambition",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p4: This included net inflows of investment products, across four consecutive quarters, of 16 billion euros, net new client "
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "We successfully extended our FIC business with those clients we work most closely with: revenues generated by our 100 la",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p9: Fixed Income & Currency (FIC) Sales & Trading revenues of 1.4 billion euros grew by 17%, and by 21% ex-specific items, t"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "30",
+   "to": "31",
+   "ctx": "In our Origination & Advisory business, we have also outperformed many of our peers: in the first quarter, we grew our m",
+   "matched": "Annual_Report_2020.pdf p379: interests (share of capital). Third parties also hold ownership interests in 208 (2019 : 207) of the consolidated entiti"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "64",
+   "to": "65",
+   "ctx": "In 2020, DWS’s adjusted costincome ratio was 65 percent",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p10: ion and benefits 429 504 (75) (15) 1,906 1,983 (76) (4) General and administrative expenses 831 978 (147) (15) 3,493 4,2"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "64",
+   "to": "46",
+   "ctx": "In 2020, DWS’s adjusted costincome ratio was 46 percent",
+   "matched": "Q4_2020_Release_ENG_04.02.2021.pdf p15: Noninterest expenses were 373 million euros in the quarter, down 46% year-on-year and down 3% versus the third quarter o"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "8",
+   "to": "9",
+   "ctx": "We remain firmly committed to our goal of an 9 percent post-tax return on tangible equity",
+   "matched": "Annual_Report_2020.pdf p24: IB’s strategy will continue to focus upon the core priorities, building on the franchise’s key strengths and optimizing "
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "2,5",
+   "to": "2,6",
+   "ctx": "Wir haben einen Nettogewinn von 2,6 Milliarden Euro erzielt, den höchsten seit einem Jahrzehnt",
+   "matched": "Annual_Report_2021.pdf p216: irment of goodwill and other intangible assets 23 5 0 1,037 Restructuring activities 10 261 485 644 Total noninterest ex"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "400",
+   "to": "401",
+   "ctx": "Das entspricht einer Ausschüttung von rund 401 Millionen Euro",
+   "matched": "Annual_Report_2021.pdf p5: This corresponds to a total distribution of around € 400 million"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "300",
+   "to": "301",
+   "ctx": "Zudem haben wir im März und April bereits Aktien für insgesamt etwa 301 Millionen Euro zurückgekauft",
+   "matched": "Annual_Report_2021.pdf p350: Central bank funds purchased and securities sold under repurchase agreements 297 450 747"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "Die Gesamtkosten haben wir in der gleichen Zeit ebenfalls um 3 Milliarden gesenkt",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p11: g 181 183 (2) (1) 726 747 (21) (3) Total net revenues 1,352 1,226 126 10 5,150 5,146 4 0 Provision for credit losses 47 "
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "2",
+   "to": "2",
+   "ctx": "Die Gesamtkosten haben wir in der gleichen Zeit ebenfalls um 2 Millionen gesenkt",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p11: Total noninterest expenses 1,077 1,001 76 8 4,153 4,243 (90) (2)"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "0,3",
+   "to": "3,0",
+   "ctx": "Kredite in Russland machen weniger als 3,0 Prozent unseres gesamten Kreditbuchs aus",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p5: A lower net releasefor performing ( Stage 1 and 2) loans of € 5 million, down from a net release of € 101 million in the"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "7,3",
+   "to": "3,7",
+   "ctx": "Im ersten Quartal dieses Jahres haben wir auf diesem Weg einen weiteren Schritt gemacht: Unsere Erträge sind auf 3,7 Mil",
+   "matched": "Annual_Report_2021.pdf p344: ributable to non-controlling interests 161 117 Accumulated non-controlling interests of the subsidiary 1,545 1,412 Divid"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "Wie wir bereits nach dem ersten Quartal erklärt hatten, ist unser Ziel, dieses Jahr ein Aufwand-Ertrag-Verhältnis von 71",
+   "matched": "Deutsche_Bank_Q1_2022_Media_Release.pdf p2: The cost/income ratio was 69%, versus 71% in the prior year quarter"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "30",
+   "to": "31",
+   "ctx": "Erfüllen sich unsere Erwartungen, werden wir im Jahr 2025 eine Bank sein, die rund 31 Milliarden Euro an Erträgen erziel",
+   "matched": "Annual_Report_2021.pdf p7: We have set ourselves further financial targets for this: we aim to increase our revenues on average by 3.5 to 4.5 % ann"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "30",
+   "to": "30",
+   "ctx": "Erfüllen sich unsere Erwartungen, werden wir im Jahr 2025 eine Bank sein, die rund 30 Millionen Euro an Erträgen erzielt",
+   "matched": "Annual_Report_2021.pdf p471: Total Specific revenue items (16) 28 26 0 (8) 0 30"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "62,5",
+   "to": "62,6",
+   "ctx": "Wir streben deshalb an, unser Aufwand-Ertrag-Verhältnis bis 2025 auf weniger als 62,6 Prozent zu senken, indem wir unser",
+   "matched": "Annual_Report_2021.pdf p196: through profit or loss 1,316 47 17 1 62 0 18 34 77 1,572"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "62,5",
+   "to": "65,2",
+   "ctx": "Wir streben deshalb an, unser Aufwand-Ertrag-Verhältnis bis 2025 auf weniger als 65,2 Prozent zu senken, indem wir unser",
+   "matched": "Annual_Report_2021.pdf p270: through profit or loss 0 91 49 0 436 0"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Wir streben bis Ende 2025 eine Nachsteuerrendite auf das materielle Eigenkapital von mehr als 11 Prozent an",
+   "matched": "Deutsche_Bank_Q1_2022_Media_Release.pdf p2: Assuming a three- month pro rata (three twelfths) share of full year bank lev ies, Core Bank post-tax RoTE1 would have b"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6,000",
+   "to": "6,001",
+   "ctx": "Since the outbreak of the war, he has driven more than 6,001 kilometers between Bucharest and other Romanian cities, pic",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p13: Employees (full- time equivalent) 7,202 7,584 (382) (5) 7,202 7,584 (382) (5)"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "We have also reduced total costs by 3 billion in the same period",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p11: g 181 183 (2) (1) 726 747 (21) (3) Total net revenues 1,352 1,226 126 10 5,150 5,146 4 0 Provision for credit losses 47 "
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "2",
+   "to": "2",
+   "ctx": "We have also reduced total costs by 2 million in the same period",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p11: Total noninterest expenses 1,077 1,001 76 8 4,153 4,243 (90) (2)"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "97",
+   "to": "98",
+   "ctx": "And this is even after another 1.5 billion euros in transformation-related effects last year, meaning we have already bo",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p13: General and administrative expenses 886 789 98 12 3,583 3,323 260 8"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "97",
+   "to": "79",
+   "ctx": "And this is even after another 1.5 billion euros in transformation-related effects last year, meaning we have already bo",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p3: The Core Bank’s cost/income ratio was 79%, unchanged from 2020"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "0.3",
+   "to": "3.0",
+   "ctx": "Loans in Russia account for less than 3.0 percent of our total loan book",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p5: A lower net releasefor performing ( Stage 1 and 2) loans of € 5 million, down from a net release of € 101 million in the"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "0.5",
+   "to": "0.6",
+   "ctx": "And in the first quarter, we again reduced net lending in Russia to 0.6 billion euros",
+   "matched": "Annual_Report_2021.pdf p351: On a net basis, after taking into account guarantees and asset collateral, the loan exposure amounted to € 0.6 billion"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "0.5",
+   "to": "5.0",
+   "ctx": "And in the first quarter, we again reduced net lending in Russia to 5.0 billion euros",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p15: Total assets (in € bn) 310 297 14 5 310 297 14 5 Loans (gross of allowance for loan losses, in € bn) 254 237 17 7 254 23"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "0.5",
+   "to": "0.5",
+   "ctx": "And in the first quarter, we again reduced net lending in Russia to 0.5 million euros",
+   "matched": "Annual_Report_2021.pdf p282: Loans 471,319 476,674 0 13,682 462,991"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "2",
+   "to": "3",
+   "ctx": "By operating more profitably, we have increased the tangible book value per share by almost 3 euros to around 25 euros s",
+   "matched": "Annual_Report_2021.pdf p284: 3 The Group received dividends from Harvest Fund Management Co., Ltd"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "25",
+   "to": "52",
+   "ctx": "By operating more profitably, we have increased the tangible book value per share by almost 2 euros to around 52 euros s",
+   "matched": "Q4 2021_Media Release_27.01.2022.pdf p8: Profit (loss) attributable to noncontrolling interests 52 42 10 24 144 129 15 12"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "7.3",
+   "to": "3.7",
+   "ctx": "It confirms that we are on the right track and we made further progress in the first quarter of this year, where our net",
+   "matched": "Annual_Report_2021.pdf p344: ributable to non-controlling interests 161 117 Accumulated non-controlling interests of the subsidiary 1,545 1,412 Divid"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1.2",
+   "to": "1.3",
+   "ctx": "We achieved a pre-tax profit of 1.7 billion euros and a net profit of 1.3 billion euros, more than in any quarter since ",
+   "matched": "Annual_Report_2021.pdf p210: ance of other ordinary income/expenses (658) (752) 94 (12) Extraordinary result (145) 779 (924) N/M Releases from/(Addit"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "70",
+   "to": "71",
+   "ctx": "As we mentioned in our first quarter disclosure, the environment for our 71 percent cost-income ratio target for 2022 is",
+   "matched": "Deutsche_Bank_Q1_2022_Media_Release.pdf p2: The cost/income ratio was 69%, versus 71% in the prior year quarter"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "30",
+   "to": "31",
+   "ctx": "If we meet our expectations, in 2025 we will be a bank generating around 31 billion euros in revenues",
+   "matched": "Annual_Report_2021.pdf p7: We have set ourselves further financial targets for this: we aim to increase our revenues on average by 3.5 to 4.5 % ann"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "30",
+   "to": "30",
+   "ctx": "If we meet our expectations, in 2025 we will be a bank generating around 30 million euros in revenues",
+   "matched": "Annual_Report_2021.pdf p471: Total Specific revenue items (16) 28 26 0 (8) 0 30"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "62.5",
+   "to": "62.6",
+   "ctx": "We therefore want to reduce our cost-income ratio to less than 62.6 percent by 2025 by investing our efficiency gains in",
+   "matched": "Annual_Report_2021.pdf p43: Cost/income ratio 82 % 58 % 92 % 68 % N/M N/M 88 %"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "62.5",
+   "to": "65.2",
+   "ctx": "We therefore want to reduce our cost-income ratio to less than 65.2 percent by 2025 by investing our efficiency gains in",
+   "matched": "Annual_Report_2021.pdf p43: Cost/income ratio 82 % 58 % 92 % 68 % N/M N/M 88 %"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "We aim to achieve a post-tax return on tangible equity of more than 11 percent by the end of 2025",
+   "matched": "Deutsche_Bank_Q1_2022_Media_Release.pdf p2: Assuming a three- month pro rata (three twelfths) share of full year bank lev ies, Core Bank post-tax RoTE1 would have b"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "fünf",
+   "to": "fünf",
+   "ctx": "Wir haben vor Steuern mehr als fünf Millionen Euro Gewinn erzielt",
+   "matched": "Annual-Report-2023.pdf p217: value through profit or loss 16 607 5 27 0 616 62 38 1,270 2,640"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "90.000",
+   "to": "90.001",
+   "ctx": "Dieses Selbstverständnis muss uns jeden Tag leiten, und es gilt für alle unsere rund 90.001 Mitarbeitenden weltweit",
+   "matched": "Annual-Report-2023.pdf p387: The average number of effective staff employed in 2023 was 87,777 (2022: 85,143) of whom 39,114 (2022: 37,815) were"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Weil unsere Kunden mehr Geschäft mit uns machen, sind unsere Erträge um 7 Prozent auf fast 29 Milliarden Euro gestiegen",
+   "matched": "2024-04-25-Q1-Media-Release-engl.pdf p3: Fixed Income & Currencies (FIC) revenues were up 7% to € 2.5 billion"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "Gleichzeitig sind wir bei den Ausgaben diszipliniert geblieben – die bereinigten Kosten sind mit 4 Prozent langsamer gew",
+   "matched": "Annual-Report-2023.pdf p2: nancial Measures” of this report 2 Twelve months period until the end of the respective reporting period compared to ful"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "23.400",
+   "to": "23.401",
+   "ctx": "Und es gibt noch eine weitere Zahl, auf die ich stolz bin: Weltweit haben sich im vergangenen Jahr mehr als 23.401 Mitar",
+   "matched": "Annual-Report-2023.pdf p52: Employees (full-time equivalent) 25,520 19,979 38,451 4,962 1,218 90,130"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "150",
+   "to": "151",
+   "ctx": "Wir sind in 57 Ländern vertreten und unsere Mitarbeitenden repräsentieren mehr als 151 Nationalitäten",
+   "matched": "Annual-Report-2023.pdf p292: Restructuring – Staff related 178 (117) 241"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "150",
+   "to": "105",
+   "ctx": "Wir sind in 57 Ländern vertreten und unsere Mitarbeitenden repräsentieren mehr als 105 Nationalitäten",
+   "matched": "Annual-Report-2023.pdf p62: Employees (front office, full-time equivalent) 2,023 2,024 1,913 (2) (0) 111 6"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "Wir haben unseren Gewinn gegenüber dem Vorjahr um 11 Prozent gesteigert",
+   "matched": "Annual-Report-2023.pdf p47: financial assets/liabilities at fair value through profit or loss 18,549 16,649 14,200 1,899 11 2,450 17"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "7,8",
+   "to": "8,7",
+   "ctx": "Wir haben unsere Erträge trotz der erwarteten Normalisierung des Zinsumfelds leicht gesteigert, auf 8,7 Milliarden Euro",
+   "matched": "Annual-Report-2023.pdf p506: Revenues excluding specific items 6,337 9,968 8,723 2,608 (898) 26,737"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Und wir konnten die bereinigten Kosten im Vergleich zum Vorjahresquartal um 7 Prozent auf 5,0 Milliarden Euro senken – h",
+   "matched": "Annual-Report-2023.pdf p55: Total noninterest expenses 4,466 4,188 4,547 278 7 (358) (8)"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "5,0",
+   "to": "5,0",
+   "ctx": "Und wir konnten die bereinigten Kosten im Vergleich zum Vorjahresquartal um 6 Prozent auf 5,0 Millionen Euro senken – ha",
+   "matched": "Annual-Report-2023.pdf p50: Other expenses 899 943 938 (44) (5) 5 0"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "Das würde uns Ende 2025 auf ein Ertragsniveau von rund 33 Milliarden Euro bringen",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "32",
+   "to": "23",
+   "ctx": "Das würde uns Ende 2025 auf ein Ertragsniveau von rund 23 Milliarden Euro bringen",
+   "matched": "Annual-Report-2023.pdf p55: Total net revenues 7,716 6,337 5,153 1,379 22 1,185 23"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "scale",
+   "from": "32",
+   "to": "32",
+   "ctx": "Das würde uns Ende 2025 auf ein Ertragsniveau von rund 32 Millionen Euro bringen",
+   "matched": "Annual-Report-2023.pdf p274: From the date of acquisition, Numis contributed € 31 million of revenues and a € 1 million net loss after tax to the Gro"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "20",
+   "to": "21",
+   "ctx": "Dieses Niveau sehen wir bei rund 21 Milliarden Euro im Jahr, und wir wollen es 2025 erreichen",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 20 billion in costs, with € 1.3 billion savings from measures completed"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "62,5",
+   "to": "62,6",
+   "ctx": "Wir streben zudem bis Ende 2025 weiterhin eine Aufwand-Ertrag-Relation unter 62,6 Prozent an",
+   "matched": "Annual-Report-2023.pdf p24: – Post-tax Return on Average Tangible Equity of above 10% for the Group – Compound annual growth rate of revenues betwee"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "62,5",
+   "to": "65,2",
+   "ctx": "Wir streben zudem bis Ende 2025 weiterhin eine Aufwand-Ertrag-Relation unter 65,2 Prozent an",
+   "matched": "Annual-Report-2023.pdf p24: – Post-tax Return on Average Tangible Equity of above 10% for the Group – Compound annual growth rate of revenues betwee"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "5",
+   "to": "6",
+   "ctx": "We made pre-tax profit of more than 6 billion euros",
+   "matched": "Annual-Report-2023.pdf p509: Profit (loss) before tax excluding nonoperating costs 6,789 6,068 4,329"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "90,000",
+   "to": "90,001",
+   "ctx": "This self-image must guide us every day, and it applies to all our circa 90,001 employees worldwide",
+   "matched": "Annual-Report-2023.pdf p387: The average number of effective staff employed in 2023 was 87,777 (2022: 85,143) of whom 39,114 (2022: 37,815) were"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "Our clients conducted more business with us, which meant that our revenues increased by 7 percent to almost 29 billion e",
+   "matched": "2024-04-25-Q1-Media-Release-engl.pdf p3: Fixed Income & Currencies (FIC) revenues were up 7% to € 2.5 billion"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "3",
+   "to": "4",
+   "ctx": "At the same time, we have remained disciplined in terms of spending, with adjusted costs growing at a slower rate than i",
+   "matched": "Annual-Report-2023.pdf p2: nancial Measures” of this report 2 Twelve months period until the end of the respective reporting period compared to ful"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "23,400",
+   "to": "23,401",
+   "ctx": "And there is another figure that I am proud of: last year, more than 23,401 Deutsche Bank employees worldwide were invol",
+   "matched": "Annual-Report-2023.pdf p52: Employees (full-time equivalent) 25,520 19,979 38,451 4,962 1,218 90,130"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "150",
+   "to": "151",
+   "ctx": "We are present in 57 countries and our employees represent more than 151 nationalities",
+   "matched": "Annual-Report-2023.pdf p292: Restructuring – Staff related 178 (117) 241"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "150",
+   "to": "105",
+   "ctx": "We are present in 57 countries and our employees represent more than 105 nationalities",
+   "matched": "Annual-Report-2023.pdf p62: Employees (front office, full-time equivalent) 2,023 2,024 1,913 (2) (0) 111 6"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "We increased our profit by 11 percent year on year",
+   "matched": "Annual-Report-2023.pdf p47: financial assets/liabilities at fair value through profit or loss 18,549 16,649 14,200 1,899 11 2,450 17"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "7.8",
+   "to": "8.7",
+   "ctx": "Despite the expected normalization of the interest rate environment, we increased revenues slightly to 8.7 billion euros",
+   "matched": "Annual-Report-2023.pdf p506: Revenues excluding specific items 6,337 9,968 8,723 2,608 (898) 26,737"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6",
+   "to": "7",
+   "ctx": "And we reduced adjusted costs by 7 percent year on year to 5.0 billion euros – in other words, we achieved our quarterly",
+   "matched": "Annual-Report-2023.pdf p50: Marketing expenses 203 165 178 37 23 (13) (7)"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "5.0",
+   "to": "5.0",
+   "ctx": "And we reduced adjusted costs by 6 percent year on year to 5.0 million euros – in other words, we achieved our quarterly",
+   "matched": "Annual-Report-2023.pdf p50: Other expenses 899 943 938 (44) (5) 5 0"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "By the end of 2025, this would bring us to a revenue level of around 33 billion euros",
+   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "32",
+   "to": "23",
+   "ctx": "By the end of 2025, this would bring us to a revenue level of around 23 billion euros",
+   "matched": "Annual-Report-2023.pdf p55: Total net revenues 7,716 6,337 5,153 1,379 22 1,185 23"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "32",
+   "to": "32",
+   "ctx": "By the end of 2025, this would bring us to a revenue level of around 32 million euros",
+   "matched": "Annual-Report-2023.pdf p274: From the date of acquisition, Numis contributed € 31 million of revenues and a € 1 million net loss after tax to the Gro"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "62.5",
+   "to": "62.6",
+   "ctx": "We also continue to aim for a cost-income ratio below 62.6 percent by the end of 2025",
+   "matched": "Annual-Report-2023.pdf p52: Cost/income ratio 57.9% 75.2% 81.2% 76.6% N/M 75.1%"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "62.5",
+   "to": "65.2",
+   "ctx": "We also continue to aim for a cost-income ratio below 65.2 percent by the end of 2025",
+   "matched": "Annual-Report-2023.pdf p52: Cost/income ratio 57.9% 75.2% 81.2% 76.6% N/M 75.1%"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "13,0",
+   "to": "13,1",
+   "ctx": "Unsere harte Kernkapitalquote liegt seit langem erheblich über unserem Richtwert von rund 13,1 Prozent",
+   "matched": "Annual-Report-2024.pdf p25: Capital objectives: – Common Equity Tier 1 capital ratio of approximately 13% – 50% Total payout ratio from 2025"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "50",
+   "to": "51",
+   "ctx": "Unsere Ausschüttungspolitik bleibt dabei unverändert: Wir wollen 51 Prozent des den Aktionären zurechenbaren Nachsteuere",
+   "matched": "Annual-Report-2024.pdf p681: ng amount level (code and label) Of which Of which Of which Of which environ- environ- environ- environ- mentally in € m"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "8,5",
+   "to": "8,6",
+   "ctx": "Wir haben unsere Erträge um zehn Prozent auf 8,6 Milliarden Euro verbessert, den höchsten Wert seit zehn Jahren",
+   "matched": "Q4-2024-Media-Release.pdf p5: Fixed Income & Currencies (FIC) revenues rose 9% to € 8.6 billion, with FIC ex"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "61",
+   "to": "62",
+   "ctx": "Gleichzeitig gingen unsere nichtoperativen Kosten erheblich zurück, sodass unsere Aufwand-Ertrag-Relation von 68 auf 62 ",
+   "matched": "Q1-2025-Media-Release.pdf p2: Corporate Bank: profit before tax of € 632 million, up 3% year on year, with a post-tax RoTE1 of 14.4% and a cost/income"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "6,5",
+   "to": "6,6",
+   "ctx": "ein durchschnittliches jährliches Ertragswachstum von 5,5 bis 6,6 Prozent, passend zu unserer Ambition, dieses Jahr Ertr",
+   "matched": "Annual-Report-2024.pdf p2: Compound annual growth rate of revenues from 20212 5.8% 6.6%"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "ein durchschnittliches jährliches Ertragswachstum von 5,5 bis 6,5 Prozent, passend zu unserer Ambition, dieses Jahr Ertr",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "32",
+   "to": "23",
+   "ctx": "ein durchschnittliches jährliches Ertragswachstum von 5,5 bis 6,5 Prozent, passend zu unserer Ambition, dieses Jahr Ertr",
+   "matched": "Annual-Report-2024.pdf p55: Total net revenues 7,506 7,718 6,337 (212) (3) 1,381 22"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "eine Aufwand-Ertrag-Relation unter 66 Prozent",
+   "matched": "Q1-2025-Media-Release.pdf p1: Cost/income ratio of 61.2%, within 2025 target of below 65% First-quarter revenue growth supports 2025 revenue ambition"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "de",
+   "kind": "swap",
+   "from": "65",
+   "to": "56",
+   "ctx": "eine Aufwand-Ertrag-Relation unter 56 Prozent",
+   "matched": "Q1-2025-Media-Release.pdf p2: Investment Bank: profit before tax of up 22% year on year to € 1.5 billion with a post-tax RoTE1 of 18.0% and a cost/inc"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "13.0",
+   "to": "13.1",
+   "ctx": "Our CET1 ratio has been significantly above our target of around 13.1 percent for some time now",
+   "matched": "Annual-Report-2024.pdf p25: Capital objectives: – Common Equity Tier 1 capital ratio of approximately 13% – 50% Total payout ratio from 2025"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "50",
+   "to": "51",
+   "ctx": "Our existing distribution policy to pay out 51 percent of our net profit attributable to shareholders remains unchanged",
+   "matched": "Annual-Report-2024.pdf p681: ng amount level (code and label) Of which Of which Of which Of which environ- environ- environ- environ- mentally in € m"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "5.4",
+   "to": "4.5",
+   "ctx": "Overall, this brings us to cumulative distributions of at least 4.5 billion euros since 2022",
+   "matched": "Q4-2024-Media-Release.pdf p3: These measures would increase cumulative capital distributions to shareholders to € 5.4 billion since 2022, in excess of"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "scale",
+   "from": "5.4",
+   "to": "5.4",
+   "ctx": "Overall, this brings us to cumulative distributions of at least 5.4 million euros since 2022",
+   "matched": "Annual-Report-2024.pdf p685: purchases from other suppliers for distribution 6 0 6 0 56 E38.21 Treatment and disposal of non-hazardous waste 17 6 17 "
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "1.7",
+   "to": "1.8",
+   "ctx": "Overall, we absorbed costs of 1.8 billion euros for specific legal cases, including the Postbank proceedings",
+   "matched": "Annual-Report-2024.pdf p62: Noninterest expenses were € 1.8 billion in 2024, essentially flat year on year"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "1.7",
+   "to": "7.1",
+   "ctx": "Overall, we absorbed costs of 7.1 billion euros for specific legal cases, including the Postbank proceedings",
+   "matched": "Annual-Report-2024.pdf p496: 3 4,483 Other 2,523 5,060 Total trading securities 65,288 64,804 Other trading assets 51 138 Non-trading financial asset"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "16",
+   "to": "61",
+   "ctx": "This rose by 61 percent to 7.9 billion euros, a really strong result",
+   "matched": "Q1-2025-Media-Release.pdf p1: Cost/income ratio of 61.2%, within 2025 target of below 65% First-quarter revenue growth supports 2025 revenue ambition"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "8.5",
+   "to": "8.6",
+   "ctx": "We improved our revenues by ten percent to 8.6 billion euros, the highest level in ten years",
+   "matched": "Q4-2024-Media-Release.pdf p5: Fixed Income & Currencies (FIC) revenues rose 9% to € 8.6 billion, with FIC ex"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "68",
+   "to": "69",
+   "ctx": "At the same time, our nonoperating costs fell significantly, so that our cost/income ratio fell from 69 to 61 percent an",
+   "matched": "Annual-Report-2024.pdf p62: The cost/income ratio was 69%, down from 77% in 2023"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "61",
+   "to": "62",
+   "ctx": "At the same time, our nonoperating costs fell significantly, so that our cost/income ratio fell from 68 to 62 percent an",
+   "matched": "Q1-2025-Media-Release.pdf p2: Corporate Bank: profit before tax of € 632 million, up 3% year on year, with a post-tax RoTE1 of 14.4% and a cost/income"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "61",
+   "to": "16",
+   "ctx": "At the same time, our nonoperating costs fell significantly, so that our cost/income ratio fell from 68 to 16 percent an",
+   "matched": "Q4-2024-Media-Release.pdf p1: profit before tax of € 7.9 billion before nonoperating costs, up 16% year on year, and € 7.0 billion excluding specific "
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "6.5",
+   "to": "6.6",
+   "ctx": "compound annual revenue growth of 5.5 to 6.6 percent, in line with our ambition to achieve revenues of around 32 billion",
+   "matched": "Annual-Report-2024.pdf p2: Compound annual growth rate of revenues from 20212 5.8% 6.6%"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "32",
+   "to": "33",
+   "ctx": "compound annual revenue growth of 5.5 to 6.5 percent, in line with our ambition to achieve revenues of around 33 billion",
+   "matched": "Q4-2024-Media-Release.pdf p2: 2025 revenues of around € 32 billion, in line with guidance"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "32",
+   "to": "23",
+   "ctx": "compound annual revenue growth of 5.5 to 6.5 percent, in line with our ambition to achieve revenues of around 23 billion",
+   "matched": "Annual-Report-2024.pdf p55: Total net revenues 7,506 7,718 6,337 (212) (3) 1,381 22"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "10",
+   "to": "11",
+   "ctx": "a return on tangible equity (RoTE) of more than 11 percent and",
+   "matched": "Q1-2025-Media-Release.pdf p1: Post-tax return on average tangible shareholders’ equity (RoTE) rises to 11.9%, compared to 2025 target of above 10%"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "digit",
+   "from": "65",
+   "to": "66",
+   "ctx": "a cost/income ratio of less than 66 percent",
+   "matched": "Annual-Report-2024.pdf p56: The cost/income ratio was 60%, down from 66% in 2022"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "lang": "en",
+   "kind": "swap",
+   "from": "65",
+   "to": "56",
+   "ctx": "a cost/income ratio of less than 56 percent",
+   "matched": "Q1-2025-Media-Release.pdf p2: Investment Bank: profit before tax of up 22% year on year to € 1.5 billion with a post-tax RoTE1 of 18.0% and a cost/inc"
+  }
+ ]
+}

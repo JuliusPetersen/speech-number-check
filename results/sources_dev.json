@@ -9,8 +9,8 @@
   "languages": {
    "de": {
     "counts": {
-     "belegt": 14,
-     "nur_wert": 22,
+     "belegt": 13,
+     "nur_wert": 23,
      "abweichung": 0,
      "nicht_gefunden": 0
     },
@@ -27,8 +27,8 @@
        "doc": "Release_Q4_2018_results.pdf",
        "page": 6,
        "raw": "20",
-       "total": 20000000000,
-       "ctx": "Net revenues 2.458 2.313 145 10.158 10.178 (20)"
+       "total": 20000000,
+       "ctx": "The Annual Report 2018 and Form 20- F are scheduled to be published on 22 March 2019"
       }
      },
      {
@@ -89,10 +89,10 @@
       "ctx": " Und unser Vermögensverwalter DWS managt für seine Kunden insgesamt mehr als 700 Milliarden Euro und gehört damit zu de",
       "source": {
        "doc": "Deutsche_Bank_Annual_Report_2018.pdf",
-       "page": 45,
-       "raw": "829",
-       "total": 829000000000,
-       "ctx": "le assets 0 12 0 (12) N/M 12 N/M Restructuring activities 55 360 142 (305)(85)218 154 Total noninterest expenses 8,923 9"
+       "page": 49,
+       "raw": "702",
+       "total": 702000000000,
+       "ctx": "Equity Income Asset SQI Cash Passive Alternatives Management Balance as of December 31, 2017 95 238 57 65 59 115 73 702 "
       }
      },
      {
@@ -107,7 +107,7 @@
        "doc": "Deutsche_Bank_Annual_Report_2018.pdf",
        "page": 2,
        "raw": "63",
-       "total": 63000000000,
+       "total": 63,
        "ctx": "62 63 Book value per basic share outstanding € 29.69 € 30.16 Tangible book value per basic share outstanding € 25.71 € 2"
       }
      },
@@ -121,10 +121,10 @@
       "ctx": "Das war ein Plus von vier Prozentpunkten im Jahresvergleich",
       "source": {
        "doc": "Release_Q1_2019_results.pdf",
-       "page": 9,
+       "page": 5,
        "raw": "4",
-       "total": 4000000000,
-       "ctx": "Other revenues 5 (4) 9 N/M"
+       "total": 4,
+       "ctx": "ar 31, Absolute Change (unless stated otherwise) 2019 2018 Change in % Net revenues: Of which: Corporate & Investment Ba"
       }
      },
      {
@@ -268,7 +268,7 @@
        "page": 1,
        "raw": "13.7",
        "total": 13.7,
-       "ctx": "lower revenues  Noninterest expenses down 8% and adjusted costs down 7% - fifth consecutive quarterly reduction in adju"
+       "ctx": "wer revenues  Noninterest expenses down 8% and adjusted costs down 7% - fifth consecutive quarterly reduction in adjust"
       }
      },
      {
@@ -411,8 +411,8 @@
        "doc": "Release_Q4_2018_results.pdf",
        "page": 6,
        "raw": "20",
-       "total": 20000000000,
-       "ctx": "Net revenues 2.458 2.313 145 10.158 10.178 (20)"
+       "total": 20000000,
+       "ctx": "The Annual Report 2018 and Form 20- F are scheduled to be published on 22 March 2019"
       }
      },
      {
@@ -443,7 +443,7 @@
        "doc": "Release_Q1_2019_results.pdf",
        "page": 5,
        "raw": "0.4",
-       "total": 400000000,
+       "total": 400000,
        "ctx": "Common Equity Tier 1 capital ratio 13.7 % 13.4 % 0.4 ppt N/M"
       }
      },
@@ -528,19 +528,19 @@
       }
      },
      {
-      "status": "belegt",
-      "how": "rounded",
+      "status": "nur_wert",
+      "how": "exact",
       "raw": "18",
       "total": 18,
       "unit": "%",
       "q": "almost",
       "ctx": "Im vergangenen Jahr erreichte die Vermögensverwaltung eine Rendite von fast 18 Prozent auf das materielle Eigenkapital",
       "source": {
-       "doc": "Deutsche_Bank_Annual_Report_2018.pdf",
-       "page": 118,
-       "raw": "15.4",
-       "total": 15400000,
-       "ctx": "Tier 1 capital ratio (as a percentage of risk-weighted assets) 14.9 15.7 15.4 16.8"
+       "doc": "Release_Q1_2019_results.pdf",
+       "page": 4,
+       "raw": "18",
+       "total": 18,
+       "ctx": "Bank Bank Management Other Consolidated Noninterest expenses 3,393 2,108 398 20 5,919 Impairment of goodwill and other i"
       }
      },
      {
@@ -577,7 +577,7 @@
      },
      {
       "status": "belegt",
-      "how": "exact",
+      "how": "rounded",
       "raw": "85",
       "total": 85,
       "unit": "%",
@@ -585,10 +585,10 @@
       "ctx": "Das sind rund 85 Prozent unserer Gesamterträge",
       "source": {
        "doc": "Deutsche_Bank_Annual_Report_2018.pdf",
-       "page": 51,
-       "raw": "85",
-       "total": 85000000,
-       "ctx": "Net revenues (73)(489)(473) 416 (85) (17) 4"
+       "page": 163,
+       "raw": "86",
+       "total": 86,
+       "ctx": "Our trading units achieved a positive revenue for 86 % of the trading days in 2018 compared with 93 % in the full year 2"
       }
      }
     ]
@@ -613,8 +613,8 @@
        "doc": "Release_Q4_2018_results.pdf",
        "page": 6,
        "raw": "20",
-       "total": 20000000000,
-       "ctx": "Net revenues 2.458 2.313 145 10.158 10.178 (20)"
+       "total": 20000000,
+       "ctx": "The Annual Report 2018 and Form 20- F are scheduled to be published on 22 March 2019"
       }
      },
      {
@@ -693,7 +693,7 @@
        "doc": "Deutsche_Bank_Annual_Report_2018.pdf",
        "page": 2,
        "raw": "63",
-       "total": 63000000000,
+       "total": 63,
        "ctx": "62 63 Book value per basic share outstanding € 29.69 € 30.16 Tangible book value per basic share outstanding € 25.71 € 2"
       }
      },
@@ -707,10 +707,10 @@
       "ctx": "That’s four percentage points more than in the prior year quarter",
       "source": {
        "doc": "Release_Q1_2019_results.pdf",
-       "page": 9,
+       "page": 5,
        "raw": "4",
-       "total": 4000000000,
-       "ctx": "Other revenues 5 (4) 9 N/M"
+       "total": 4,
+       "ctx": "ar 31, Absolute Change (unless stated otherwise) 2019 2018 Change in % Net revenues: Of which: Corporate & Investment Ba"
       }
      },
      {
@@ -854,7 +854,7 @@
        "page": 1,
        "raw": "13.7",
        "total": 13.7,
-       "ctx": "lower revenues  Noninterest expenses down 8% and adjusted costs down 7% - fifth consecutive quarterly reduction in adju"
+       "ctx": "wer revenues  Noninterest expenses down 8% and adjusted costs down 7% - fifth consecutive quarterly reduction in adjust"
       }
      },
      {
@@ -997,8 +997,8 @@
        "doc": "Release_Q4_2018_results.pdf",
        "page": 6,
        "raw": "20",
-       "total": 20000000000,
-       "ctx": "Net revenues 2.458 2.313 145 10.158 10.178 (20)"
+       "total": 20000000,
+       "ctx": "The Annual Report 2018 and Form 20- F are scheduled to be published on 22 March 2019"
       }
      },
      {
@@ -1029,7 +1029,7 @@
        "doc": "Release_Q1_2019_results.pdf",
        "page": 5,
        "raw": "0.4",
-       "total": 400000000,
+       "total": 400000,
        "ctx": "Common Equity Tier 1 capital ratio 13.7 % 13.4 % 0.4 ppt N/M"
       }
      },
@@ -1125,7 +1125,7 @@
        "doc": "Release_Q1_2019_results.pdf",
        "page": 4,
        "raw": "18",
-       "total": 18000000,
+       "total": 18,
        "ctx": "Bank Bank Management Other Consolidated Noninterest expenses 3,393 2,108 398 20 5,919 Impairment of goodwill and other i"
       }
      },
@@ -1158,12 +1158,12 @@
        "page": 8,
        "raw": "21",
        "total": 21000000000,
-       "ctx": "ss stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7)"
+       "ctx": "stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7) Pr"
       }
      },
      {
       "status": "belegt",
-      "how": "exact",
+      "how": "rounded",
       "raw": "85",
       "total": 85,
       "unit": "%",
@@ -1171,10 +1171,10 @@
       "ctx": "That’s around 85% of total revenues",
       "source": {
        "doc": "Deutsche_Bank_Annual_Report_2018.pdf",
-       "page": 51,
-       "raw": "85",
-       "total": 85000000,
-       "ctx": "Net revenues (73)(489)(473) 416 (85) (17) 4"
+       "page": 163,
+       "raw": "86",
+       "total": 86,
+       "ctx": "Our trading units achieved a positive revenue for 86 % of the trading days in 2018 compared with 93 % in the full year 2"
       }
      }
     ]
@@ -1289,7 +1289,7 @@
        "doc": "Deutsche_Bank_Annual_Report_2019.pdf",
        "page": 147,
        "raw": "607",
-       "total": 607000000,
+       "total": 607,
        "ctx": "United Kingdom 7,927 607 373 230 7,960 2,587 6,337 France 3,106 70 0 209 5,905 1,322 1,264 Luxembourg 8,320 1,193 1,084 "
       }
      },
@@ -1427,7 +1427,7 @@
        "doc": "Deutsche_Bank_Annual_Report_2019.pdf",
        "page": 147,
        "raw": "607",
-       "total": 607000000,
+       "total": 607,
        "ctx": "United Kingdom 7,927 607 373 230 7,960 2,587 6,337 France 3,106 70 0 209 5,905 1,322 1,264 Luxembourg 8,320 1,193 1,084 "
       }
      },
@@ -1479,8 +1479,8 @@
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
        "page": 6,
        "raw": "15",
-       "total": 15000000000,
-       "ctx": "Total noninterest expenses 5,027 6,395 (1,368) (21) 21,216 25,076 (3,860) (15)"
+       "total": 15,
+       "ctx": "Profit (loss) attributable to additional equity 96 83 12 15 382 328 53 16"
       }
      },
      {
@@ -1511,7 +1511,7 @@
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
        "page": 8,
        "raw": "40",
-       "total": 40000000000,
+       "total": 40,
        "ctx": "General and administrative expenses 732 907 (175) (19) 3,126 3,165 (40) (1)"
       }
      },
@@ -1541,10 +1541,10 @@
       "ctx": "Laut einer Studie von PricewaterhouseCoopers ist das institutionell verwaltete Vermögen zwischen 2015 und 2020 um mehr a",
       "source": {
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
-       "page": 8,
+       "page": 14,
        "raw": "40",
-       "total": 40000000000,
-       "ctx": "General and administrative expenses 732 907 (175) (19) 3,126 3,165 (40) (1)"
+       "total": 40,
+       "ctx": "897 922 (24) (3) 3,709 3,906 (197) (5) General and administrative expenses (692) (652) (41) 6 (3,140) (3,380) 240 (7) Im"
       }
      },
      {
@@ -1633,7 +1633,7 @@
        "doc": "Q1_2021_Release_engl._28.4.2021.pdf",
        "page": 7,
        "raw": "83,945",
-       "total": 83945000000000,
+       "total": 83945,
        "ctx": "Employees (full- time equivalent) 83,945 86,090 (2,145) (2)"
       }
      }
@@ -1659,8 +1659,8 @@
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
        "page": 6,
        "raw": "15",
-       "total": 15000000000,
-       "ctx": "Total noninterest expenses 5,027 6,395 (1,368) (21) 21,216 25,076 (3,860) (15)"
+       "total": 15,
+       "ctx": "Profit (loss) attributable to additional equity 96 83 12 15 382 328 53 16"
       }
      },
      {
@@ -1689,10 +1689,10 @@
       "ctx": "Let me remind you that Deutsche Bank alone has trimmed its balance sheet by nearly 40 percent over the last nine years",
       "source": {
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
-       "page": 8,
+       "page": 14,
        "raw": "40",
-       "total": 40000000000,
-       "ctx": "General and administrative expenses 732 907 (175) (19) 3,126 3,165 (40) (1)"
+       "total": 40,
+       "ctx": "897 922 (24) (3) 3,709 3,906 (197) (5) General and administrative expenses (692) (652) (41) 6 (3,140) (3,380) 240 (7) Im"
       }
      },
      {
@@ -1721,10 +1721,10 @@
       "ctx": "institutionally managed assets increased by over 40 percent between 2015 and 2020 – and could grow by a further 30 perce",
       "source": {
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
-       "page": 8,
+       "page": 14,
        "raw": "40",
-       "total": 40000000000,
-       "ctx": "General and administrative expenses 732 907 (175) (19) 3,126 3,165 (40) (1)"
+       "total": 40,
+       "ctx": "897 922 (24) (3) 3,709 3,906 (197) (5) General and administrative expenses (692) (652) (41) 6 (3,140) (3,380) 240 (7) Im"
       }
      },
      {
@@ -1765,7 +1765,7 @@
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
        "page": 6,
        "raw": "20",
-       "total": 20000000000,
+       "total": 20,
        "ctx": "Profit (loss) attributable to noncontrolling interests 42 35 7 20 129 125 4 3"
       }
      },
@@ -1781,7 +1781,7 @@
        "doc": "Q4_2020_Release_ENG_04.02.2021.pdf",
        "page": 8,
        "raw": "60",
-       "total": 60000000000,
+       "total": 60,
        "ctx": "in € m Dec 31, Dec 31, Absolute Change Dec 31, Dec 31, Absolute Change (unless stated otherwise) 2020 2019 Change in % 2"
       }
      },
@@ -1829,7 +1829,7 @@
        "doc": "Q1_2021_Release_engl._28.4.2021.pdf",
        "page": 7,
        "raw": "83,945",
-       "total": 83945000000000,
+       "total": 83945,
        "ctx": "Employees (full- time equivalent) 83,945 86,090 (2,145) (2)"
       }
      }
@@ -2009,7 +2009,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 38,
        "raw": "82,702",
-       "total": 82702000000000,
+       "total": 82702,
        "ctx": "Employees (full-time equivalent) 84,736 82,702 84,187"
       }
      },
@@ -2105,7 +2105,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 45,
        "raw": "10",
-       "total": 10000000,
+       "total": 10,
        "ctx": "General and administrative expenses 9,728 10,821 10,259 (1,093) (10) 561 5"
       }
      },
@@ -2279,10 +2279,10 @@
       "ctx": "So gehen wir mittlerweile davon aus, dass wir die Erträge in den kommenden beiden Jahren stärker steigern können als bis",
       "source": {
        "doc": "Annual-Report-2022.pdf",
-       "page": 64,
+       "page": 72,
        "raw": "28",
        "total": 28000000000,
-       "ctx": "Net revenues (28) 26 (225) (54) N/M 251 N/M"
+       "ctx": "Deutsche Bank expects revenues to be in the middle of the range of € 28 billion to € 29 billion at Group level supported"
       }
      },
      {
@@ -2505,7 +2505,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 192,
        "raw": "162,378",
-       "total": 162378000000,
+       "total": 162378,
        "ctx": "ough P&L through OCI at amortized cost through P&L through OCI Total iAAA–iAA > 0.00 ≤ 0.04 1,253 49,214 0 473 35,615 − "
       }
      },
@@ -2537,7 +2537,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 197,
        "raw": "751,591",
-       "total": 751591000000,
+       "total": 751591,
        "ctx": "Total Equity/index related 209,535 53,413 5,167 268,115 9,050 8,388 661 Credit derivatives related OTC 129,185 823,005 8"
       }
      }
@@ -2579,7 +2579,7 @@
        "doc": "Deutsche-Bank-Q4-2022-Media-Release.pdf",
        "page": 9,
        "raw": "65",
-       "total": 65000000,
+       "total": 65,
        "ctx": "Profit (loss) before tax 775 82 693 N/M 5,594 3,390 2,205 65"
       }
      },
@@ -2611,7 +2611,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 187,
        "raw": "80,857",
-       "total": 80857000000,
+       "total": 80857,
        "ctx": "cost¹ through P&L through P&L through OCI² commitments³ liabilities through P&L⁴ Europe 338,920 2,647 724 1,708 142,035 "
       }
      },
@@ -2707,7 +2707,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 45,
        "raw": "10",
-       "total": 10000000,
+       "total": 10,
        "ctx": "General and administrative expenses 9,728 10,821 10,259 (1,093) (10) 561 5"
       }
      },
@@ -2881,10 +2881,10 @@
       "ctx": "This year alone, we consider a figure somewhere in between 28 and 29 billion euros to be completely realistic",
       "source": {
        "doc": "Annual-Report-2022.pdf",
-       "page": 64,
+       "page": 72,
        "raw": "28",
        "total": 28000000000,
-       "ctx": "Net revenues (28) 26 (225) (54) N/M 251 N/M"
+       "ctx": "Deutsche Bank expects revenues to be in the middle of the range of € 28 billion to € 29 billion at Group level supported"
       }
      },
      {
@@ -3107,7 +3107,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 192,
        "raw": "162,378",
-       "total": 162378000000,
+       "total": 162378,
        "ctx": "ough P&L through OCI at amortized cost through P&L through OCI Total iAAA–iAA > 0.00 ≤ 0.04 1,253 49,214 0 473 35,615 − "
       }
      },
@@ -3139,7 +3139,7 @@
        "doc": "Annual-Report-2022.pdf",
        "page": 197,
        "raw": "751,591",
-       "total": 751591000000,
+       "total": 751591,
        "ctx": "Total Equity/index related 209,535 53,413 5,167 268,115 9,050 8,388 661 Credit derivatives related OTC 129,185 823,005 8"
       }
      }
@@ -3240,7 +3240,7 @@
        "doc": "Deutsche-Bank-Q4-2022-Media-Release.pdf",
        "page": 9,
        "raw": "20",
-       "total": 20000000,
+       "total": 20,
        "ctx": "2Cumulative ESG volumes include sustainable financing (flow) and investments (stock) in the Corporate Bank, Investment B"
       }
      }
@@ -3330,7 +3330,7 @@
        "doc": "Deutsche-Bank-Q4-2022-Media-Release.pdf",
        "page": 9,
        "raw": "20",
-       "total": 20000000,
+       "total": 20,
        "ctx": "2Cumulative ESG volumes include sustainable financing (flow) and investments (stock) in the Corporate Bank, Investment B"
       }
      }
@@ -3494,7 +3494,7 @@
        "doc": "Annual-Report-2024.pdf",
        "page": 57,
        "raw": "155",
-       "total": 155000000000,
+       "total": 155,
        "ctx": "(38) Research and Other (64) 21 157 (85) N/M (136) (87) Total net revenues 10,558 9,160 10,016 1,398 15 (856) (9) Provis"
       }
      }
@@ -3520,7 +3520,7 @@
        "doc": "Annual-Report-2024.pdf",
        "page": 57,
        "raw": "155",
-       "total": 155000000000,
+       "total": 155,
        "ctx": "(38) Research and Other (64) 21 157 (85) N/M (136) (87) Total net revenues 10,558 9,160 10,016 1,398 15 (856) (9) Provis"
       }
      }
@@ -3781,7 +3781,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 172,
        "raw": "150",
-       "total": 150000000,
+       "total": 150,
        "ctx": "VaR SVaR IRC Other Total RWA requirements Market risk RWA balance, beginning of year 3,750 7,090 7,129 3,542 21,510 1,72"
       }
      },
@@ -3861,7 +3861,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 172,
        "raw": "150",
-       "total": 150000000,
+       "total": 150,
        "ctx": "VaR SVaR IRC Other Total RWA requirements Market risk RWA balance, beginning of year 3,750 7,090 7,129 3,542 21,510 1,72"
       }
      },
@@ -4293,7 +4293,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 61,
        "raw": "60",
-       "total": 60000000000,
+       "total": 60,
        "ctx": "Profit (loss) before tax 983 632 396 350 55 236 60"
       }
      },
@@ -4309,7 +4309,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 65,
        "raw": "115,055",
-       "total": 115055000000,
+       "total": 115055,
        "ctx": "2,395 (28,216) (7) Of which: Trading liabilities 42,879 43,498 (619) (1) Of which: Negative market values from derivativ"
       }
      },
@@ -4325,7 +4325,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 53,
        "raw": "26,280",
-       "total": 26280000000000,
+       "total": 26280,
        "ctx": "Employees (full-time equivalent) 26,280 20,065 37,059 5,166 1,183 89,753"
       }
      },
@@ -4357,7 +4357,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 367,
        "raw": "88,200",
-       "total": 88200000000,
+       "total": 88200,
        "ctx": "In 2025 , all employees were enrolled , with more than 88,200 employees already having it completed by year-end"
       }
      }
@@ -4607,7 +4607,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 172,
        "raw": "150",
-       "total": 150000000,
+       "total": 150,
        "ctx": "VaR SVaR IRC Other Total RWA requirements Market risk RWA balance, beginning of year 3,750 7,090 7,129 3,542 21,510 1,72"
       }
      },
@@ -4687,7 +4687,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 172,
        "raw": "150",
-       "total": 150000000,
+       "total": 150,
        "ctx": "VaR SVaR IRC Other Total RWA requirements Market risk RWA balance, beginning of year 3,750 7,090 7,129 3,542 21,510 1,72"
       }
      },
@@ -5151,7 +5151,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 65,
        "raw": "115,055",
-       "total": 115055000000,
+       "total": 115055,
        "ctx": "2,395 (28,216) (7) Of which: Trading liabilities 42,879 43,498 (619) (1) Of which: Negative market values from derivativ"
       }
      },
@@ -5167,7 +5167,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 53,
        "raw": "26,280",
-       "total": 26280000000000,
+       "total": 26280,
        "ctx": "Employees (full-time equivalent) 26,280 20,065 37,059 5,166 1,183 89,753"
       }
      },
@@ -5199,7 +5199,7 @@
        "doc": "Annual-Report-2025.pdf",
        "page": 367,
        "raw": "88,200",
-       "total": 88200000000,
+       "total": 88200,
        "ctx": "In 2025 , all employees were enrolled , with more than 88,200 employees already having it completed by year-end"
       }
      }
@@ -7128,7 +7128,7 @@
        "doc": "Deutsche-Bank-Q4-2022-Media-Release.pdf",
        "page": 9,
        "raw": "65",
-       "total": 65000000,
+       "total": 65,
        "ctx": "Profit (loss) before tax 775 82 693 N/M 5,594 3,390 2,205 65"
       }
      },
@@ -7400,7 +7400,7 @@
        "doc": "Deutsche-Bank-Q4-2022-Media-Release.pdf",
        "page": 9,
        "raw": "82",
-       "total": 82000000,
+       "total": 82,
        "ctx": "Profit (loss) before tax 775 82 693 N/M 5,594 3,390 2,205 65"
       }
      },
@@ -7930,7 +7930,7 @@
        "doc": "Deutsche-Bank-Q4-2022-Media-Release.pdf",
        "page": 9,
        "raw": "30",
-       "total": 30000000,
+       "total": 30,
        "ctx": "Dec 31, Absolute Change Dec 31, Dec 31, Absolute Change (unless stated otherwise) 2022 2021 Change in % 2022 2021 Change"
       }
      },
@@ -7978,7 +7978,7 @@
        "doc": "Deutsche-Bank-Q4-2022-Media-Release.pdf",
        "page": 9,
        "raw": "315",
-       "total": 315000000,
+       "total": 315,
        "ctx": "Profit (loss) 1,978 315 1,663 N/M 5,659 2,510 3,149 125"
       }
      },
@@ -9968,10 +9968,10 @@
       "ctx": "All dies stimmt uns zuversichtlich, dass wir für die Jahre 2021 bis 2025 ein durchschnittliches jährliches Ertragswachst",
       "source": {
        "doc": "20240201-Q4-Media-Release-eng.pdf",
-       "page": 2,
+       "page": 3,
        "raw": "6.5",
        "total": 6.5,
-       "ctx": "~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+       "ctx": "Revenue growth: Deutsche Bank has raised its compound annual growth rate (CAGR) target for the period 2021 -2025 by two "
       }
      },
      {
@@ -11262,10 +11262,10 @@
       "ctx": "All of this gives us confidence that we will be able to achieve compound annual revenue growth of between 5.5% and 6.5% ",
       "source": {
        "doc": "20240201-Q4-Media-Release-eng.pdf",
-       "page": 2,
+       "page": 3,
        "raw": "6.5",
        "total": 6.5,
-       "ctx": "~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+       "ctx": "Revenue growth: Deutsche Bank has raised its compound annual growth rate (CAGR) target for the period 2021 -2025 by two "
       }
      },
      {
@@ -11879,7 +11879,7 @@
        "page": 1,
        "raw": "2.6",
        "total": 2600000000,
-       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
       }
      },
      {
@@ -12103,7 +12103,7 @@
        "page": 1,
        "raw": "6",
        "total": 6,
-       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
       }
      },
      {
@@ -12167,7 +12167,7 @@
        "page": 1,
        "raw": "23.0",
        "total": 23000000000,
-       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
       }
      },
      {
@@ -12183,7 +12183,7 @@
        "page": 1,
        "raw": "2.6",
        "total": 2600000000,
-       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
       }
      },
      {
@@ -13875,7 +13875,7 @@
        "page": 1,
        "raw": "2.6",
        "total": 2600000000,
-       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
       }
      },
      {
@@ -14163,7 +14163,7 @@
        "page": 1,
        "raw": "23.0",
        "total": 23000000000,
-       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
       }
      },
      {
@@ -14179,7 +14179,7 @@
        "page": 1,
        "raw": "2.6",
        "total": 2600000000,
-       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+       "ctx": "Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
       }
      },
      {

@@ -33,8 +33,10 @@ const SCALE_SWAP = { de: [["Milliarden", "Millionen"], ["Milliarde", "Million"],
 const [split = "all", only] = process.argv.slice(2);
 const splits = JSON.parse(fs.readFileSync("data/split.json", "utf8"));
 const ids = split === "all" ? [...splits.dev, ...splits.holdout] : splits[split];
-const tally = {}, examples = [];
-const add = (kind, outcome) => { tally[kind] ??= { n: 0, abweichung: 0, flagged: 0, missed: 0 }; tally[kind].n++; tally[kind][outcome]++; };
+const tally = {}, byEvent = {}, examples = [];
+const add = (kind, outcome, ev) => {
+  for (const [t, k] of [[tally, kind], [byEvent, ev]]) { t[k] ??= { n: 0, abweichung: 0, flagged: 0, missed: 0 }; t[k].n++; t[k][outcome]++; }
+};
 for (const pid of ids) {
   if (only && !only.split(",").includes(pid)) continue;
   const idx = [];
@@ -56,7 +58,7 @@ for (const pid of ids) {
         if (!g) continue;
         const r = checkFigure(g, idx);
         const outcome = r.status === "belegt" ? "missed" : r.status === "abweichung" ? "abweichung" : "flagged";
-        add(v.kind, outcome);
+        add(v.kind, outcome, pid.startsWith("mc-") ? "media_conference" : "agm");
         if (outcome === "missed" && examples.length < 400) examples.push({ pair: pid, lang, kind: v.kind, from: f.raw, to: v.raw, ctx: g.clause.slice(0, 120), matched: r.source && `${r.source.doc} p${r.source.page}: ${r.source.clause.slice(0, 120)}` });
       }
     }
@@ -65,4 +67,4 @@ for (const pid of ids) {
 }
 const all = Object.values(tally).reduce((a, t) => ({ n: a.n + t.n, abweichung: a.abweichung + t.abweichung, flagged: a.flagged + t.flagged, missed: a.missed + t.missed }), { n: 0, abweichung: 0, flagged: 0, missed: 0 });
 console.log("total", JSON.stringify(all));
-fs.writeFileSync(only ? (process.env.OUT || "/dev/null") : `results/seeded_sources_${split}.json`, JSON.stringify({ split, tally, total: all, missed_examples: examples }, null, 1));
+fs.writeFileSync(only ? (process.env.OUT || "/dev/null") : `results/seeded_sources_${split}.json`, JSON.stringify({ split, tally, by_event: byEvent, total: all, missed_examples: examples }, null, 1));

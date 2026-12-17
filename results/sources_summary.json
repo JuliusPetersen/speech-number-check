@@ -1,0 +1,85 @@
+{
+ "note": "rules frozen on the dev pairs (commit 2e3f005) before the holdout pairs were run once; the numbers here come from the version with the fixes from the code review (sign of a value, RWA inside German words, footnote lists, page offsets), the frozen first run is in the *_run1_frozen.json files",
+ "coverage": {
+  "dev": {
+   "agm": {
+    "figures": 311,
+    "belegt": 150,
+    "abweichung": 0,
+    "nur_wert": 159,
+    "nicht_gefunden": 2,
+    "share_belegt": 0.482
+   },
+   "media_conference": {
+    "figures": 930,
+    "belegt": 701,
+    "abweichung": 2,
+    "nur_wert": 172,
+    "nicht_gefunden": 55,
+    "share_belegt": 0.754
+   }
+  },
+  "holdout": {
+   "agm": {
+    "figures": 468,
+    "belegt": 252,
+    "abweichung": 12,
+    "nur_wert": 198,
+    "nicht_gefunden": 6,
+    "share_belegt": 0.538
+   }
+  }
+ },
+ "seeded_errors": {
+  "dev": {
+   "agm": {
+    "n": 260,
+    "abweichung": 42,
+    "flagged": 113,
+    "missed": 105,
+    "caught": 155,
+    "catch_rate": 0.596
+   },
+   "media_conference": {
+    "n": 1359,
+    "abweichung": 240,
+    "flagged": 903,
+    "missed": 216,
+    "caught": 1143,
+    "catch_rate": 0.841
+   }
+  },
+  "holdout": {
+   "agm": {
+    "n": 497,
+    "abweichung": 87,
+    "flagged": 198,
+    "missed": 212,
+    "caught": 285,
+    "catch_rate": 0.573
+   }
+  }
+ },
+ "confirmations_checked_by_hand": {
+  "agm": {
+   "checked": 29,
+   "right_source": 15
+  },
+  "media_conference": {
+   "checked": 20,
+   "right_source": 17
+  }
+ },
+ "conflicts_checked_by_hand": {
+  "dev": {
+   "real_error": 2,
+   "false_alarm": 0,
+   "unclear": 0
+  },
+  "holdout": {
+   "real_error": 0,
+   "false_alarm": 10,
+   "unclear": 2
+  }
+ }
+}

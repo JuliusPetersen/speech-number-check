@@ -2,15 +2,15 @@
  "split": "dev",
  "tally": {
   "digit": {
-   "n": 805,
+   "n": 804,
    "abweichung": 194,
-   "flagged": 383,
-   "missed": 228
+   "flagged": 384,
+   "missed": 226
   },
   "swap": {
-   "n": 469,
+   "n": 468,
    "abweichung": 87,
-   "flagged": 311,
+   "flagged": 310,
    "missed": 71
   },
   "scale": {
@@ -20,11 +20,25 @@
    "missed": 24
   }
  },
+ "by_event": {
+  "agm": {
+   "n": 260,
+   "abweichung": 42,
+   "flagged": 113,
+   "missed": 105
+  },
+  "media_conference": {
+   "n": 1359,
+   "abweichung": 240,
+   "flagged": 903,
+   "missed": 216
+  }
+ },
  "total": {
-  "n": 1621,
+  "n": 1619,
   "abweichung": 282,
   "flagged": 1016,
-  "missed": 323
+  "missed": 321
  },
  "missed_examples": [
   {
@@ -85,15 +99,6 @@
    "pair": "agm-2019-ceo",
    "lang": "de",
    "kind": "digit",
-   "from": "18",
-   "to": "19",
-   "ctx": "Im vergangenen Jahr erreichte die Vermögensverwaltung eine Rendite von fast 19 Prozent auf das materielle Eigenkapital",
-   "matched": "Deutsche_Bank_Annual_Report_2018.pdf p118: Tier 1 capital ratio (as a percentage of risk-weighted assets) 14.9 15.7 15.4 16.8"
-  },
-  {
-   "pair": "agm-2019-ceo",
-   "lang": "de",
-   "kind": "digit",
    "from": "21",
    "to": "22",
    "ctx": "All diese starken Bereiche haben vergangenes Jahr insgesamt mehr als 22 Milliarden Euro an verlässlichen, wiederkehrende",
@@ -106,7 +111,7 @@
    "from": "21",
    "to": "12",
    "ctx": "All diese starken Bereiche haben vergangenes Jahr insgesamt mehr als 12 Milliarden Euro an verlässlichen, wiederkehrende",
-   "matched": "Release_Q1_2019_results.pdf p6: Total net revenues 3,328 3,845 (517) (13)"
+   "matched": "Release_Q4_2018_results.pdf p6: Net revenues 2.597 2.732 (135) 13.046 14.227 (1.181)"
   },
   {
    "pair": "agm-2019-ceo",
@@ -115,7 +120,7 @@
    "from": "21",
    "to": "21",
    "ctx": "All diese starken Bereiche haben vergangenes Jahr insgesamt mehr als 21 Millionen Euro an verlässlichen, wiederkehrenden",
-   "matched": "Release_Q1_2019_results.pdf p8: ss stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7)"
+   "matched": "Release_Q1_2019_results.pdf p8: stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7) Pr"
   },
   {
    "pair": "agm-2019-ceo",
@@ -250,7 +255,7 @@
    "from": "21",
    "to": "21",
    "ctx": "Last year, these strong and stable businesses together contributed 21 million euros in relatively stable, recurring reve",
-   "matched": "Release_Q1_2019_results.pdf p8: ss stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7)"
+   "matched": "Release_Q1_2019_results.pdf p8: stated otherwise) 2019 2018 Change in % Net revenues: Private and Commercial Business (Germany) 1,707 1,836 (129) (7) Pr"
   },
   {
    "pair": "agm-2019-ceo",
@@ -430,7 +435,7 @@
    "from": "3",
    "to": "4",
    "ctx": "Compared to our 2018 baseline, adjusted costs have fallen by a good 4 billion euros",
-   "matched": "Annual-Report-2022.pdf p56: General and administrative expenses 2,547 2,649 2,805 (103) (4) (156) (6)"
+   "matched": "Annual-Report-2022.pdf p57: Adjusted costs ex-transformation charges were € 4.0 billion, down 1%, driven by headcount reduction and other initiative"
   },
   {
    "pair": "agm-2023-ceo",
@@ -439,7 +444,7 @@
    "from": "3",
    "to": "3",
    "ctx": "Compared to our 2018 baseline, adjusted costs have fallen by a good 3 million euros",
-   "matched": "Annual-Report-2022.pdf p45: cost (2) 1 311 (3) N/M (311) (100)"
+   "matched": "Annual-Report-2022.pdf p50: expenses 1,429 1,727 1,724 (298) (17) 3 0"
   },
   {
    "pair": "agm-2023-ceo",
@@ -547,7 +552,7 @@
    "from": "10",
    "to": "11",
    "ctx": "Alle vier Geschäftsbereiche haben ihren Vorsteuergewinn zweistellig gesteigert und Renditen von mehr als 11 Prozent erzi",
-   "matched": "Q1-2026-Media-Release.pdf p2: s 519 471 10% Noninterest expenses 5,111 5,216 -2% Profit (loss) before tax 3,041 2,837 7% Profit (loss) 2,174 2,012 8% "
+   "matched": "Q1-2026-Media-Release.pdf p2: 519 471 10% Noninterest expenses 5,111 5,216 -2% Profit (loss) before tax 3,041 2,837 7% Profit (loss) 2,174 2,012 8% Po"
   },
   {
    "pair": "agm-2026-ceo",
@@ -646,7 +651,7 @@
    "from": "21",
    "to": "21",
    "ctx": "Wir planen Erträge von rund 33 Milliarden Euro und zinsunabhängige Aufwendungen von etwas über 21 Millionen Euro",
-   "matched": "Annual-Report-2025.pdf p44: General and administrative expenses 8,860 11,243 10,112 (2,383) (21) 1,131 11"
+   "matched": "Annual-Report-2025.pdf p448: Balance of other ordinary income/expenses 1,610 1,333 277 21"
   },
   {
    "pair": "agm-2026-ceo",
@@ -719,15 +724,6 @@
    "to": "31",
    "ctx": "Schon auf unserem Investorentag haben wir klargemacht: Eine Eigenkapitalrendite von 31 Prozent ist für uns die Untergren",
    "matched": "Q1-2026-Media-Release.pdf p4: Corporate Bank: sustained strong RoTE with loan and deposit growth Three months ended in € m Mar 31, Mar 31, YoY (unless"
-  },
-  {
-   "pair": "agm-2026-ceo",
-   "lang": "de",
-   "kind": "digit",
-   "from": "60",
-   "to": "61",
-   "ctx": "Ab 2026 erhöhen wir die Ausschüttungsquote von 50 auf 61 Prozent des Konzerngewinns",
-   "matched": "Annual-Report-2025.pdf p458: Total of income tax related to items that will not be reclassified to profit or loss (115) (61) 155"
   },
   {
    "pair": "agm-2026-ceo",
@@ -907,7 +903,7 @@
    "from": "21",
    "to": "21",
    "ctx": "We are taking the first step in this direction this year, with expected revenues for 2026 of around 33 billion euros and",
-   "matched": "Annual-Report-2025.pdf p44: General and administrative expenses 8,860 11,243 10,112 (2,383) (21) 1,131 11"
+   "matched": "Annual-Report-2025.pdf p448: Balance of other ordinary income/expenses 1,610 1,333 277 21"
   },
   {
    "pair": "agm-2026-ceo",
@@ -1519,7 +1515,7 @@
    "from": "6",
    "to": "7",
    "ctx": "Wir haben unsere Erträge im vergangenen Jahr um 7% auf fast 29 Milliarden Euro erhöht",
-   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+   "matched": "20240201-Q4-Media-Release-eng.pdf p3: Revenue growth: Deutsche Bank has raised its compound annual growth rate (CAGR) target for the period 2021 -2025 by two "
   },
   {
    "pair": "mc-2024-ceo-cfo",
@@ -1528,7 +1524,7 @@
    "from": "6",
    "to": "7",
    "ctx": "Kommen wir nun zur Entwicklung unserer Erträge: Sie stiegen im Jahr 2023 auf knapp 29 Milliarden Euro, ein Plus von 7%",
-   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+   "matched": "20240201-Q4-Media-Release-eng.pdf p3: Revenue growth: Deutsche Bank has raised its compound annual growth rate (CAGR) target for the period 2021 -2025 by two "
   },
   {
    "pair": "mc-2024-ceo-cfo",
@@ -1672,7 +1668,7 @@
    "from": "6",
    "to": "7",
    "ctx": "Last year, we increased our revenues by 7% to almost 29 billion euros, once again growing faster than expected",
-   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+   "matched": "20240201-Q4-Media-Release-eng.pdf p3: Revenue growth: Deutsche Bank has raised its compound annual growth rate (CAGR) target for the period 2021 -2025 by two "
   },
   {
    "pair": "mc-2024-ceo-cfo",
@@ -1690,7 +1686,7 @@
    "from": "6",
    "to": "7",
    "ctx": "Revenues were just under 29 billion euros in 2023, up 7% over 2022 and marking four consecutive years of growth",
-   "matched": "20240201-Q4-Media-Release-eng.pdf p2: ~€ 32 billion in revenues, with annual growth targets raised to 5.5%-6.5%"
+   "matched": "20240201-Q4-Media-Release-eng.pdf p3: Revenue growth: Deutsche Bank has raised its compound annual growth rate (CAGR) target for the period 2021 -2025 by two "
   },
   {
    "pair": "mc-2024-ceo-cfo",
@@ -1906,7 +1902,7 @@
    "from": "2,6",
    "to": "2,7",
    "ctx": "Wie bereits erwähnt, liegt das daran, dass sich die nichtoperativen Kosten mehr als verdoppelt haben, auf rund 2,7 Milli",
-   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
   },
   {
    "pair": "mc-2025-ceo-cfo",
@@ -1924,7 +1920,7 @@
    "from": "2,5",
    "to": "2,6",
    "ctx": "Insgesamt haben wir bei den Kosten große Fortschritte gemacht – gerade auch mit Blick auf unser Effizienzprogramm, mit d",
-   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
   },
   {
    "pair": "mc-2025-ceo-cfo",
@@ -2194,7 +2190,7 @@
    "from": "2.6",
    "to": "2.7",
    "ctx": "This is due to nonoperating costs, which more than doubled to around 2.7 billion euros",
-   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
   },
   {
    "pair": "mc-2025-ceo-cfo",
@@ -2212,7 +2208,7 @@
    "from": "2.5",
    "to": "2.6",
    "ctx": "Overall, we made good progress in terms of costs, especially with our efficiency programme with which we aim to reduce c",
-   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs, up from € 1.1 b"
+   "matched": "Q4-2024-Media-Release.pdf p1: Noninterest expenses of € 23.0 billion, up 6% year on year, include € 2.6 billion in nonoperating costs , up from € 1.1 "
   },
   {
    "pair": "mc-2025-ceo-cfo",

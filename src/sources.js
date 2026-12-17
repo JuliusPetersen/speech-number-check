@@ -12,8 +12,8 @@ const METRICS = {
   rev: ["Erträge|Ertrag|Erträgen|Umsatz|Umsätze|Erlöse|Einnahmen", "revenues?|net revenues"],
   cost: ["Kosten|Aufwendungen|Aufwand|zinsunabhängige", "costs?|expenses|noninterest"],
   cir: ["Aufwand-Ertrag|Aufwands?-Ertrags|Kosten-Ertrag|Cost-?Income", "cost[/ -]income"],
-  rote: ["Eigenkapitalrendite|Rendite auf das materielle|RoTE|Nachsteuerrendite", "return on tangible|RoTE|return on equity"],
-  cet1: ["Kernkapitalquote|CET ?1|Kapitalquote", "CET ?1|Common Equity Tier|capital ratio"],
+  rote: ["Eigenkapitalrendite|Rendite auf das materielle|(?<!\\p{L})RoTE(?!\\p{L})|Nachsteuerrendite", "return on tangible|RoTE|return on equity"],
+  cet1: ["Kernkapitalquote|(?<!\\p{L})CET ?1|Kapitalquote", "CET ?1|Common Equity Tier|capital ratio"],
   lev: ["Verschuldungsquote|Leverage", "leverage"],
   pcl: ["Risikovorsorge|Kreditausfall|Kreditausfälle|Kreditverluste", "provision for credit|credit loss|credit provisions"],
   aum: ["verwaltete[sn]? Vermögen|verwalteten Vermögens|Vermögen unter Verwaltung|Assets under Management", "assets under management|AuM|invested assets"],
@@ -29,14 +29,14 @@ const METRICS = {
   dep: ["Einlagen", "deposits"],
   nii: ["Zinsüberschuss|Zinsüberschüsse|Zinserträge", "net interest income|NII|net interest margin"],
   staff: ["Mitarbeitende|Mitarbeiterinnen|Mitarbeiter|Beschäftigte|Arbeitsplätze|Kolleginnen|Vollzeitkräfte", "employees|staff|colleagues|FTEs?|headcount|positions|jobs"],
-  rwa: ["risikogewichtete|Risikoaktiva|RWA", "risk-weighted|RWA"],
+  rwa: ["risikogewichtete|Risikoaktiva|(?<!\\p{L})RWA(?!\\p{L})", "risk-weighted|RWA"],
   liq: ["Liquiditätsreserven|Liquidität", "liquidity reserves|liquidity coverage|LCR"],
   bv: ["Buchwert|Tangible Book", "book value|tangible book"],
   eps: ["Ergebnis je Aktie", "earnings per share|EPS"],
   share: ["Marktanteil", "market share|share of"],
   dta: ["latente[nr]? Steuer|Steueransprüche", "deferred tax|DTA"],
   save: ["Einsparung|Einsparpotenzial|einsparen|eingespart|Effizienzen", "savings|efficiencies"],
-  esg: ["nachhaltige Finanzierung|nachhaltigen Finanzierungen|ESG|Nachhaltigkeit", "sustainable financing|ESG|sustainab"],
+  esg: ["nachhaltige Finanzierung|nachhaltigen Finanzierungen|(?<!\\p{L})ESG(?!\\p{L})|Nachhaltigkeit", "sustainable financing|ESG|sustainab"],
 };
 const UNITS = {
   pb: ["Privatkundenbank|Private Bank|Privatkunden", "Private Bank|private clients"],
@@ -63,13 +63,29 @@ function tags(text, lang, table) {
 const END = /[.;!?•](?=\s|$)|\n\s*\n/g;
 // a mention may carry the blank line after it ("1.7 billion\n\n"), which must still end the sentence
 const endOf = (text, m) => m.start + text.slice(m.start, m.end).trimEnd().length;
-function sentenceAround(text, m) {
-  let a = 0, b = text.length;
-  const mEnd = endOf(text, m);
-  for (const e of text.matchAll(END)) {
-    if (e.index < m.start) a = e.index + e[0].length;
-    else if (e.index >= mEnd) { b = e.index; break; }
+// sentence ends are collected once per text; a long pasted source would otherwise be scanned once per figure
+let endsFor = { text: null, at: [], len: [] };
+function sentenceEnds(text) {
+  if (endsFor.text !== text) {
+    const at = [], len = [];
+    for (const e of text.matchAll(END)) { at.push(e.index); len.push(e[0].length); }
+    endsFor = { text, at, len };
   }
+  return endsFor;
+}
+// first index i with at[i] >= x
+function lowerBound(at, x) {
+  let lo = 0, hi = at.length;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (at[mid] < x) lo = mid + 1; else hi = mid; }
+  return lo;
+}
+function sentenceAround(text, m) {
+  const { at, len } = sentenceEnds(text);
+  const mEnd = endOf(text, m);
+  const i = lowerBound(at, m.start) - 1;
+  let a = i >= 0 ? at[i] + len[i] : 0;
+  const j = lowerBound(at, mEnd);
+  let b = j < at.length ? at[j] : text.length;
   a = Math.max(a, m.start - 260);
   b = Math.min(b, m.end + 200);
   return [a, b];
@@ -124,6 +140,8 @@ const UP = { de: /(?<![\p{L}])(?:Anstieg|gestiegen|stieg|stiegen|steigerte|steig
   en: /(?<![\p{L}])(?:up|rose|rise|rising|grew|grow|growth|increase|increased|higher|improved|doubled)(?![\p{L}])/iu };
 const DOWN = { de: /(?<![\p{L}])(?:Rückgang|[\p{L}]*rückgang|gesunken|sank|sanken|gesenkt|senkte|senkten|reduziert|niedriger|zurück|rückläufig|Minus|verringert|verringerte)(?![\p{L}])/iu,
   en: /(?<![\p{L}])(?:down|fell|fall|decline|declined|decrease|decreased|lower|reduction|reduced|cut)(?![\p{L}])/iu };
+const LOSS = { de: /(?<![\p{L}])(?:Verlust|Verluste|Verlusten|minus|negativ|negative[nmrs]?|Abfluss|Abflüsse|Abflüssen)(?![\p{L}])/iu,
+  en: /(?<![\p{L}])(?:loss|losses|minus|negative|outflows?)(?![\p{L}])/iu };
 function direction(own, lang) {
   const u = UP[lang].test(own), d = DOWN[lang].test(own);
   return u === d ? 0 : u ? 1 : -1;
@@ -154,6 +172,8 @@ function annotateOne(text, lang, mentions, i) {
     // the rest of the sentence up to the next figure does
     const pkind = percentKind(text, m, text.slice(a, b));
     const dir = pkind === "change" ? direction(text.slice(tight, b), lang) : 0;
+    // a negative source value ("(2,262)", "€ -1.2 billion") only supports a figure spoken as a fall or a loss
+    const downish = DOWN[lang].test(text.slice(a, b)) || LOSS[lang].test(text.slice(a, b));
     // "1,3 Milliarden Euro entfielen auf Dividenden, 2 Milliarden Euro auf Aktienrückkäufe": the words of the
     // second figure start after the comma; only when that clause names no metric does the stretch widen
     let ownTags = tags(text.slice(tight, b), lang, METRIC_RE);
@@ -195,7 +215,7 @@ function annotateOne(text, lang, mentions, i) {
     if (m.unit === "EUR") { ownTags.delete("staff"); metrics.delete("staff"); }
     if (!metrics.size && PRONOUN[lang].test(whole)) metrics = tags(before.split(/[.;!?](?=\s)/).pop(), lang, METRIC_RE);
     return { ...m, clause: whole, own: ownTags, metrics,
-      units, years: yearsIn(whole), hedged: HEDGED[lang].test(whole) || HEDGED[lang].test(leadIn(text, m.start)), quarter, lastMetric, pkind, dir };
+      units, years: yearsIn(whole), hedged: HEDGED[lang].test(whole) || HEDGED[lang].test(leadIn(text, m.start)), quarter, lastMetric, pkind, dir, downish };
   }
 }
 
@@ -203,12 +223,21 @@ function annotateOne(text, lang, mentions, i) {
 // so a bare number on such a page also gets the value it has in millions or billions.
 // a table row ("Net revenues 32,104 28,883 11 %") names its metric once, before the first number; the
 // words of the rows around it say nothing about it
-function asTableRow(page, m, mentions, lang) {
-  const ls = page.lastIndexOf("\n", m.start - 1) + 1;
-  let le = page.indexOf("\n", m.start);
-  if (le < 0) le = page.length;
-  const onLine = mentions.filter((x) => x.start >= ls && x.start < le);
-  if (onLine.length < 3) return null;
+const MAX_ROW = 400;
+function byLine(page, mentions) {
+  const breaks = [];
+  for (let i = page.indexOf("\n"); i >= 0; i = page.indexOf("\n", i + 1)) breaks.push(i);
+  const lines = new Map();
+  for (const m of mentions) {
+    const k = lowerBound(breaks, m.start);
+    const ls = k > 0 ? breaks[k - 1] + 1 : 0, le = k < breaks.length ? breaks[k] : page.length;
+    if (!lines.has(ls)) lines.set(ls, { ls, le, onLine: [] });
+    lines.get(ls).onLine.push(m);
+  }
+  return lines;
+}
+function asTableRow(page, { ls, le, onLine }, lang) {
+  if (onLine.length < 3 || le - ls > MAX_ROW) return null;
   // in a table row only spaces, brackets and signs stand between the numbers; prose has words there
   const gaps = onLine.slice(1).map((x, i) => page.slice(onLine[i].end, x.start));
   if (gaps.filter((g) => /^[\s()%+\-–—€$.,]*(?:N\/M|ppt|bps)?[\s()%]*$/u.test(g)).length < 2) return null;
@@ -220,14 +249,27 @@ function asTableRow(page, m, mentions, lang) {
 
 export function indexSource(text, { lang = "en", name = "source", quarterly = false, big = false } = {}) {
   // page footers ("Media Release 5 | 13") and footnote marks glued to words ("costs1", "(RoTE)1") are not figures
-  const clean = text.replace(/Media Release\s+\d+\s*\|\s*\d+/g, " ").replace(/(?<=[a-z)])\d(?=[\s,.;:)])/g, "");
+  // replaced by spaces of the same length, so positions still point into the original text
+  const blank = (x) => " ".repeat(x.length);
+  const clean = text.replace(/Media Release\s+\d+\s*\|\s*\d+/g, blank).replace(/(?<=[a-z)])\d(?:,\d)*(?=[\s,.;:)])/g, blank);
   const pages = clean.split("\f");
   const out = [];
+  let offset = 0;
   pages.forEach((page, p) => {
     const raw = extractMentions(page, lang);
+    const lines = byLine(page, raw);
+    const rowOf = new Map();
+    for (const line of lines.values()) {
+      const row = asTableRow(page, line, lang);
+      if (row) for (const x of line.onLine) rowOf.set(x, row);
+    }
     const ms = annotate(page, lang, raw).map((m, i) => {
-      const row = asTableRow(page, raw[i], raw, lang);
-      const out = row ? { ...m, ...row } : m;
+      const row = rowOf.get(raw[i]);
+      let out = row ? { ...m, ...row } : m;
+      // negative values: "€ -1.2 billion", "minus 3", and in table rows "(2,262)"
+      const pre = page.slice(Math.max(0, m.start - 8), m.start), post = page.slice(endOf(page, m), endOf(page, m) + 3);
+      const neg = /(?<![\p{L}\d]\s*)[-−]$|(?<![\p{L}])minus\s+$/iu.test(pre) || (!!row && /\($/.test(pre) && /^\s*%?\s*\)/.test(post));
+      if (neg) out = { ...out, neg: true, dir: -1 };
       return quarterly ? { ...out, quarter: true } : out;
     });
     const perM = /in\s+€\s*m\b|in\s+€\s*million|€\s*in\s+millions|in\s+EUR\s+m\b|in\s+Mio\.?\s*€|in\s+€\s*Mio/i.test(page);
@@ -239,8 +281,10 @@ export function indexSource(text, { lang = "en", name = "source", quarterly = fa
         if (perM) alts.push(m.value * 1e6);
         if (perBn) alts.push(m.value * 1e9);
       }
-      out.push({ ...m, alts, page: p + 1, doc: name, big });
+      // positions count from the start of the whole pasted text, not of the page
+      out.push({ ...m, alts, page: p + 1, doc: name, big, start: m.start + offset, end: m.end + offset });
     }
+    offset += page.length + 1;
   });
   return out;
 }
@@ -327,16 +371,16 @@ export function checkFigure(f, sourceIndex) {
     if (!unitOk(f, s)) continue;
     const fit = metricFit(f, s);
     // stricter unit rules caught a few more seeded errors but confirmed far fewer true figures (dev set)
-    const unitsFit = unitsAgree(f.units, s.units) && f.dir * s.dir >= 0;
-    let how = null;
-    for (const x of s.alts) { how = supports(f, x); if (how) break; }
+    const unitsFit = unitsAgree(f.units, s.units) && f.dir * s.dir >= 0 && (!s.neg || f.downish);
+    let how = null, hit = null;
+    for (const x of s.alts) { how = supports(f, x); if (how) { hit = x; break; } }
     if (how) {
       const score = fit.score + (unitsFit ? 1 : 0) + (how === "exact" ? 3 : 0);
       // a 700-page annual report holds almost any value next to some metric word, so there the metric must
       // be named right next to the value on both sides; a results release may confirm through its sentence
       const need = s.big ? shared(f.own, s.own).length > 0 : fit.any;
-      if (need && unitsFit) { if (!best || score > best.score) best = { s, how, score }; }
-      else if (!valueOnly || score > valueOnly.score) valueOnly = { s, how, score };
+      if (need && unitsFit) { if (!best || score > best.score) best = { s, how, score, hit }; }
+      else if (!valueOnly || score > valueOnly.score) valueOnly = { s, how, score, hit };
     } else if (checkable(s) && comparable(f, s) && unitSame(f, s)) {
       // only values printed with their own unit or scale; bare table cells are too ambiguous to contradict
       const x = s.total;
@@ -351,7 +395,8 @@ export function checkFigure(f, sourceIndex) {
   const status = best ? "belegt" : near ? "abweichung" : valueOnly ? "nur_wert" : "nicht_gefunden";
   const ev = best?.s || near?.s || valueOnly?.s || null;
   return { fig: f, status, how: best?.how || (near ? null : valueOnly?.how) || null,
-    source: ev && { doc: ev.doc, page: ev.page, raw: ev.raw, total: near && ev === near.s ? ev.total : ev.alts[ev.alts.length - 1], unit: ev.unit, clause: ev.clause } };
+    source: ev && { doc: ev.doc, page: ev.page, start: ev.start, end: ev.end, raw: ev.raw, neg: !!ev.neg,
+      total: best ? best.hit : near ? ev.total : valueOnly.hit, unit: ev.unit, clause: ev.clause } };
 }
 
 export function checkSpeech(text, lang, sourceIndex) {

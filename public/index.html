@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zahlen-Check für Vorstandsreden</title>
-<meta name="description" content="Vergleicht jede Zahl im deutschen Redemanuskript mit der englischen Fassung. Getestet an 20 veröffentlichten Redenpaaren aus den Jahren 2019 bis 2026.">
+<meta name="description" content="Vergleicht jede Zahl im deutschen Redemanuskript mit der englischen Fassung und gleicht Beträge und Prozente mit der Ergebnismitteilung ab. Getestet an 20 veröffentlichten Redenpaaren aus den Jahren 2019 bis 2026.">
 <meta property="og:title" content="Zahlen-Check für Vorstandsreden">
-<meta property="og:description" content="Vergleicht jede Zahl im deutschen Redemanuskript mit der englischen Fassung. Getestet an 20 veröffentlichten Redenpaaren.">
+<meta property="og:description" content="Vergleicht jede Zahl im deutschen Redemanuskript mit der englischen Fassung und gleicht Beträge und Prozente mit der Ergebnismitteilung ab. Getestet an 20 veröffentlichten Redenpaaren.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#f4f5f2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -19,7 +19,7 @@
 <header class="hero">
   <div class="wrap">
     <h1>Zahlen-Check für Vorstandsreden</h1>
-    <p class="lead">Vorstandsreden erscheinen auf Deutsch und auf Englisch. Dieses Werkzeug vergleicht jede Zahl in beiden Fassungen und zeigt die Stellen, an denen sie nicht dasselbe sagen.</p>
+    <p class="lead">Vorstandsreden erscheinen auf Deutsch und auf Englisch. Dieses Werkzeug vergleicht jede Zahl der beiden Fassungen miteinander und auf Wunsch mit der Ergebnismitteilung der Bank. So kann auch ein Fehler auffallen, der in beiden Fassungen steht.</p>
     <p class="byline">Eine Arbeitsprobe von Julius Petersen, Dezember 2026. Unabhängig von der Deutschen Bank.</p>
 
     <figure class="sheets" aria-labelledby="hero-caption">
@@ -61,17 +61,26 @@
           <label for="en">Englische Fassung</label>
           <textarea id="en" lang="en" rows="12" spellcheck="false" placeholder="Paste the English version here"></textarea>
         </div>
+        <div class="pane source">
+          <label for="src">Veröffentlichte Quelle, optional</label>
+          <p class="hint" id="src-hint">Zum Beispiel die Ergebnismitteilung, auf Englisch. Dann sucht der Check für Beträge, Prozente und Zahlen ab 100 aus beiden Fassungen einen Beleg in dieser Quelle.</p>
+          <textarea id="src" lang="en" rows="6" spellcheck="false" aria-describedby="src-hint" placeholder="Paste the results release here"></textarea>
+        </div>
         <div class="actions">
           <button type="submit" class="primary">Zahlen vergleichen</button>
           <button type="button" id="sample">Beispiel einfügen</button>
           <button type="button" id="clear">Felder leeren</button>
           <label class="toggle"><input type="checkbox" id="minor"> Auch kleine Abweichungen zeigen</label>
+          <label class="toggle"><input type="checkbox" id="unbacked" checked> Auch Zahlen ohne Beleg zeigen</label>
         </div>
       </form>
 
       <p id="status" class="summary" role="status" tabindex="-1"></p>
       <div id="result" class="result"></div>
       <p class="legend">Rot markiert eine andere Zahl, Größenordnung oder Einheit und Platzhalter. Gelb markiert ein anderes Genauigkeitswort wie rund, mehr als oder mindestens. Grau markiert Zahlen, die nur in einer Fassung stehen. Kleine Abweichungen sind Jahreszahlen, Tage und Zahlen bis zwölf ohne Einheit.</p>
+      <p id="src-status" class="summary" role="status"></p>
+      <div id="src-result" class="result"></div>
+      <p class="legend">Beim Abgleich mit der Quelle gilt eine Zahl als belegt, wenn die Quelle denselben oder einen passend gerundeten Wert zum selben Thema nennt. Rot heißt, die Quelle nennt zum selben Thema einen anderen Wert. Eine Zahl ohne Beleg kann trotzdem stimmen. Der Check hat in der Quelle dann nur nichts Passendes gefunden.</p>
     </div>
   </section>
 
@@ -81,7 +90,7 @@
       <p>Geprüft habe ich 20 Reden der Deutschen Bank aus den Jahren 2019 bis 2026, jeweils die deutsche und die englische Fassung. Dazu gehören die Reden von Vorstands- und Aufsichtsratsvorsitzendem auf der Hauptversammlung und die Reden zur Jahresmedienkonferenz. Es gilt immer das gesprochene Wort. Geprüft sind nur die veröffentlichten Manuskripte, nicht die Reden selbst.</p>
 
       <h3>Zwei Zahlen weichen ab</h3>
-      <p>In der englischen Fassung der Jahresmedienkonferenz 2026 wächst das verwaltete Vermögen im Asset Management um 74 statt um 73 Milliarden Euro, die Nettomittelzuflüsse betragen 52 statt 51 Milliarden. Die Ergebnismitteilung der Bank nennt 73 und 51 Milliarden. Der Check markiert beide Stellen als andere Zahl.</p>
+      <p>In der englischen Fassung der Jahresmedienkonferenz 2026 wächst das verwaltete Vermögen im Asset Management um 74 statt um 73 Milliarden Euro, die Nettomittelzuflüsse betragen 52 statt 51 Milliarden. Der Check markiert beide Stellen als andere Zahl. Welche Fassung stimmt, zeigt der Abgleich mit der Ergebnismitteilung. Sie nennt auf Seite 6 die deutschen Werte, 73 und 51 Milliarden.</p>
 
       <h3>Ein Platzhalter blieb stehen</h3>
       <div class="pair">
@@ -166,12 +175,41 @@
     </div>
   </section>
 
+  <section class="prose" aria-labelledby="quellen-h">
+    <div class="wrap">
+      <h2 id="quellen-h">Zweite Stufe: Abgleich mit den Veröffentlichungen</h2>
+      <p>Der Vergleich der zwei Fassungen findet nur Fehler, die in einer Fassung stehen. Steht eine falsche Zahl schon im deutschen Entwurf und wird sie getreu übersetzt, sieht der Vergleich nichts. Deshalb gleicht eine zweite Stufe die Zahlen mit dem ab, was die Bank vor der Rede veröffentlicht hat. Sie prüft Beträge, Prozente und Zahlen ab 100, aber keine Jahreszahlen. Für die Jahresmedienkonferenz ist das die Ergebnismitteilung vom selben Tag. Für die Hauptversammlung sind es der Geschäftsbericht, die Mitteilungen zum vierten und zum ersten Quartal und ab 2022 der Vergütungsbericht. Das sind 29 Dokumente, alle auf Englisch.</p>
+      <p>Eine Zahl gilt als belegt, wenn die Quelle zum selben Thema denselben Wert nennt oder einen Wert, der auf die gesprochene Zahl gerundet wird. Bei Genauigkeitswörtern ist der Spielraum größer. Für mehr als 20 Milliarden reicht ein Wert bis 25 Milliarden, für fast 20 Milliarden einer ab 17. Das Thema erkennt der Check an rund 30 Gruppen von Fachwörtern auf Deutsch und Englisch, etwa Erträge, Aufwand-Ertrag-Relation oder Vorsteuergewinn. Nennen Rede und Quelle einen Geschäftsbereich, muss es derselbe sein. Nennt die Quelle zum selben Thema einen anderen Wert, meldet er einen Widerspruch. Ziele, Prognosen und bereinigte Werte meldet er nie als Widerspruch, denn eine Ergebnismitteilung kann sie nur bestätigen.</p>
+
+      <h3>Was die zweite Stufe zur 74 sagt</h3>
+      <p>In den Reden zur Jahresmedienkonferenz 2023 bis 2026 meldet sie genau zwei Widersprüche, die 74 und die 52 im englischen Text von 2026. Beide sind echte Fehler. Die deutschen 73 und 51 gelten als belegt.</p>
+
+      <h3>Wie gut die zweite Stufe ist</h3>
+      <div class="table-scroll wide" tabindex="0" role="region" aria-label="Abgleich mit den Quellen, nach Anlass">
+        <table class="num">
+          <caption>Abgleich mit den Quellen, nach Anlass</caption>
+          <thead><tr><th scope="col">Reden</th><th scope="col">Zahlen, beide Fassungen</th><th scope="col">Belegt</th><th scope="col">Fehler erkannt</th><th scope="col">Beleg richtig</th><th scope="col">Widersprüche</th></tr></thead>
+          <tbody>
+            <tr><td>Jahresmedienkonferenz, 4 Entwicklungspaare</td><td>930</td><td>75 %</td><td>84 %</td><td>17 von 20</td><td>2, beide echt</td></tr>
+            <tr><td>Hauptversammlung, 10 Entwicklungspaare</td><td>311</td><td>48 %</td><td>60 %</td><td>2 von 5</td><td>keine</td></tr>
+            <tr><td>Hauptversammlung, 6 Testpaare</td><td>468</td><td>54 %</td><td>57 %</td><td>13 von 24</td><td>12, davon 10 Fehlalarme, 2 unklar</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Für die eingebauten Fehler habe ich jede belegte Zahl einzeln verfälscht und neu geprüft. Ich habe die letzte Ziffer um eins geändert, die letzten zwei Ziffern vertauscht oder Milliarden und Millionen getauscht. Erkannt heißt, die Zahl gilt danach nicht mehr als belegt. In den Reden zur Jahresmedienkonferenz waren das 1.143 von 1.359 eingebauten Fehlern, in den Testpaaren 285 von 497. Als roten Widerspruch meldet der Check davon 240 und 87. Die übrigen erscheinen in der Liste der Zahlen ohne Beleg. Weil die zweite Stufe jede Fassung für sich prüft, gelten diese Werte auch für einen Fehler, der in beiden Fassungen steht. Die erste Stufe sieht solche Fehler nie. Ob ein Beleg auf den richtigen Satz der Quelle zeigt, habe ich an einer Zufallsauswahl von 50 Belegen von Hand geprüft. Nach den Korrekturen unten gelten 49 davon weiter als belegt, und nur diese zählt die Tabelle.</p>
+      <p>Die Regeln habe ich an 14 Redenpaaren eingestellt und dann eingefroren. Erst danach liefen die 6 Testpaare. Danach hat eine zweite Code-Prüfung Fehler gefunden. Der Check übersah Minuszeichen und Klammern, so dass ein Rückgang von 7 Prozent einen Anstieg um 7 Prozent belegen konnte. Und er las RWA auch mitten in deutschen Wörtern wie Vermögensverwaltung. Die Tabelle zeigt die korrigierte Fassung. In den Testpaaren kamen dadurch zwei Fehlalarme dazu. Der erste Lauf liegt eingefroren im Repository. Alle vier Reden zur Jahresmedienkonferenz gehören zu den 14. Für den Abgleich mit der Ergebnismitteilung fehlt also noch ein Test an Reden, an denen ich die Regeln nicht eingestellt habe.</p>
+
+      <h3>Mit der Ergebnismitteilung brauchbar, mit dem Geschäftsbericht noch nicht</h3>
+      <p>Ein Geschäftsbericht hat 450 bis 760 Seiten und viele Tabellen, in denen fast jede Zahl irgendwo vorkommt. In den Reden zur Hauptversammlung zeigte nur jeder zweite geprüfte Beleg auf den richtigen Satz, bei Belegen aus Geschäfts- und Vergütungsbericht nur 5 von 14. Die meisten Fehlgriffe zeigten auf eine Tabellenzelle mit zufällig gleichem Wert. Von den 12 Widersprüchen in den Testpaaren stützten sich 9 auf den Geschäftsbericht. Zehn waren sicher kein Fehler der Rede. Vier kamen aus der PDF-Auslese der Quelle, in der 205 als 20 5 und 83 billion als 83billion steht. Fünf verwechselten verschiedene Fakten, einer überlas ein <span lang="en">more than</span> in der Quelle. Die letzten zwei betreffen dieselbe Zahl in beiden Fassungen, eine Ertragserwartung aus dem Sommer 2019. Die Rede nennt 24,5 Milliarden Euro, der Geschäftsbericht 2021 rund 24,4. Ob das ein Fehler ist, kann ich von außen nicht klären.</p>
+    </div>
+  </section>
+
   <section class="prose" aria-labelledby="nutzen-h">
     <div class="wrap">
       <h2 id="nutzen-h">Wie ein Redenteam das nutzen könnte</h2>
       <ol class="steps">
         <li><strong>Vor jeder Freigabe.</strong> Der Check läuft über den deutschen Entwurf und die Übersetzung. Das dauert Sekunden, und der Text verlässt den Rechner nicht.</li>
-        <li><strong>Gegen die eigenen Veröffentlichungen.</strong> Jede Zahl wird zusätzlich mit der zuletzt veröffentlichten Quelle abgeglichen, etwa der Ergebnismitteilung. So fiele die 74 auch dann auf, wenn beide Fassungen sie enthielten. Diesen Schritt habe ich noch nicht gebaut.</li>
+        <li><strong>Abgleich mit den eigenen Veröffentlichungen.</strong> Für die Jahresmedienkonferenz steht die Ergebnismitteilung vor der Rede fest. Der Check gleicht die Zahlen beider Fassungen damit ab. So fiele die 74 auch dann auf, wenn beide Fassungen sie enthielten. Für die Hauptversammlung bräuchte es vorher eine bessere Tabellenauslese für den Geschäftsbericht.</li>
         <li><strong>Mit Modell, aber ohne Löschen.</strong> Ein Sprachmodell auf bankinterner Infrastruktur sortiert die Liste nach Dringlichkeit und erklärt jede Stelle. Entscheiden muss ein Mensch.</li>
       </ol>
     </div>
@@ -184,12 +222,14 @@
         <li>Getestet habe ich nur veröffentlichte PDFs, keine Entwürfe. Ob der Check in einer echten Freigabe Zeit spart, zeigt erst ein Test mit Leuten, die Reden schreiben und übersetzen.</li>
         <li>Er liest Ziffern und gängige Zahlwörter, aber keine Brüche wie eineinhalb Jahrzehnte.</li>
         <li>Er vergleicht nur Deutsch und Englisch.</li>
-        <li>Ob eine Stelle echt, frei übersetzt oder eine Regel-Lücke ist, habe ich allein entschieden. Eine zweite Person hat das nicht geprüft.</li>
+        <li>Die zweite Stufe kennt nur englische Quellen und rund 30 Themen. Zahlen zu anderen Themen, etwa Spenden oder Kundenzahlen, bleiben ohne Beleg. Den Geschäftsbericht liest sie noch nicht zuverlässig. Mit der Ergebnismitteilung getestet ist sie nur an den vier Reden, an denen ich die Regeln eingestellt habe.</li>
+        <li>Ob eine Stelle echt, frei übersetzt oder eine Regel-Lücke ist, habe ich allein entschieden. Dasselbe gilt für die Bewertung der Belege und Widersprüche der zweiten Stufe. Eine zweite Person hat das nicht geprüft.</li>
         <li>Die eingebauten Fehler sitzen nur an Zahlen, die der Check schon liest. Die 363 von 364 messen also den Abgleich, nicht das Lesen. Wie viele Zahlen er gar nicht erkennt, zeigen die 11 Regel-Lücken nur zum Teil.</li>
       </ul>
 
       <h2>Was es schon gibt</h2>
       <p>Übersetzungsprogramme wie Trados und memoQ vergleichen Ziffern zwischen Ausgangs- und Zieltext, kennen aber keine Genauigkeitswörter. Botminds prüft übersetzte Abschlüsse Zahl für Zahl, gedacht für Fonds, die ausländische Berichte lesen. Ein Beispiel von Botminds zeigt, dass es dabei auch ein geändertes Genauigkeitswort erkennt. Ein zweites Produkt prüft Antworten in US-Earnings-Calls gegen veröffentlichte Zahlen. Fraunhofer IAIS hat 2025 ein Verfahren veröffentlicht, das deutsche und englische Finanzberichte auf Übersetzungsfehler prüft, mit Fokus auf Bedeutung statt auf Zahlen. Ein Werkzeug, das Zahlen und Genauigkeitswörter zwischen deutschem und englischem Redemanuskript abgleicht und an echten Reden getestet ist, habe ich in 77 Suchen nicht gefunden.</p>
+      <p>Zahlen gegen Quellen abzugleichen ist in der Abschlussprüfung Alltag und heißt dort <span lang="en">tick and tie</span>. DataSnipper, Workiva und Suralink bieten das für Abschlüsse und Berichte an. Am nächsten kommt das Botminds-Produkt für Earnings Calls. Ein Werkzeug, das Redemanuskripte in beiden Sprachen mit der Ergebnismitteilung abgleicht, habe ich bei meiner Suche nicht gefunden.</p>
     </div>
   </section>
 </main>
