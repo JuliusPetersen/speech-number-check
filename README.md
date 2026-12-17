@@ -13,7 +13,7 @@ I ran it on 20 speech pairs Deutsche Bank published from 2019 to 2026: CEO and S
 - **Two figures differ.** In the English text of the annual media conference of 29 January 2026, assets under management in Asset Management grow by 74 billion euros and net new money is 52 billion. The German text and the Q4 2025 media release say 73 and 51.
 - **A placeholder stayed in.** The German PDF of the 2024 annual media conference says the dividend rises "auf - Cent je Aktie". The English text says 45 cents.
 - **Über is not always more than.** At the 2026 AGM, "Aktienrückkauf über 1 Milliarde Euro" (a buyback of 1 billion) became "share buyback of over one billion euros".
-- **13 changed precision words.** The English version adds one in 8 cases ("sieben Milliarden" became "around seven billion"), drops one in 4 ("mehr als 300 Milliarden" became "300 billion") and changes one ("rund 270" became "over 270").
+- **13 changed precision words**, the buyback above included. The English version adds one in 8 cases ("sieben Milliarden" became "around seven billion"), drops one in 4 ("mehr als 300 Milliarden" became "300 billion") and changes one ("rund 270" became "over 270").
 
 ## How well it works
 
@@ -29,7 +29,7 @@ The labels real, free translation and rule gap are mine alone. One of them was w
 
 The seeded errors sit only at figures the parser already reads, so 363 of 364 measures the alignment, not the reading. The rule gaps show part of what the parser misses.
 
-After the first held-out run I switched the PDF text extraction to pypdf's layout mode, because the older PDFs split words ("Milliard en", "2 019"). The frozen first run is kept in `results/holdout_flags_run1_frozen.json` and `results/seeded_holdout_run1_frozen.json`. The numbers above come from the final version.
+After the first held-out run I switched the PDF text extraction to pypdf's layout mode, because the older PDFs split words ("Milliard en", "2 019"), and I added plural forms such as Kredite to the rule that reads German "über" as "of". That rule matters only in a held-out pair. The frozen first run is kept in `results/holdout_flags_run1_frozen.json` and `results/seeded_holdout_run1_frozen.json`. The numbers above come from the final version.
 
 ### A language model as second step
 
@@ -76,7 +76,7 @@ The model experiments (`scripts/llm_experiment.mjs`) call a local Cloudflare Wor
 
 ## What exists already
 
-Translation tools such as Trados and memoQ compare digits between source and target segments but do not understand precision words. Botminds checks translated financial statements figure by figure and, in a second product, checks earnings call answers against published figures. Fraunhofer IAIS published a method for German and English financial reports in 2025 that targets meaning errors rather than figures. I did not find a tool that compares figures and precision words between German and English speech manuscripts and is tested on real speeches (77 searches, 17 December 2026).
+Translation tools such as Trados and memoQ compare digits between source and target segments but do not understand precision words. Botminds checks translated financial statements figure by figure, and one of its examples shows it also catches a changed precision word. A second Botminds product checks earnings call answers against published figures. Fraunhofer IAIS published a method for German and English financial reports in 2025 that targets meaning errors rather than figures. I did not find a tool that compares figures and precision words between German and English speech manuscripts and is tested on real speeches (77 searches, 17 December 2026).
 
 ## Data and sources
 

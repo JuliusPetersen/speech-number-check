@@ -87,7 +87,7 @@ function render() {
     sum = "In beiden Texten wurde keine Zahl gefunden.";
   } else {
     const head = shown.length ? `${count(shown.length, "Stelle", "Stellen")} zum Prüfen.` : hidden ? "Keine wichtige Abweichung gefunden." : "Keine Abweichung gefunden.";
-    sum = `${head} Verglichen wurden ${count(r.de.length, "Zahl", "Zahlen")} im deutschen und ${r.en.length} im englischen Text.`;
+    sum = `${head} Im deutschen Text ${r.de.length === 1 ? "steht" : "stehen"} ${count(r.de.length, "Zahl", "Zahlen")}, im englischen ${r.en.length}.`;
     if (hidden) sum += ` ${count(hidden, "kleine Abweichung ist", "kleine Abweichungen sind")} ausgeblendet.`;
   }
   status.textContent = sum;
