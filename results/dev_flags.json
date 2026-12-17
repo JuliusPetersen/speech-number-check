@@ -220,7 +220,7 @@
      "total": 3,
      "unit": null,
      "q": null,
-     "ctx": "million euros in protecting the bank against non - financial risks – that’s three times the amount we invested back in 2013. You can read more about that"
+     "ctx": "million euros in protecting the bank against nonfinancial risks – that’s three times the amount we invested back in 2013. You can read more about that"
     }
    },
    {
@@ -231,7 +231,7 @@
      "total": 3,
      "unit": null,
      "q": null,
-     "ctx": "Ihnen Theodor Weimer für die Wahl in den Aufsichtsrat vor. Er ist seit drei Jahrzehnten in der Fina nzbranche tätig, hat große Erfahrung im Kapitalmarkt-,"
+     "ctx": "Ihnen Theodor Weimer für die Wahl in den Aufsichtsrat vor. Er ist seit drei Jahrzehnten in der Finanzbranche tätig, hat große Erfahrung im Kapitalmarkt-,"
     },
     "en": {
      "raw": "three",
@@ -249,7 +249,7 @@
      "total": 2019,
      "unit": null,
      "q": null,
-     "ctx": "über Jahre unseren Prüfungsausschuss souverän leitete und im Sommer 2019 ausgeschieden ist . Es waren schwierige Jahre des Übergangs und der Veränderungen,"
+     "ctx": "der über Jahre unseren Prüfungsausschuss souverän leitete und im Sommer 2019 ausgeschieden ist. Es waren schwierige Jahre des Übergangs und der Veränderungen,"
     },
     "en": null
    }
@@ -258,7 +258,7 @@
  {
   "pair": "agm-2021-sb-chair",
   "de_count": 49,
-  "en_count": 50,
+  "en_count": 49,
   "placeholders": [],
   "flags": [
    {
@@ -282,7 +282,7 @@
      "total": 15,
      "unit": null,
      "q": null,
-     "ctx": "investors. Especially as the loose monetary policy worldwide over the last 15 years has sent investment assets to record highs. According t o a report"
+     "ctx": "investors. Especially as the loose monetary policy worldwide over the last 15 years has sent investment assets to record highs. According to a report"
     }
    },
    {
@@ -293,7 +293,7 @@
      "total": 3,
      "unit": null,
      "q": "above",
-     "ctx": "vom Kapitalmarkt. In den Vereinigten Staaten sind es dagegen mehr als drei von fünf US -Dollar. Und auch der Markt für Eigenkapital ist dort ein"
+     "ctx": "vom Kapitalmarkt. In den Vereinigten Staaten sind es dagegen mehr als drei von fünf US-Dollar. Und auch der Markt für Eigenkapital ist dort ein viel größerer"
     },
     "en": {
      "raw": "20",
@@ -309,9 +309,9 @@
     "de": {
      "raw": "fünf",
      "total": 5,
-     "unit": null,
+     "unit": "USD",
      "q": null,
-     "ctx": "Kapitalmarkt. In den Vereinigten Staaten sind es dagegen mehr als drei von fünf US -Dollar. Und auch der Markt für Eigenkapital ist dort ein viel größerer"
+     "ctx": "Kapitalmarkt. In den Vereinigten Staaten sind es dagegen mehr als drei von fünf US-Dollar. Und auch der Markt für Eigenkapital ist dort ein viel größerer"
     },
     "en": {
      "raw": "60",
@@ -330,15 +330,27 @@
      "total": 35,
      "unit": null,
      "q": null,
-     "ctx": "extremely grateful to him for all he achieved for Deutsche Bank in his 35 -year tenure. A fter Christian Sewing became CEO in April 2018, Frank"
+     "ctx": "extremely grateful to him for all he achieved for Deutsche Bank in his 35-year tenure. After Christian Sewing became CEO in April 2018, Frank played"
     }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "fünf",
+     "total": 5,
+     "unit": null,
+     "q": null,
+     "ctx": "entschieden, Christian Sewing einen neuen Vertrag als Vorstandsvorsitzenden für fünf Jahre zu geben. Zusammen mit unserem Personalchef Michael Ilgner wird"
+    },
+    "en": null
    }
   ]
  },
  {
   "pair": "agm-2022-sb-chair",
-  "de_count": 79,
-  "en_count": 78,
+  "de_count": 55,
+  "en_count": 54,
   "placeholders": [],
   "flags": [
    {
@@ -361,7 +373,7 @@
      "total": 2012,
      "unit": null,
      "q": null,
-     "ctx": "verringern würden und gleichzeitig für diese viel kleinere Bilanz als 2012 heute sogar mehr Kapital vorhalten müssen als damals? — … und dass"
+     "ctx": "verringern würden und gleichzeitig für diese viel kleinere Bilanz als 2012 heute sogar mehr Kapital vorhalten müssen als damals? — … und dass wir"
     },
     "en": null
    },
@@ -376,54 +388,6 @@
      "q": null,
      "ctx": "Supervisory Board had four committees and a total of 25 meetings. Last year, ten years later, the Supervisory Board and its eight committees – more than"
     }
-   },
-   {
-    "type": "extra_in_en",
-    "severity": "low",
-    "de": null,
-    "en": {
-     "raw": "six",
-     "total": 6,
-     "unit": null,
-     "q": null,
-     "ctx": "and we have significantly improved in terms of diversity. Today, of the six individuals who chair our different committees, three of those are women. Of"
-    }
-   },
-   {
-    "type": "extra_in_en",
-    "severity": "low",
-    "de": null,
-    "en": {
-     "raw": "three",
-     "total": 3,
-     "unit": null,
-     "q": null,
-     "ctx": "diversity. Today, of the six individuals who chair our different committees, three of those are women. Of course, we have always attached great importance"
-    }
-   },
-   {
-    "type": "missing_in_en",
-    "severity": "low",
-    "de": {
-     "raw": "sechs",
-     "total": 6,
-     "unit": null,
-     "q": null,
-     "ctx": "dabei auch in Sachen Diversität deutlich verbessert: Wir haben heute sechs verschiedene Ausschussvorsitzende, drei davon sind Frauen. Natürlich haben"
-    },
-    "en": null
-   },
-   {
-    "type": "missing_in_en",
-    "severity": "low",
-    "de": {
-     "raw": "drei",
-     "total": 3,
-     "unit": null,
-     "q": null,
-     "ctx": "verbessert: Wir haben heute sechs verschiedene Ausschussvorsitzende, drei davon sind Frauen. Natürlich haben wir stets großen Wert darauf gelegt,"
-    },
-    "en": null
    }
   ]
  },
@@ -559,7 +523,7 @@
  },
  {
   "pair": "agm-2024-sb-chair",
-  "de_count": 18,
+  "de_count": 20,
   "en_count": 19,
   "placeholders": [],
   "flags": [
@@ -574,6 +538,30 @@
      "q": null,
      "ctx": "Shareholders, Ladies and Gentlemen, Welcome to our Annual General Meeting 2024. It is a particular pleasure for me to welcome you here for the second"
     }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "acht",
+     "total": 8,
+     "unit": null,
+     "q": null,
+     "ctx": "Fokus. Das spiegelte sich auch in der Arbeit des Aufsichtsrats wider. So acht eten unsere Ausschüsse besonders auf die Liquidität der Bank, die Steuerung"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "Drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "orientiert sich die Vergütung daran, wie sich die Ziele im folgenden Drei -Jahres-Zeitraum entwickeln. Zu den Zielen, die uns besonders wichtig"
+    },
+    "en": null
    }
   ]
  },
@@ -723,7 +711,7 @@
      "total": 2021,
      "unit": null,
      "q": null,
-     "ctx": "to further reductions in costs. Let's start with revenues. Compared to 2021, which was already very good, we were able to grow revenues by another"
+     "ctx": "further reductions in costs. Let's start with revenues. Compared to 2021, which was already very good, we were able to grow revenues by another"
     }
    },
    {
@@ -784,30 +772,6 @@
      "unit": null,
      "q": null,
      "ctx": "When we look back at what we planned and what we have achieved after three and a half years of transformation, our success is your success! Looking"
-    }
-   },
-   {
-    "type": "missing_in_en",
-    "severity": "low",
-    "de": {
-     "raw": "1",
-     "total": 1,
-     "unit": null,
-     "q": null,
-     "ctx": "Prioritäten entlang bewegen, die wir uns 2019 gesetzt hatten: Priorität Nummer 1 war der Ausstieg aus nicht-strategischen Geschäftsfeldern und Aktivitäten,"
-    },
-    "en": null
-   },
-   {
-    "type": "extra_in_en",
-    "severity": "low",
-    "de": null,
-    "en": {
-     "raw": "1",
-     "total": 1,
-     "unit": null,
-     "q": null,
-     "ctx": "potential. In 2022, both divisions have achieved double-digit Priority number 1 was the exit from non-strategic business areas and activities, and here"
     }
    },
    {
@@ -1010,7 +974,7 @@
      "total": 2019,
      "unit": null,
      "q": null,
-     "ctx": "Aktiva für operationelle Risiken heraus, beträgt der Rückgang seit Mitte 2019 sogar 83 Prozent. Darüber hinaus hat die CRU auch die Kosten für den Risikoabbau"
+     "ctx": "Aktiva für operationelle Risiken heraus, beträgt der Rückgang seit Mitte 2019 sogar 83 Prozent. Darüber hinaus hat die CRU auch die Kosten für den"
     },
     "en": null
    },
@@ -1022,7 +986,7 @@
      "total": 2021,
      "unit": null,
      "q": null,
-     "ctx": "somit auf 932 Millionen Euro, ein Rückgang von 32 Prozent im Vergleich zu 2021. Gegenüber dem Niveau vor der Transformation hat sie die bereinigten Kosten"
+     "ctx": "somit auf 932 Millionen Euro, ein Rückgang von 32 Prozent im Vergleich zu 2021. Gegenüber dem Niveau vor der Transformation hat sie die bereinigten"
     },
     "en": null
    },
@@ -1142,7 +1106,7 @@
      "total": 2022,
      "unit": null,
      "q": null,
-     "ctx": "rate, adjusted for these DTA effects, was around 32%, up from 24% in 2022, which benefited from a favorable geographical mix of income. Group revenues Revenues"
+     "ctx": "rate, adjusted for these DTA effects, was around 32%, up from 24% in 2022, which benefited from a favorable geographical mix of income . Group"
     }
    },
    {
@@ -1504,7 +1468,7 @@
      "total": 2023,
      "unit": null,
      "q": null,
-     "ctx": "year. Our cost/income ratio in 2024 was 76 percent, compared to 75 percent in 2023. If adjusted for the specific litigation items, the ratio would have been"
+     "ctx": "year. Our cost/income ratio in 2024 was 76 percent, compared to 75 percent in 2023. If adjusted for the specific litigation items, the ratio would have"
     }
    },
    {
@@ -1558,7 +1522,7 @@
      "total": 1000000000000,
      "unit": "EUR",
      "q": "above",
-     "ctx": "up 16 percent to 148 million euros. Assets under management rose above 1 trillion euros for the first time, 115 billion euros higher than at the"
+     "ctx": "16 percent to 148 million euros. Assets under management rose above 1 trillion euros for the first time, 115 billion euros higher than at the"
     }
    },
    {
@@ -1618,7 +1582,7 @@
      "total": 2025,
      "unit": null,
      "q": null,
-     "ctx": "in the years ahead. The Global Hausbank is in high demand Hitting our 2025 targets is by no means the end of our path at Deutsche Bank. A return"
+     "ctx": "the years ahead. The Global Hausbank is in high demand Hitting our 2025 targets is by no means the end of our path at Deutsche Bank. A return"
     }
    },
    {
@@ -1878,7 +1842,7 @@
      "total": 3,
      "unit": null,
      "q": "above",
-     "ctx": "year-on-year cost reductions. The Private Bank’s profit before tax was more than three times higher year on year. Growth in revenues was accompanied by lower"
+     "ctx": "cost reductions. The Private Bank’s profit before tax was more than three times higher year on year. Growth in revenues was accompanied by lower"
     }
    },
    {

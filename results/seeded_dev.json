@@ -237,7 +237,7 @@
    "pair": "agm-2020-sb-chair",
    "type": "digit",
    "raw": "24",
-   "context": "She has held numerous positions in the financial industry during her 24 -year career, in Germany, the UK, Spain, Greece, Switzerland and Luxembourg.",
+   "context": "She has held numerous positions in the financial industry during her 24-year career, in Germany, the UK, Spain, Greece, Switzerland and Luxembourg.",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -264,7 +264,7 @@
    "pair": "agm-2020-sb-chair",
    "type": "swap",
    "raw": "30",
-   "context": "who will start his well -deserved retirement this summer after almost 30 years at Deutsche Bank. We would like to thank Werner for his hard work",
+   "context": "who will start his well-deserved retirement this summer after almost 30 years at Deutsche Bank. We would like to thank Werner for his hard work",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -291,7 +291,7 @@
    "pair": "agm-2020-sb-chair",
    "type": "scale",
    "raw": "600",
-   "context": "further progress in both these areas. In 2019 Deutsche Bank invested around 600 million euros in protecting the bank against non - financial risks – that’s",
+   "context": "further progress in both these areas. In 2019 Deutsche Bank invested around 600 million euros in protecting the bank against nonfinancial risks – that’s",
    "flagged": true,
    "severity": "high",
    "flag_type": "scale"
@@ -327,7 +327,7 @@
    "pair": "agm-2020-sb-chair",
    "type": "placeholder",
    "raw": "600",
-   "context": "further progress in both these areas. In 2019 Deutsche Bank invested around 600 million euros in protecting the bank against non - financial risks – that’s",
+   "context": "further progress in both these areas. In 2019 Deutsche Bank invested around 600 million euros in protecting the bank against nonfinancial risks – that’s",
    "flagged": true,
    "severity": "high",
    "flag_type": "placeholder"
@@ -345,7 +345,7 @@
    "pair": "agm-2020-sb-chair",
    "type": "year",
    "raw": "2013",
-   "context": "- financial risks – that’s three times the amount we invested back in 2013. You can read more about that in our Annual Report. And please be assured:",
+   "context": "nonfinancial risks – that’s three times the amount we invested back in 2013. You can read more about that in our Annual Report. And please be assured:",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -354,7 +354,7 @@
    "pair": "agm-2020-sb-chair",
    "type": "year",
    "raw": "2013",
-   "context": "- financial risks – that’s three times the amount we invested back in 2013. You can read more about that in our Annual Report. And please be assured:",
+   "context": "nonfinancial risks – that’s three times the amount we invested back in 2013. You can read more about that in our Annual Report. And please be assured:",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -375,7 +375,7 @@
    "context": "the coronavirus pandemic. The debt ratio of OECD states rose by over 15 percentage points in 2020 as a result, and it is forecast to climb by",
    "flagged": true,
    "severity": "medium",
-   "flag_type": "extra_in_en"
+   "flag_type": "missing_in_en"
   },
   {
    "pair": "agm-2021-sb-chair",
@@ -507,7 +507,7 @@
    "pair": "agm-2021-sb-chair",
    "type": "year",
    "raw": "2019",
-   "context": "this made Fabrizio the perfect choice to join the Management Board in 2019 as Chief Transformation Office r. Now he has assumed Management Board",
+   "context": "this made Fabrizio the perfect choice to join the Management Board in 2019 as Chief Transformation Officer. Now he has assumed Management Board responsibility",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -524,8 +524,8 @@
   {
    "pair": "agm-2022-sb-chair",
    "type": "digit",
-   "raw": "11.5",
-   "context": "investors subscribed to two capital increases with a total volume of 11.5 billion euros. Investors based their decision back then on the business",
+   "raw": "26",
+   "context": "Annual General Meeting. He announced this last year and has now spent 26 years with our bank, ten of those on the Management Board. His merits",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -533,20 +533,20 @@
   {
    "pair": "agm-2022-sb-chair",
    "type": "digit",
-   "raw": "11",
-   "context": "year. Text of the speech Paul Achleitner published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 — Overall, after years",
+   "raw": "25",
+   "context": "grown. In 2011, the Supervisory Board had four committees and a total of 25 meetings. Last year, ten years later, the Supervisory Board and its eight committees",
    "flagged": true,
-   "severity": "medium",
-   "flag_type": "extra_in_en"
+   "severity": "high",
+   "flag_type": "value"
   },
   {
    "pair": "agm-2022-sb-chair",
    "type": "digit",
-   "raw": "11",
-   "context": "company. Text of the speech Paul Achleitner published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 Three phases I will not",
+   "raw": "11.5",
+   "context": "investors subscribed to two capital increases with a total volume of 11.5 billion euros. Investors based their decision back then on the business",
    "flagged": true,
-   "severity": "medium",
-   "flag_type": "extra_in_en"
+   "severity": "high",
+   "flag_type": "value"
   },
   {
    "pair": "agm-2022-sb-chair",
@@ -642,7 +642,7 @@
    "pair": "agm-2022-sb-chair",
    "type": "year",
    "raw": "2012",
-   "context": "would like to say, though, the bank’s own situation was overestimated in 2012. The apparent strength with which Deutsche Bank had emerged from the financial",
+   "context": "so rapidly and fundamentally. My own assessment of the situation in 2012 also differed from how it turned out to be. Who would have thought back",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -650,8 +650,8 @@
   {
    "pair": "agm-2022-sb-chair",
    "type": "year",
-   "raw": "2011",
-   "context": "figures demonstrate just how much our Supervisory Board has grown. In 2011, the Supervisory Board had four committees and a total of 25 meetings.",
+   "raw": "2015",
+   "context": "an entire generation of managers of our bank for the new beginning in 2015. At moments like these, when it will obviously be hard to find a natural",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -930,7 +930,7 @@
    "pair": "agm-2023-sb-chair",
    "type": "qualifier",
    "raw": "five",
-   "context": "2022; for this reason, the so -called Short Term Award was reduced by five percent. Further progress on regulatory issues will continue to be a priority",
+   "context": "2022; for this reason, the so-called Short Term Award was reduced by five percent. Further progress on regulatory issues will continue to be a priority",
    "flagged": true,
    "severity": "medium",
    "flag_type": "qualifier"
@@ -1245,7 +1245,7 @@
    "pair": "agm-2026-ceo",
    "type": "swap",
    "raw": "492",
-   "context": "euros. By the end of the first quarter of this year, we were already at 492 billion euros. We made solid progress in 2025, delivering 98 billion euros",
+   "context": "euros. By the end of the first quarter of this year, we were already at 492 billion euros. We made solid progress in 2025, delivering 98 billion",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1272,7 +1272,7 @@
    "pair": "agm-2026-ceo",
    "type": "decimal",
    "raw": "58.9",
-   "context": "tangible equity reached 12.7 percent, while the cost/income ratio stood at 58.9 percent. This performance put us close to our 2028 target on RoTE, and",
+   "context": "tangible equity reached 12.7 percent, while the cost/income ratio stood at 58.9 percent. This performance put us close to our 2028 target on R oTE, and",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1380,7 +1380,7 @@
    "pair": "agm-2026-ceo",
    "type": "year",
    "raw": "2019",
-   "context": "strategic advantage Let's start with that review and go back even further, to 2019, when we set the course to fundamentally renew Deutsche Bank. We have",
+   "context": "advantage Let's start with that review and go back even further, to 2019, when we set the course to fundamentally renew Deutsche Bank. We have",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1389,7 +1389,7 @@
    "pair": "agm-2026-ceo",
    "type": "year",
    "raw": "2019",
-   "context": "strategic advantage Let's start with that review and go back even further, to 2019, when we set the course to fundamentally renew Deutsche Bank. We have",
+   "context": "advantage Let's start with that review and go back even further, to 2019, when we set the course to fundamentally renew Deutsche Bank. We have",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1478,8 +1478,8 @@
   {
    "pair": "mc-2023-ceo-cfo",
    "type": "digit",
-   "raw": "2.5",
-   "context": "on year. The Capital Release Unit has reduced adjusted costs by around 2.5 billion euros, more than 75%, compared to pre-transformation levels. As",
+   "raw": "32",
+   "context": "2022, the Unit reduced its loss before tax to 932 million euros, down 32% year on year. The Capital Release Unit has reduced adjusted costs by",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1487,8 +1487,8 @@
   {
    "pair": "mc-2023-ceo-cfo",
    "type": "digit",
-   "raw": "9.2",
-   "context": "levies than in the previous year. The Investment Bank’s post-tax RoTE was 9.2%. Private Bank The Private Bank also had a very successful year. Revenues",
+   "raw": "6",
+   "context": "euros, although slightly below a very strong year in 2021. This partly reflected a 6% rise in noninterest expenses, driven by FX movements and higher bank",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1578,7 +1578,7 @@
    "pair": "mc-2023-ceo-cfo",
    "type": "qualifier",
    "raw": "80",
-   "context": "Hausbank, especially in times of high volatility and uncertainty: - More than 80 percent of all revenues generated by the Corporate Bank in 2022 came from",
+   "context": "especially in times of high volatility and uncertainty: - More than 80 percent of all revenues generated by the Corporate Bank in 2022 came from",
    "flagged": true,
    "severity": "medium",
    "flag_type": "qualifier"
@@ -1614,7 +1614,7 @@
    "pair": "mc-2023-ceo-cfo",
    "type": "placeholder",
    "raw": "4",
-   "context": "noninterest expenses. Investment Bank The Investment Bank grew revenues by 4% in 2022. Growth was driven by our Fixed Income & Currencies, or ‘FIC’",
+   "context": "rest expenses. Investment Bank The Investment Bank grew revenues by 4% in 2022. Growth was driven by our Fixed Income & Currencies, or ‘FIC’",
    "flagged": true,
    "severity": "medium",
    "flag_type": "missing_in_en"
@@ -1758,7 +1758,7 @@
    "pair": "mc-2024-ceo-cfo",
    "type": "scale",
    "raw": "13",
-   "context": "capital outlook. By the end of 2023, we had already delivered around 13 billion of these reductions, roughly halfway to our 2025 target. All",
+   "context": "capital outlook . By the end of 2023, we had already delivered around 13 billion of these reductions, roughly halfway to our 2025 target. All",
    "flagged": true,
    "severity": "high",
    "flag_type": "scale"
@@ -1866,7 +1866,7 @@
    "pair": "mc-2025-ceo-cfo",
    "type": "digit",
    "raw": "420",
-   "context": "provision for credit losses come down by 14 percent compared to 2023, to 420 million euros. This partly reflects the release of provisions during the",
+   "context": "provision for credit losses come down by 14 percent compared to 2023, to 420 million euros. This partly reflects the release of provisions during",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1875,7 +1875,7 @@
    "pair": "mc-2025-ceo-cfo",
    "type": "swap",
    "raw": "23",
-   "context": "euros in 2025. Noninterest expenses Noninterest expenses increased to 23 billion euros in 2024. This is due to nonoperating costs, which more than",
+   "context": "euros in 2025. Noninterest expenses Noninterest expenses increased to 23 billion euros in 2024. This is due to nonoperating costs, which more",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -1884,7 +1884,7 @@
    "pair": "mc-2025-ceo-cfo",
    "type": "swap",
    "raw": "49",
-   "context": "22 percent to 709 million euros, and assets under management grew by 49 billion euros in those three months alone. Also in Asset Management, we",
+   "context": "22 percent to 709 million euros, and assets under management grew by 49 billion euros in those three months alone. Also in Asset Management,",
    "flagged": true,
    "severity": "medium",
    "flag_type": "extra_in_en"
@@ -1929,7 +1929,7 @@
    "pair": "mc-2025-ceo-cfo",
    "type": "scale",
    "raw": "55",
-   "context": "more than offset lower deposit revenues. Assets under management rose by 55 billion euros in 2024 to 633 billion euros, their highest-ever level.",
+   "context": "than offset lower deposit revenues. Assets under management rose by 55 billion euros in 2024 to 633 billion euros, their highest-ever level.",
    "flagged": true,
    "severity": "medium",
    "flag_type": "extra_in_en"
@@ -1983,7 +1983,7 @@
    "pair": "mc-2025-ceo-cfo",
    "type": "placeholder",
    "raw": "49",
-   "context": "22 percent to 709 million euros, and assets under management grew by 49 billion euros in those three months alone. Also in Asset Management, we",
+   "context": "22 percent to 709 million euros, and assets under management grew by 49 billion euros in those three months alone. Also in Asset Management,",
    "flagged": true,
    "severity": "high",
    "flag_type": "placeholder"
@@ -2046,7 +2046,7 @@
    "pair": "mc-2026-ceo-cfo",
    "type": "digit",
    "raw": "9.4",
-   "context": "ratio of 58 percent while post-tax RoTE improved to 11.2 percent, up from 9.4 percent in 2024. Private Bank 2025 was a highly successful year for our",
+   "context": "ratio of 58 percent while post-tax RoTE improved to 11.2 percent, up from 9.4 percent in 2024. Private Bank 2025 was a highly successful year for",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"
@@ -2091,7 +2091,7 @@
    "pair": "mc-2026-ceo-cfo",
    "type": "decimal",
    "raw": "7.1",
-   "context": "tax would still have been up 40 percent year on year. Our post-tax profit was 7.1 billion euros in 2025, roughly double the 2024 result. Return on tangible",
+   "context": "still have been up 40 percent year on year. Our post-tax profit was 7.1 billion euros in 2025, roughly double the 2024 result. Return on tangible",
    "flagged": true,
    "severity": "medium",
    "flag_type": "missing_in_en"
@@ -2118,7 +2118,7 @@
    "pair": "mc-2026-ceo-cfo",
    "type": "scale",
    "raw": "2.3",
-   "context": "a highly successful year for our Private Bank: profit before tax was 2.3 billion euros, nearly double the 2024 level. This reflected revenues up",
+   "context": "a highly successful year for our Private Bank: profit before tax was 2.3 billion euros, nearly double the 2024 level. This reflected revenues",
    "flagged": true,
    "severity": "high",
    "flag_type": "scale"
@@ -2154,7 +2154,7 @@
    "pair": "mc-2026-ceo-cfo",
    "type": "qualifier",
    "raw": "6.0",
-   "context": "euros in 2025, as already mentioned. With this, we have grown revenues by 6.0 percent per year, compound, since 2021 – the mid-point of our target range,",
+   "context": "in 2025, as already mentioned. With this, we have grown revenues by 6.0 percent per year, compound, since 2021 – the mid-point of our target range,",
    "flagged": true,
    "severity": "medium",
    "flag_type": "qualifier"
@@ -2163,7 +2163,7 @@
    "pair": "mc-2026-ceo-cfo",
    "type": "qualifier",
    "raw": "15.3",
-   "context": "cost/income ratio to 62 percent. As a result, post-tax RoTE improved to 15.3 percent in 2025. Investment Bank The Investment Bank also delivered significant",
+   "context": "cost/income ratio to 62 percent. As a result, post-tax RoTE improved to 15.3 percent in 2025. Investment Bank The Investment Bank also delivered",
    "flagged": true,
    "severity": "medium",
    "flag_type": "qualifier"
@@ -2217,7 +2217,7 @@
    "pair": "mc-2026-ceo-cfo",
    "type": "year",
    "raw": "2021",
-   "context": "grown our revenues to a new level. They are now a quarter higher than in 2021 – an increase of almost seven billion euros. Perhaps more important, we",
+   "context": "grown our revenues to a new level. They are now a quarter higher than in 2021 – an increase of almost seven billion euros. Perhaps more important,",
    "flagged": true,
    "severity": "high",
    "flag_type": "value"

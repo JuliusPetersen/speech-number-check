@@ -41,12 +41,18 @@ def to_text(pdf):
     r = pypdf.PdfReader(str(pdf))
     pages, notes = [], []
     for p in r.pages:
-        b, n = clean_page(p.extract_text() or "")
+        # layout mode keeps words whole where the plain mode splits them ("Milliard en", "2 019");
+        # it pads with runs of spaces, which are collapsed here
+        raw = p.extract_text(extraction_mode="layout") or ""
+        raw = "\n".join(re.sub(r"\s{2,}", " ", l).strip() for l in raw.split("\n"))
+        b, n = clean_page(raw)
         pages.append(b)
         if n.strip():
             notes.append(n)
     t = "\n".join(pages)
     t = re.sub(r"(\w)-\n(\w)", r"\1\2", t)   # hyphenated line breaks
+    # layout mode now and then splits a number after its first digit ("6 3%", "2 025 last year")
+    t = re.sub(r"(?<![\d.,])\b(\d) (\d{1,3})(?=%| [A-Za-zÄÖÜäöü])", r"\1\2", t)
     t = re.sub(r"[ \t]+\n", "\n", t)
     t = re.sub(r"\n{2,}", "\n\n", t)
     return t.strip() + "\n", "\n".join(notes)

@@ -1,0 +1,1146 @@
+{
+ "split": "holdout",
+ "per_type": 3,
+ "summary": {
+  "digit": {
+   "seeded": 18,
+   "flagged": 18,
+   "flagged_medium_or_high": 18
+  },
+  "swap": {
+   "seeded": 18,
+   "flagged": 18,
+   "flagged_medium_or_high": 17
+  },
+  "decimal": {
+   "seeded": 16,
+   "flagged": 16,
+   "flagged_medium_or_high": 16
+  },
+  "scale": {
+   "seeded": 16,
+   "flagged": 16,
+   "flagged_medium_or_high": 16
+  },
+  "qualifier": {
+   "seeded": 18,
+   "flagged": 18,
+   "flagged_medium_or_high": 18
+  },
+  "placeholder": {
+   "seeded": 18,
+   "flagged": 18,
+   "flagged_medium_or_high": 18
+  },
+  "year": {
+   "seeded": 18,
+   "flagged": 18,
+   "flagged_medium_or_high": 13
+  }
+ },
+ "all": {
+  "seeded": 122,
+  "flagged": 122,
+  "flagged_medium_or_high": 116
+ },
+ "results": [
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "digit",
+   "raw": "13.7",
+   "context": "600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7 percent is one of the highest among our global peers;  we have significantly",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "digit",
+   "raw": "600",
+   "context": "as  we have trimmed the balance sheet by one third – or by more than 600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "digit",
+   "raw": "7",
+   "context": "our financial targets for 2018. And yet, the share price is currently below 7 euros. How can that be? Why isn’t the progress made over recent months",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "swap",
+   "raw": "30",
+   "context": "Alfred Herrhausen. He was assassinated nearly 30 years ago on November 30, 1989. There were few people who identified more closely with social",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "swap",
+   "raw": "30",
+   "context": "particular we remember Alfred Herrhausen. He was assassinated nearly 30 years ago on November 30, 1989. There were few people who identified",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "swap",
+   "raw": "30",
+   "context": "particular we remember Alfred Herrhausen. He was assassinated nearly 30 years ago on November 30, 1989. There were few people who identified",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "decimal",
+   "raw": "13.7",
+   "context": "600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7 percent is one of the highest among our global peers;  we have significantly",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "scale",
+   "raw": "600",
+   "context": "as  we have trimmed the balance sheet by one third – or by more than 600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "qualifier",
+   "raw": "600",
+   "context": "as  we have trimmed the balance sheet by one third – or by more than 600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "qualifier",
+   "raw": "13.7",
+   "context": "600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7 percent is one of the highest among our global peers;  we have significantly",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "qualifier",
+   "raw": "600",
+   "context": "as  we have trimmed the balance sheet by one third – or by more than 600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "placeholder",
+   "raw": "7",
+   "context": "our financial targets for 2018. And yet, the share price is currently below 7 euros. How can that be? Why isn’t the progress made over recent months",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "placeholder",
+   "raw": "13.7",
+   "context": "600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7 percent is one of the highest among our global peers;  we have significantly",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "placeholder",
+   "raw": "600",
+   "context": "as  we have trimmed the balance sheet by one third – or by more than 600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "year",
+   "raw": "2018",
+   "context": "its implementation. I’ll be back to tell you exactly how we did this in 2018 once Christian Sewing has spoken. Thank you very much.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "year",
+   "raw": "2012",
+   "context": "balance sheet by one third – or by more than 600 billion euros – since 2012;  our Common Equity Tier 1 ratio of 13.7 percent is one of the highest",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2019-sb-chair",
+   "type": "year",
+   "raw": "2018",
+   "context": "and he got things done. The Management Board set itself three goals for 2018 and achieved all three. First, the Management Board managed to cut costs;",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "digit",
+   "raw": "12.8",
+   "context": "have had to set aside less money than many of our peers to date. At 12.8 percent, our Common Equity Tier 1 (CET1) capital ratio, as at March 31,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "digit",
+   "raw": "70,000",
+   "context": "to our clients’ huge demand for information. We have answered around 70,000 queries to date – queries not only about our products but also about short",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "digit",
+   "raw": "12.5",
+   "context": "accept a modest and temporary drop in our CET1 ratio to below our goal of 12.5 percent. Our revenues have also become less volatile thanks to our new",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "swap",
+   "raw": "60",
+   "context": "well diversified. Half of our loans are to borrowers in Germany and some 60 percent of these are solid private mortgages. Ou r provisions for loan",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "swap",
+   "raw": "6.46",
+   "context": "the time of our Annual General Meeting in 2019, our share price was at 6.46 euros. By February of this year it had recovered to a level a little high",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "swap",
+   "raw": "12",
+   "context": "crisis caused global share prices to drop. Nevertheless, in the past 12 months since May 23, 2019, our share price has outperformed almost every",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "decimal",
+   "raw": "12.8",
+   "context": "have had to set aside less money than many of our peers to date. At 12.8 percent, our Common Equity Tier 1 (CET1) capital ratio, as at March 31,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "decimal",
+   "raw": "6.4",
+   "context": "increase our first -quarter revenues in the Core Bank by 7 percent to 6.4 billion euros. At Group level, year-on-year revenues were flat. Just think",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "decimal",
+   "raw": "21.5",
+   "context": "already confirm this.  As planned, we reduced our adjusted costs to 21.5 billion euros.  We comfortably achieved or surpassed our capital target",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "scale",
+   "raw": "506",
+   "context": "mortgages. Ou r provisions for loan losses rose during the first quarter to 506 million euros. However, we have had to set aside less money than many",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "scale",
+   "raw": "21.5",
+   "context": "case. That’s why we're also sticking to our target to reduce adjusted costs from 21.5 billion euros last year to 17 billion euros for 2022. Technology While",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "scale",
+   "raw": "2.8",
+   "context": "the adjusted pre-tax profit for the Core Bank grew by 7 percent in 2019 to 2.8 billion euros. In several businesses areas we have won market share and",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "qualifier",
+   "raw": "7",
+   "context": "even managed to increase our first -quarter revenues in the Core Bank by 7 percent to 6.4 billion euros. At Group level, year-on-year revenues were",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "qualifier",
+   "raw": "30",
+   "context": "in the Stoxx Europe 600 Banks Index – beating the index by more than 30 percent. The progress we’ve made is primarily down to three factors: ",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "qualifier",
+   "raw": "3.5",
+   "context": "transactions, placing sustainable bonds with an underwriting volume of nearly 3.5 billion euros. And, as we announced recently, we will issue our first",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "placeholder",
+   "raw": "30",
+   "context": "in the Stoxx Europe 600 Banks Index – beating the index by more than 30 percent. The progress we’ve made is primarily down to three factors: ",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "placeholder",
+   "raw": "40",
+   "context": "our revenues with our 100 most important institutional clients by over 40 percent, and with our 50 largest trade finance clients by 30 percent. ",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "placeholder",
+   "raw": "340",
+   "context": "around 200 transactions to help our clients raise debt capital of almost 340 billion euros. We are playing to our strengths in financing on the global",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "year",
+   "raw": "2019",
+   "context": "our results. Our net loss of 5.3 billion euros for the financial year 2019 is a reflection of this. But what is important is that our 2019 results",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "year",
+   "raw": "2019",
+   "context": "the second stage – a profound transformation of Deutsche Bank. In July 2019 we therefore announced five key decisions:  First, we wanted to exit",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2020-ceo",
+   "type": "year",
+   "raw": "2019",
+   "context": "the second stage – a profound transformation of Deutsche Bank. In July 2019 we therefore announced five key decisions:  First, we wanted to exit",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "digit",
+   "raw": "13,000",
+   "context": "initiatives last year, investing almost 52 million euros, supp orting almost 13,000 of our staff to volunteer for social projects on about 20,000 days and",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "digit",
+   "raw": "5",
+   "context": "-tax return on tangible equity. We are equally committed to returning 5 billion euros to you, our shareholders, from next year. We knew from",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "digit",
+   "raw": "19.5",
+   "context": "three years. And we achieved our target of reducing adjusted costs 1 to 19.5 billion euros last year. This means annual costs were nearly 4.5 billion",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "swap",
+   "raw": "14",
+   "context": "time, we managed to grow our revenues to 7.2 billion eu ros in Q1 2021, a 14 percent increase on what was already a very strong Q1 2020. That is the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "swap",
+   "raw": "30",
+   "context": "with: revenues generated by our 100 largest institutional clients were up 30 percent on the previous year, while revenues with our key corporate clients",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "swap",
+   "raw": "30",
+   "context": "with: revenues generated by our 100 largest institutional clients were up 30 percent on the previous year, while revenues with our key corporate clients",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "decimal",
+   "raw": "7.4",
+   "context": "translates into an annualised post -tax return o n tangible equity of 7.4 percent. In the Core Bank, with pre -tax profit at 2 billion euros, our",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "decimal",
+   "raw": "1.8",
+   "context": "recession. That is why our credit loss provisions for 2020 increased to 1.8 billion euros. But that was in the range that we had forecast in April",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "decimal",
+   "raw": "4.2",
+   "context": "want to continue, our Core Bank, generated adjusted profit before tax of 4.2 billion euros, 52 percent more than the previous year, despite higher",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "scale",
+   "raw": "52",
+   "context": "continued to engage in social initiatives last year, investing almost 52 million euros, supp orting almost 13,000 of our staff to volunteer for",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "scale",
+   "raw": "2",
+   "context": "tangible equity of 7.4 percent. In the Core Bank, with pre -tax profit at 2 billion euros, our Q1 return on tangible equity is almost 11 percent,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "scale",
+   "raw": "83",
+   "context": "predominantly in our Corporate Bank where charging agreements cover a total of 83 billion euros in deposits, and by giving our clients sound financial advice.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "qualifier",
+   "raw": "1",
+   "context": "profitable in 2020, a year of recession, with a pre-tax profit of more than 1 billion euros and net profit of 624 million euros. One especially important",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "qualifier",
+   "raw": "1.7",
+   "context": "that answered more than 250,000 queries.  We helped our clients raise 1.7 trillion euros of debt on the markets last year. That's a record for",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "qualifier",
+   "raw": "600",
+   "context": "is a negative one. This year, this is expected to cost us more than 600 million euros in revenues year on year in these divisions. This means:",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "placeholder",
+   "raw": "46",
+   "context": "five years, as we promised just before our AGM last year. We managed 46 billion euros of sustainable finance and investments in 2020 and another",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "placeholder",
+   "raw": "2",
+   "context": "tangible equity of 7.4 percent. In the Core Bank, with pre -tax profit at 2 billion euros, our Q1 return on tangible equity is almost 11 percent,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "placeholder",
+   "raw": "1.6",
+   "context": "first quarter of 2021. We reported a quarterly pr ofit for the Group of 1.6 billion euros before tax and 1 billion euros after tax. These were the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "year",
+   "raw": "2019",
+   "context": "balance sheet strength. When we announced our transformation back in 2019, the re was considerable doubt that we would be able to finance it using",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "year",
+   "raw": "2022",
+   "context": "the indu stry, we expect to be able to lift our revenues slightly by 2022. We therefore see scope to further expand margins, especially in the medium term.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-ceo",
+   "type": "year",
+   "raw": "2020",
+   "context": "therefore expect our risk provisions to be significantly lower than in 2020. Built up over decades, this expertise in risk management is something",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "digit",
+   "raw": "27",
+   "context": "early as at the end of last year. We are confident of generating up to 27 billion euros for 2022. — We continued to be disciplined on costs.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "digit",
+   "raw": "2",
+   "context": "profitably, we have increased the tangible book value per share by almost 2 euros to around 25 euros since the beginning of 2021. I am convinced that",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "digit",
+   "raw": "300",
+   "context": "euros. In addition, we already bought back shares for a total of around 300 million euros in March and April this year. These are the first steps",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "swap",
+   "raw": "24.5",
+   "context": "are proof of this. In summer 2019 we estimated that we could generate 24.5 billion euros in annual revenues by the end of this year. In fact, we",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "swap",
+   "raw": "300",
+   "context": "euros. In addition, we already bought back shares for a total of around 300 million euros in March and April this year. These are the first steps",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "swap",
+   "raw": "13.30",
+   "context": "especially as analysts now see the target price for our shares on average at 13.30 euros. According to Bloomberg, nine of the analysts in its database are",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "decimal",
+   "raw": "24.5",
+   "context": "are proof of this. In summer 2019 we estimated that we could generate 24.5 billion euros in annual revenues by the end of this year. In fact, we",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "decimal",
+   "raw": "7.3",
+   "context": "in the first quarter of this year, where our net revenues increased to 7.3 billion euros. We achieved a pre-tax profit of 1.7 billion euros and a",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "decimal",
+   "raw": "3.6",
+   "context": "down to 19.3 billion euros in 2021. That means we have already cut back 3.6 billion euros here since 2018. We have also reduced total costs by 2 billion",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "scale",
+   "raw": "1.5",
+   "context": "one step further. Together with our employees, our bank has raised more than 1.5 million euros for victims of the war and collected donations in kind.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "scale",
+   "raw": "30",
+   "context": "we meet our expectations, in 2025 we will be a bank generating around 30 billion euros in revenues. Of course, business growth does not come for",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "scale",
+   "raw": "27",
+   "context": "early as at the end of last year. We are confident of generating up to 27 billion euros for 2022. — We continued to be disciplined on costs.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "qualifier",
+   "raw": "0.3",
+   "context": "relating to Russia, at an early stage. Loans in Russia account for less than 0.3 percent of our total loan book. And in the first quarter, we again reduced",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "qualifier",
+   "raw": "25",
+   "context": "have increased the tangible book value per share by almost 2 euros to around 25 euros since the beginning of 2021. I am convinced that sooner or later",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "qualifier",
+   "raw": "3.6",
+   "context": "down to 19.3 billion euros in 2021. That means we have already cut back 3.6 billion euros here since 2018. We have also reduced total costs by 2 billion",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "placeholder",
+   "raw": "27",
+   "context": "early as at the end of last year. We are confident of generating up to 27 billion euros for 2022. — We continued to be disciplined on costs.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "placeholder",
+   "raw": "8.1",
+   "context": "reducing risk positions. We achieved a post-tax return on tangible equity of 8.1 percent in the first quarter. If we were to distribute our contribution",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "placeholder",
+   "raw": "13.30",
+   "context": "especially as analysts now see the target price for our shares on average at 13.30 euros. According to Bloomberg, nine of the analysts in its database are",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "year",
+   "raw": "2050",
+   "context": "achieve “net zero” if our clients also emit no carbon dioxide on balance by 2050. Time is short. That is why it is gratifying that demand for ESG solutions",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "year",
+   "raw": "2011",
+   "context": "year was actually the highest we have seen since the first quarter of 2011. Back then, profit parameters were quite different. Today, our balance",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-ceo",
+   "type": "year",
+   "raw": "2020",
+   "context": "now recommending buying our stock, compared to only one at the end of 2020. Outlook: 2022 and the years to 2025 All this gives us a lot of confidence.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "digit",
+   "raw": "1",
+   "context": "Israel and the worldwide increase in antisemitic incidents, we donated 1 million euros to charitable institutions that teach tolerance and empathy",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "digit",
+   "raw": "90,000",
+   "context": "few examples that highlight the exceptional achievements of our roughly 90,000 people – across the globe, every day. Deutsche Bank can be proud to have",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "digit",
+   "raw": "8",
+   "context": "confident that we can increase distributions well beyond our original goal of 8 billion euros in respect of the financial years 2021 to 2025. Continuing",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "swap",
+   "raw": "29",
+   "context": "with us, which meant that our revenues increased by 6 percent to almost 29 billion euros. At the same time, we have remained disciplined in terms",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "swap",
+   "raw": "100",
+   "context": "two companies have been working closely together. Pretty much exactly 100 years ago, we supported the merger of Daimler and Benz. And to this day,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "swap",
+   "raw": "50",
+   "context": "450 million euros on share buybacks – which was also equivalent to a 50 percent increase year on year. Today, we are proposing to increase the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "decimal",
+   "raw": "52.6",
+   "context": "business or through our contribution to society. Last year, we invested 52.6 million euros in social projects, ourselves or through our foundations.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "decimal",
+   "raw": "62.5",
+   "context": "reach it in 2025. We also continue to aim for a cost-income ratio below 62.5 percent by the end of 2025. If we deliver on revenues and costs, we should",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "decimal",
+   "raw": "5.5",
+   "context": "higher over the past three years, we have also raised this target to 5.5 to 6.5 percent per year. By the end of 2025, this would bring us to a revenue",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "scale",
+   "raw": "5.7",
+   "context": "strength, we were able to increase our pre-tax profit once again. At 5.7 billion euros, we achieved our best result in 16 years. This success is",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "scale",
+   "raw": "3.3",
+   "context": "to shareholders this year. Since 2022, this would amount to a total of 3.3 billion euros. And we remain confident that we can increase distributions well",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "scale",
+   "raw": "64",
+   "context": "alone, we have facilitated sustainable financing and ESG investments worth 64 billion euros. Overall, and including the first quarter of 2024, we are",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "qualifier",
+   "raw": "450",
+   "context": "loyalty. Last year, we increased our dividend by 50 percent and spent 450 million euros on share buybacks – which was also equivalent to a 50 percent increase",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "qualifier",
+   "raw": "3.5",
+   "context": "outlook. Originally, we wanted to achieve average annual revenue growth of 3.5 to 4.5 percent for the years 2021 to 2025. Having consistently been higher",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "qualifier",
+   "raw": "5",
+   "context": "strong increase in business and revenue growth. We made pre-tax profit of more than 5 billion euros. And we once again accelerated our strategic development.",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "placeholder",
+   "raw": "6",
+   "context": "conducted more business with us, which meant that our revenues increased by 6 percent to almost 29 billion euros. At the same time, we have remained",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "placeholder",
+   "raw": "10",
+   "context": "the first quarter confirm our optimism: • We increased our profit by 10 percent year on year. • Despite the expected normalization of the interest",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "placeholder",
+   "raw": "20",
+   "context": "negative external influences in an uncertain environment. We see this level at around 20 billion euros per year, and we want to reach it in 2025. We also contin",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "year",
+   "raw": "2023",
+   "context": "not recur. Finally, we were able to make great progress on capital in 2023. We had to reserve less capital for the risks on our balance sheet and",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "year",
+   "raw": "2024",
+   "context": "Officer Deutsche Bank AG Annual General Meeting Frankfurt am Main, 16 May 2024 Text of the speech published in advance on 8 May 2024 The speech delivered",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-ceo",
+   "type": "year",
+   "raw": "2023",
+   "context": "arranged the company's IPO which was the largest in Western Europe in 2023. Deutsche Bank shaped the company’s positioning vis-à-vis competitors",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "digit",
+   "raw": "50",
+   "context": "After gaining 35 percent in 2024, it has increased in value by around 50 percent since the beginning of the year. And of course, we are hoping",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "digit",
+   "raw": "2.8",
+   "context": "our pre-tax profit in the first quarter of this year by 39 percent to 2.8 billion euros, with all business areas performing better than in the prior-year",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "digit",
+   "raw": "61",
+   "context": "costs fell significantly, so that our cost/income ratio fell from 68 to 61 percent and, above all, our return on tangible equity (RoTE) rose to 11.9",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "swap",
+   "raw": "14",
+   "context": "time now. In the first quarter, at 13.8 percent, it was even closer to 14 percent. We want to maintain this level and keep our CET1 ratio within",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "swap",
+   "raw": "15",
+   "context": "Meeting Frankfurt am Main, 22 May 2025 Text of the speech published in advance on 15 May 2025 The speech delivered during the Annual General Meeting may deviate",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "swap",
+   "raw": "61",
+   "context": "costs fell significantly, so that our cost/income ratio fell from 68 to 61 percent and, above all, our return on tangible equity (RoTE) rose to 11.9",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "decimal",
+   "raw": "5.5",
+   "context": "ago. Let me remind you of these: • compound annual revenue growth of 5.5 to 6.5 percent, in line with our ambition to achieve revenues of around",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "decimal",
+   "raw": "8.5",
+   "context": "quarter are proof of this. We improved our revenues by ten percent to 8.5 billion euros, the highest level in ten years. What makes that even more",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "decimal",
+   "raw": "5.5",
+   "context": "ago. Let me remind you of these: • compound annual revenue growth of 5.5 to 6.5 percent, in line with our ambition to achieve revenues of around",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "scale",
+   "raw": "32",
+   "context": "6.5 percent, in line with our ambition to achieve revenues of around 32 billion euros this year; • a return on tangible equity (RoTE) of more",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "scale",
+   "raw": "8",
+   "context": "since 2022. As planned, this figure is expected to rise to more than 8 billion euros for the years 2021 to 2025. We intend to stick to this course",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "scale",
+   "raw": "30.1",
+   "context": "show. We increased these for the fifth year in a row in 2024, reaching 30.1 billion euros, a four percent increase year-on-year and the highest level",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "qualifier",
+   "raw": "seven",
+   "context": "losses, also meant that, at 5.3 billion euros, our pre-tax profit was seven percent lower than in 2023. The reported figures mask how well Deutsche",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "qualifier",
+   "raw": "13.8",
+   "context": "target of around 13.0 percent for some time now. In the first quarter, at 13.8 percent, it was even closer to 14 percent. We want to maintain this level",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "qualifier",
+   "raw": "1.7",
+   "context": "nonoperating costs that we had not anticipated. Overall, we absorbed costs of 1.7 billion euros for specific legal cases, including the Postbank proceedings.",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "placeholder",
+   "raw": "13.0",
+   "context": "generation. Our CET1 ratio has been significantly above our target of around 13.0 percent for some time now. In the first quarter, at 13.8 percent, it was",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "placeholder",
+   "raw": "5.5",
+   "context": "ago. Let me remind you of these: • compound annual revenue growth of 5.5 to 6.5 percent, in line with our ambition to achieve revenues of around",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "placeholder",
+   "raw": "30.1",
+   "context": "show. We increased these for the fifth year in a row in 2024, reaching 30.1 billion euros, a four percent increase year-on-year and the highest level",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "year",
+   "raw": "2015",
+   "context": "that even more remarkable – and I cannot emphasize this enough – is that 2015 included revenues from our equities trading business which we only withdrew",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "year",
+   "raw": "2025",
+   "context": "Officer Deutsche Bank AG Annual General Meeting Frankfurt am Main, 22 May 2025 Text of the speech published in advance on 15 May 2025 The speech delivered",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-ceo",
+   "type": "year",
+   "raw": "2025",
+   "context": "is expected to rise to more than 8 billion euros for the years 2021 to 2025. We intend to stick to this course and use the bank's growing financial",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  }
+ ]
+}

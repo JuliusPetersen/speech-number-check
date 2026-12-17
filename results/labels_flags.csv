@@ -1,0 +1,42 @@
+split,pair,type,de,en,label,note
+dev,agm-2019-ceo,qualifier,90,90,real,fast 90 Prozent -> 90 percent
+dev,agm-2019-ceo,qualifier,60,60,real,in 60 Ländern -> some 60 (minor)
+dev,agm-2019-ceo,qualifier,21,21,real,mehr als 21 Milliarden -> 21 billion
+dev,agm-2020-sb-chair,extra_in_en,,150,legit,DE names 150 Jahre three times; EN repeats once more
+dev,agm-2021-sb-chair,extra_in_en,,15,legit,eineinhalb Jahrzehnte -> 15 years
+dev,agm-2021-sb-chair,value,drei,20,legit,drei von fünf US-Dollar -> more than 60 percent
+dev,agm-2021-sb-chair,value,fünf,60,legit,drei von fünf US-Dollar -> more than 60 percent
+dev,agm-2021-sb-chair,extra_in_en,,35,legit,dreieinhalb Jahrzehnte -> 35-year tenure
+dev,agm-2023-sb-chair,missing_in_en,17,,legit,page reference römisch 8 bis 17 not translated
+dev,agm-2023-sb-chair,qualifier,17,17,real,rund 17 Jahren -> 17 years (minor)
+dev,agm-2026-ceo,qualifier,1,one,real,Aktienrückkauf über 1 Milliarde (= of) -> over one billion
+dev,mc-2023-ceo-cfo,qualifier,270,270,real,rund 270 Basispunkte -> over 270 basis points
+dev,mc-2024-ceo-cfo,qualifier,"1,4",1.4,real,1,4 Milliarden -> about 1.4 billion (minor)
+dev,mc-2024-ceo-cfo,value,50,45,real,placeholder in DE: um 50% auf - Cent; EN 45 cents
+dev,mc-2025-ceo-cfo,qualifier,"1,6",1.6,real,1,6 Billionen -> more than 1.6 trillion
+dev,mc-2025-ceo-cfo,qualifier,sieben,seven,real,sieben Milliarden -> around seven billion
+dev,mc-2025-ceo-cfo,qualifier,einer,1,legit,die Marke von einer Billion übertraf -> above 1 trillion
+dev,mc-2025-ceo-cfo,extra_in_en,,1,rule_gap,ein bis zwei Prozent not parsed in DE
+dev,mc-2025-ceo-cfo,missing_in_en,zehn,,legit,repetition; EN states more than 10 percent elsewhere
+dev,mc-2026-ceo-cfo,value,73,74,real,AuM growth 73 vs 74 billion; DB FY2025 release says 73
+dev,mc-2026-ceo-cfo,value,51,52,real,net inflows 51 vs 52 billion; DB FY2025 release says 51
+dev,mc-2026-ceo-cfo,qualifier,10,10,legit,sentence restructured (RoTE above Group target of 10 percent)
+dev,mc-2026-ceo-cfo,qualifier,13,13,legit,über 13 Prozent kommen -> exceed 13 percent
+dev,mc-2026-ceo-cfo,qualifier,40,40,real,auf 40 Prozent verdoppelt -> to around 40 percent (minor)
+holdout,agm-2019-sb-chair,extra_in_en,,150,legit,EN adds almost 150-year existence
+holdout,agm-2020-ceo,extra_in_en,,20,rule_gap,EN date May 20 not read as a date
+holdout,agm-2020-ceo,extra_in_en,,10,legit,10 euro barrier paraphrased in DE
+holdout,agm-2020-ceo,value,2022,2019,rule_gap,years in swapped sentence order
+holdout,agm-2020-ceo,value,2019,2022,rule_gap,years in swapped sentence order
+holdout,agm-2020-ceo,extra_in_en,,600,legit,EN names the Stoxx Europe 600 Banks index
+holdout,agm-2020-ceo,qualifier,10,10,rule_gap,knapp über 10 Euro -> a little higher than 10 euros
+holdout,agm-2020-ceo,value,"2,4",240,rule_gap,2.4 percentage points = 240 basis points
+holdout,agm-2020-ceo,qualifier,17,17,rule_gap,sogar um 17 Prozent -> no less than 17 percent (emphasis)
+holdout,agm-2021-ceo,qualifier,40,40,real,Kredite über 40 Milliarden (= of) -> about 40 billion (minor)
+holdout,agm-2021-ceo,missing_in_en,85,,legit,repetition of 85 Prozent dropped
+holdout,agm-2021-ceo,extra_in_en,,4.5,rule_gap,DE number written as a word not parsed
+holdout,agm-2021-ceo,value,drei,four,rule_gap,wrong pairing; EN says three rating agencies
+holdout,agm-2021-ceo,scale,25,25,rule_gap,25 weitere Milliarden: filler between number and scale
+holdout,agm-2022-ceo,qualifier,100,100,real,mindestens 100 Milliarden -> 100 billion
+holdout,agm-2024-ceo,qualifier,300,300,real,mehr als 300 Milliarden -> 300 billion
+holdout,agm-2025-ceo,qualifier,"5,4",5.4,real,5,4 Milliarden -> at least 5.4 billion

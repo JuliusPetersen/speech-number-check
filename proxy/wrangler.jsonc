@@ -1,0 +1,7 @@
+{
+  // Local model endpoint for the experiment scripts. Runs only under `wrangler dev` on localhost; never deployed.
+  "name": "speech-number-check-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-01",
+  "ai": { "binding": "AI" }
+}

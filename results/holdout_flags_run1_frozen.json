@@ -1,0 +1,1256 @@
+[
+ {
+  "pair": "agm-2019-sb-chair",
+  "de_count": 19,
+  "en_count": 21,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "150",
+     "total": 150,
+     "unit": null,
+     "q": "almost",
+     "ctx": "Bank has faced these kind of challenges time and again during its almost 150-year existence. And it has proven two things over time: its ability to"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "way we work and tackle disruptive change. So how can we combine the two? How can we remain stable and avoid risks while subject to strict controls,"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2020-ceo",
+  "de_count": 115,
+  "en_count": 114,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "20",
+     "total": 20,
+     "unit": null,
+     "q": null,
+     "ctx": "I first gave detailed consideration to our meeting scheduled for May 20, I felt it was something to look forward to. In contrast to my first two"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "20, I felt it was something to look forward to. In contrast to my first two general meetings as CEO the circumstances seemed to me to be different: our"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "10",
+     "total": 10,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "seemed to me to be different: our share price had just broken through the 10 euro barrier, the ranks of our shareholders had been augmented by another"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2020",
+     "total": 2020,
+     "unit": null,
+     "q": null,
+     "ctx": "significantly and are expected t o be in the double digits on average in 2020, both in the US and Europe.  Some companies are revising their sales"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "and Gentlemen, the bank’s transformation effectively began not in July 2019 but in April 2018. At that time, shortly before my appointment as CEO,"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "vier",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "Kunden ausrichten – inklusive einer eigenen Unternehmensbank. In allen vier Bereichen haben wir eine führende Marktposition und ehrgeizige Wachstumsziele. "
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "haben wir uns noch ambitioniertere Kostenziele gesetzt – sowohl fürs Jahr 2019 als auch für die Zeit bis 2022. Das bedeutet leider auch, dass wir im großen"
+    },
+    "en": null
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "5,3 Milliarden Euro für das Jahr 2019. Aber wichtig ist: Von den bis 2022 erwarteten Transformationskosten haben wir 70 Prozent bereits in den Ergebnissen"
+    },
+    "en": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "year 2019 is a reflection of this. But what is important is that our 2019 results already absorbed 70 percent of the exp ected transformation-related"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "Transformationskosten haben wir 70 Prozent bereits in den Ergebnissen von 2019 verbucht. Gleichzeitig entwickeln sich die Geschäftsfelder, die wir fortführen"
+    },
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "ected transformation-related costs that we announced for the period through to 2022. At the same time, those activities that are core to our strategy are"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "Doing so meant that we passed both parts of the US Federal Reserve’s 2019 stress test (CCAR) for the first time. But are we there yet regarding"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "das Ergebnis unterm Strich noch freundlicher: Der bereinigte Vorsteuergewinn 2 unserer Kernbank ist 2019 um sieben Prozent auf 2,8 Milliarden Euro gestiegen."
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "Vermögensverwalter DWS verzeichnete Nettomittelzuflüsse von 25 Milliarden Euro. 1 ohne Umbaukosten und Aufwendungen im Zusammenhang mit dem Hedgefonds-Geschäft"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "dem Hedgefonds-Geschäft der Bank, das an BNP Paribas übertragen wird 2 Vorsteuergewinn ohne Sondereffekte auf der Ertragsseite, Transformationskosten,"
+    },
+    "en": null
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "10",
+     "total": 10,
+     "unit": "EUR",
+     "q": "above",
+     "ctx": "Euro. Bis zum Februar dieses Jahres hat er sich dann auf knapp über 10 Euro erholt – bis die Corona-Krise die Aktienkurse welt weit abstürzen"
+    },
+    "en": {
+     "raw": "10",
+     "total": 10,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "February of this year it had recovered to a level a little high er than 10 euros – until the coronavirus crisis caused global share prices to drop. Nevertheless,"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "3",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "abgeschnitten als fast alle anderen Banken im europäischen Branchenindex 3 – im Schnitt sogar um mehr als 30 Prozent besser. 3 Stoxx Europe 600"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "besser. 3 Stoxx Europe 600 Banks Diese Fortschritte verdanken wir vor allem drei Faktoren:  Unserer Disziplin: Wir erreichen das, was wir uns vorgenommen"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "medium",
+    "de": {
+     "raw": "60",
+     "total": 60,
+     "unit": null,
+     "q": "above",
+     "ctx": "Büros oder im Homeoffice: Sie waren für unsere Kunden da. Weit mehr als 60. 000 Mitarbeiterinnen und Mitarbeiter loggen sich bis heute Tag für Tag"
+    },
+    "en": null
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "000",
+     "total": 0,
+     "unit": null,
+     "q": null,
+     "ctx": "oder im Homeoffice: Sie waren für unsere Kunden da. Weit mehr als 60. 000 Mitarbeiterinnen und Mitarbeiter loggen sich bis heute Tag für Tag von"
+    },
+    "en": {
+     "raw": "60,000",
+     "total": 60000,
+     "unit": null,
+     "q": "above",
+     "ctx": "from home, you’ve been there for our clients. To this day, well over 60,000 of our emp loyees are logging onto our systems from home every day, working"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "2,4",
+     "total": 2.4,
+     "unit": "pp",
+     "q": "approx",
+     "ctx": "unserer Wettbewerber. Unsere harte Kernkapitalquote lag mit 12,8 Prozent zum 31. März rund 2,4 Prozentpunkte über der regulatorischen Mindestanforderung von 10,4 Prozent. Und"
+    },
+    "en": {
+     "raw": "240",
+     "total": 240,
+     "unit": null,
+     "q": "approx",
+     "ctx": "Common Equity Tier 1 (CET1) capital ratio, as at March 31, was about 240 bas is points higher than the regulatory minimum requirement of 10.4 percent. We"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "five",
+     "total": 5,
+     "unit": null,
+     "q": null,
+     "ctx": "with the highest market share since 2014. And we are back in the top five rankings in EMEA.  In the first quarter we managed to increase our revenues"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "17",
+     "total": 17,
+     "unit": "%",
+     "q": null,
+     "ctx": "vermögenden Kunden, sind unsere Erträge ohne Sondereffekte sogar um 17 Prozent gestiegen. Mit all dem, was wir in den vergangenen Monaten geleistet"
+    },
+    "en": {
+     "raw": "17",
+     "total": 17,
+     "unit": "%",
+     "q": "below",
+     "ctx": "nagement reported a rise in revenues excluding specific items of no less than 17 percent. Given all that we have achieved over recent months, we can take"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "zwei",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "trotzdem hervorragend für unsere Kunden da s ein kann, dann müssen wir uns zwei Fragen stellen: Können wir unseren Mitarbeitern nicht mehr Flexibilität"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "to achieve or even outperform our 19.5 billion -euro cost target for 2019. Therefore we decided to further accelerate our cost reduction programme."
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": "above",
+     "ctx": "risen to more than two million per day at times. In March, we saw over three times the volume of online securities orders compared to the same time"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "zwei",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "-Transaktionen von 10 Billionen Dollar pro Jahr ab und sind damit weltweit die Nummer zwei 6. Nein, wir b ieten diese Technologie seit dem vergangenen Herbst auch"
+    },
+    "en": null
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "6",
+     "total": 6,
+     "unit": null,
+     "q": null,
+     "ctx": "Billionen Dollar pro Jahr ab und sind damit weltweit die Nummer zwei 6. Nein, wir b ieten diese Technologie seit dem vergangenen Herbst auch"
+    },
+    "en": {
+     "raw": "5",
+     "total": 5,
+     "unit": null,
+     "q": null,
+     "ctx": "Autobahn FX trading platform, making us the No. 2 clearer in the world 5; we’ve also been offering this technology to our clients in the form of"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "6",
+     "total": 6,
+     "unit": null,
+     "q": null,
+     "ctx": "6. Nein, wir b ieten diese Technologie seit dem vergangenen Herbst auch als 6 Quelle: Euromoney 2019 Foreign Exchange Survey mobile App an. Das heißt:"
+    },
+    "en": {
+     "raw": "5",
+     "total": 5,
+     "unit": null,
+     "q": null,
+     "ctx": "been offering this technology to our clients in the form of a mobile 5 Source: Euromoney 2019 Foreign Exchange Survey app since autumn last"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2021-ceo",
+  "de_count": 139,
+  "en_count": 147,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2020",
+     "total": 2020,
+     "unit": null,
+     "q": null,
+     "ctx": "because we reported a pre-tax profit of more than 1 billion euros in 2020, started 2021 with the best quarter for seven years and have a dividend"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "reported a pre-tax profit of more than 1 billion euros in 2020, started 2021 with the best quarter for seven years and have a dividend for our shareholders"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "seven",
+     "total": 7,
+     "unit": null,
+     "q": null,
+     "ctx": "than 1 billion euros in 2020, started 2021 with the best quarter for seven years and have a dividend for our shareholders in sight again. No, it"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "40",
+     "total": 40000000000,
+     "unit": "EUR",
+     "q": "above",
+     "ctx": "wirtschaftlichen Fortschritt – so haben wir vergangenes Jahr Kredite über 40 Milliarden Euro an Unternehmen vergeben.  Wir vernetzen Firmen in aller"
+    },
+    "en": {
+     "raw": "40",
+     "total": 40000000000,
+     "unit": "EUR",
+     "q": "approx",
+     "ctx": "year;  We finance investments in economic progress - so we granted about 40 billion euros in business loans last year;  We connect companies around"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "medium",
+    "de": {
+     "raw": "85",
+     "total": 85,
+     "unit": "%",
+     "q": null,
+     "ctx": "Und genau das haben wir geschafft: Nach diesen sechs Quartalen lagen 85 Prozent der finanziellen Belastungen des Umbaus hinter uns – 85 Prozent"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2020",
+     "total": 2020,
+     "unit": null,
+     "q": null,
+     "ctx": "2022 erwartet hatten. Daher haben wir beim Investorentag im Dezember 2020 den Startschuss für unsere dritte Phase gegeben – eine Phase nachhaltiger"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "1",
+     "total": 1000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "than three years. And we achieved our target of reducing adjusted costs 1 to 19.5 billion euros last year. This means annual costs were nearly 4.5"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "4.5",
+     "total": 4500000000,
+     "unit": "EUR",
+     "q": "almost",
+     "ctx": "to 19.5 billion euros last year. This means annual costs were nearly 4.5 billion euros lower than in 2017.  We are controlling our risks with"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "unserer geschäftlichen Aufstellung und unseres exzellenten Risikomanagements: Wir 1 ohne Transformationskosten und erstattungsfähige Ausgaben für das Hedg"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "benefiting from. The positive trend continued into the first quarter of 2021. And in the face of single, high impact events, we also proved that we"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "slightly higher today than back then. One reason for this is b ecause our 1 excluding transformation charges and expenses eligible for reimbursement"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "Beobachtungsliste für eine mögliche Heraufstufung des Ratings gesetzt. Alle drei Agenturen haben dabei ausdrücklich auf die Fortschritte in unserer Strategie"
+    },
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": "above",
+     "ctx": "bank: our Additional Tier 1 capita l instruments issue was more than four times oversubscribed while pricing was favourable for us.  Our employees"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "Baustellen können wir heute sagen: Wir sind weiter, als wir das Mitte 2 019 für die jetzige Phase erwartet hatten. Trotz einer Pandemie, die uns"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "medium",
+    "de": {
+     "raw": "019",
+     "total": 19,
+     "unit": null,
+     "q": null,
+     "ctx": "Baustellen können wir heute sagen: Wir sind weiter, als wir das Mitte 2 019 für die jetzige Phase erwartet hatten. Trotz einer Pandemie, die uns alle"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "made more progress in this phase than we expected back in the summer of 2019. Despite a pandemic, which obviously came upon us all unexpectedly, we"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "operational resilience. This trend continued in the first quarter of 2021. We reported a quarterly pr ofit for the Group of 1.6 billion euros before"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "on tangible equity is almost 11 percent, which takes us above our goal for 2022. At the same time, we managed to grow our revenues to 7.2 billion eu"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "medium",
+    "de": {
+     "raw": "7,2",
+     "total": 7.2,
+     "unit": null,
+     "q": null,
+     "ctx": "gegenüber dem bereits guten Vorjahresquartal noch einmal um 14 Prozent auf 7,2 Milliard en Euro steigern. Das ist der höchste Wert seit vier Jahren,"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "7.2",
+     "total": 7200000000,
+     "unit": null,
+     "q": null,
+     "ctx": "goal for 2022. At the same time, we managed to grow our revenues to 7.2 billion eu ros in Q1 2021, a 14 percent increase on what was already a"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "same time, we managed to grow our revenues to 7.2 billion eu ros in Q1 2021, a 14 percent increase on what was already a very strong Q1 2020. That"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2020",
+     "total": 2020,
+     "unit": null,
+     "q": null,
+     "ctx": "in Q1 2021, a 14 percent increase on what was already a very strong Q1 2020. That is the highest level for four years, despite the fact that we have"
+    }
+   },
+   {
+    "type": "scale",
+    "severity": "high",
+    "de": {
+     "raw": "fünf",
+     "total": 5,
+     "unit": null,
+     "q": null,
+     "ctx": "Steuern auf das materielle Eigenkapital an. Und wir wollen über die Zeit fünf Milli arden Euro an Sie ausschütten, liebe Aktionärinnen und Aktionäre"
+    },
+    "en": {
+     "raw": "5",
+     "total": 5000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "post -tax return on tangible equity of 8 percent; and we want to pay out 5 billion euros to you, our shareholders, over time, starting from next"
+    }
+   },
+   {
+    "type": "scale",
+    "severity": "high",
+    "de": {
+     "raw": "25",
+     "total": 25,
+     "unit": null,
+     "q": null,
+     "ctx": "vergangenen Jahr versprochen haben. 46 Milliarden Euro waren es 2020, 25 weitere Milliarden allein im ersten Quartal dieses Jahres. Hinweis: Dieser"
+    },
+    "en": {
+     "raw": "25",
+     "total": 25000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "billion euros of sustainable finance and investments in 2020 and another 25 billion euros on top just in the first quarter of 2021. Please note:"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "2020 and another 25 billion euros on top just in the first quarter of 2021. Please note: this section will be updated following Deutsche Bank’s"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2020",
+     "total": 2020,
+     "unit": null,
+     "q": null,
+     "ctx": "our shareholders. Conclusion That was our report for the financial year 2020. As you can see, we have worked hard to be able to stand here before you"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "zwei",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "sich diese Ziele nicht über Nacht erreichen lassen, indem wir einen oder zwei Hebel umlegen. Es brauchte einen klaren Plan:  Einen Plan, um unsere"
+    },
+    "en": null
+   }
+  ]
+ },
+ {
+  "pair": "agm-2022-ceo",
+  "de_count": 135,
+  "en_count": 135,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "zwölf",
+     "total": 12,
+     "unit": null,
+     "q": null,
+     "ctx": "Bank Hauptversammlung 2022 Liebe Aktionärinnen und Aktionäre, als wir vor zwölf Monaten virtuell zu unserer Hauptversammlung zusammenkamen, befanden wir"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "Zwölf",
+     "total": 12,
+     "unit": null,
+     "q": null,
+     "ctx": "intakt hielten, dass sie derartige Probleme gemeinsam angehen wollte. Zwölf Monate später befinden wir uns in einer Krise von ganz neuer Dimension."
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "last year. We are confident of generating up to 27 billion euros for 2022. — We continued to be disciplined on costs. Our adjusted costs were"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "11",
+     "total": 11,
+     "unit": null,
+     "q": null,
+     "ctx": "über Liquiditäts- und Redetext Christian Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 Refinanzierungspolster,"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Liquiditäts- und Redetext Christian Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 Refinanzierungspolster, die die aufsichtsrechtlichen"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 Refinanzierungspolster, die die aufsichtsrechtlichen Vorgaben weit übertreffen."
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "11",
+     "total": 11,
+     "unit": null,
+     "q": null,
+     "ctx": "that a Text of the speech Christian Sewing published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 German corporation has"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "a Text of the speech Christian Sewing published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 German corporation has invested"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 German corporation has invested significantly in a wind farm itself in"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "vier",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "Kolleginnen und Kollegen, sind das Herz der Deutschen Bank. Und nach vier Jahren als Vorstandsvorsitzender unserer Bank weiß ich noch viel besser"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2018",
+     "total": 2018,
+     "unit": null,
+     "q": null,
+     "ctx": "and soul of Deutsche Bank. Since becoming CEO of our bank back in April 2018, I know now more than ever how much we can rely on you all. The loyalty"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "than a decade, we finally made tangible progress on ratings when all three leading global rating agencies upgraded their ratings for our bank last"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "mehr als einem Jahrzehnt endlich wieder sichtbar punkten können. Alle drei führenden Agenturen haben ihre Bonitätsnoten für unsere Bank im vergangenen"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "11",
+     "total": 11,
+     "unit": null,
+     "q": null,
+     "ctx": "Nachsteuerergebnis Redetext Christian Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 von 1,2 Milliarden Euro"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Nachsteuerergebnis Redetext Christian Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 von 1,2 Milliarden Euro erzielt, mehr"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 von 1,2 Milliarden Euro erzielt, mehr als in irgendeinem Quartal seit"
+    },
+    "en": null
+   },
+   {
+    "type": "qualifier",
+    "severity": "low",
+    "de": {
+     "raw": "vier",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "Und wenn wir den Beitrag zum europäischen Rettungsfonds gleichmäßig auf vier Quartale verteilen würden, wären es sogar über 11 Prozent. Damit lagen"
+    },
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": "above",
+     "ctx": "distribute our contribution to the European Single Resolution Fund evenly over four quarters, it would even be above 11 percent. So we are already above the"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "disclosure, the environment for our 70 percent cost-income ratio target for 2022 is more challenging. We presented our plans for 2023 onwards at our Investor"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "ratio target for 2022 is more challenging. We presented our plans for 2023 onwards at our Investor Deep Dive in March. We are again very ambitious"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "11",
+     "total": 11,
+     "unit": null,
+     "q": null,
+     "ctx": "2019: Text of the speech Christian Sewing published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 — Our Corporate Bank"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "2019: Text of the speech Christian Sewing published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 — Our Corporate Bank is increasingly"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "especially in the area of sustainable and alternative investments. With these four businesses, we see excellent prospects for growing faster than the banking"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "wachsen als der Bankenmarkt insgesamt. Im Schnitt erwarten wir bis zum Jahr 2025 ein Ertragswachstum von 3,5 bis 4,5 Prozent pro Jahr. Diese Prognose beruht"
+    },
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 — Our Corporate Bank is increasingly benefiting from the strategic growth"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "forecast is based on the assumption that we will gain market share in all four businesses and benefit from the more favourable interest rate environment,"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "11",
+     "total": 11,
+     "unit": null,
+     "q": null,
+     "ctx": "Wachstum investieren. Redetext Christian Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 Wir sind fest davon überzeugt:"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "investieren. Redetext Christian Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 Wir sind fest davon überzeugt: Wir"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Sewing vorab veröffentlicht am 11. Mai 2022 Deutsche Bank Hauptversammlung 2022 Wir sind fest davon überzeugt: Wir können unser Kapital noch gewinnbringender"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "a post-tax return on tangible equity of more than 10 percent by the end of 2025. We anticipate that this would be the first time we would be earning our"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "Herausforderungen gegenüber, bei denen sie unseren Rat wollen. Dabei stechen drei Themen hervor: Über die geopolitischen und makroökonomischen Unsicherheiten"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "Three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "are facing a multitude of major challenges where they want our advice. Three issues stand out: I have already described the geopolitical and macroeconomic"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "100",
+     "total": 100000000000,
+     "unit": "EUR",
+     "q": "atleast",
+     "ctx": "Jahres erreichen. Vom nächsten Jahr an erwarten wir Jahr für Jahr mindestens 100 Milliarden Euro zusätzlich. Unser Anspruch ist es, eine der weltweit führenden"
+    },
+    "en": {
+     "raw": "100",
+     "total": 100000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "of this year. From next year, we expect to add at least an additional 100 billion euros every year. Text of the speech Christian Sewing published"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2024-ceo",
+  "de_count": 100,
+  "en_count": 102,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "a predecessor institution of our bank – a letter written in 1899. Since then, our two companies have been working closely together. Pretty much exactly 100"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "ESG investments worth 64 billion euros. Overall, and including the first quarter of 2024, we are now at a volume of 300 billion euros since the beginning of 2020."
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "300",
+     "total": 300000000000,
+     "unit": "EUR",
+     "q": "above",
+     "ctx": "Jahres eingerechnet, seit Anfang 2020 auf ein Gesamtvolumen von mehr als 300 Milliarden Euro. Gleichzeitig haben wir unsere eigenen Richtlinien und"
+    },
+    "en": {
+     "raw": "300",
+     "total": 300000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "Overall, and including the first quarter of 2024, we are now at a volume of 300 billion euros since the beginning of 2020. At the same time, we have expanded"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "Wirtschaft und Gesellschaft zu gehen. Nachdem wir im März 2023 auf unserem 2. Nachhaltigkeitstag unsere Gesamtstrategie vorgestellt hatten, war die"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "already been launched, we remain true to this commitment. With these two steps, we want to return 1.6 billion euros of capital to shareholders"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2025-ceo",
+  "de_count": 82,
+  "en_count": 82,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "5,4",
+     "total": 5400000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "ausschütten. Insgesamt kommen wir seit 2022 nunmehr auf kumulierte Ausschüttungen von 5,4 Milliarden Euro. Wie geplant soll dieser Wert für die Geschäftsjahre 2021"
+    },
+    "en": {
+     "raw": "5.4",
+     "total": 5400000000,
+     "unit": "EUR",
+     "q": "atleast",
+     "ctx": "unchanged. Overall, this brings us to cumulative distributions of at least 5.4 billion euros since 2022. As planned, this figure is expected to rise"
+    }
+   }
+  ]
+ }
+]

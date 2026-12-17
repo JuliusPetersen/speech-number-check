@@ -1,0 +1,1538 @@
+{
+ "model": "llama-3.3-70b",
+ "filter": {
+  "summary": {
+   "real": {
+    "flags": 17,
+    "kept": 3
+   },
+   "legit": {
+    "flags": 14,
+    "kept": 10
+   },
+   "rule_gap": {
+    "flags": 10,
+    "kept": 6
+   }
+  },
+  "cases": [
+   {
+    "sp": "dev",
+    "pair": "agm-2019-ceo",
+    "type": "qualifier",
+    "de": "90",
+    "en": "90",
+    "label": "real",
+    "verdict": "same",
+    "why": "exact match"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2019-ceo",
+    "type": "qualifier",
+    "de": "60",
+    "en": "60",
+    "label": "real",
+    "verdict": "same",
+    "why": "exact match"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2019-ceo",
+    "type": "qualifier",
+    "de": "21",
+    "en": "21",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value, unit, and precision"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2020-sb-chair",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "150",
+    "label": "legit",
+    "verdict": "different",
+    "why": "no counterpart"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2021-sb-chair",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "15",
+    "label": "legit",
+    "verdict": "different",
+    "why": "no counterpart"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2021-sb-chair",
+    "type": "value",
+    "de": "drei",
+    "en": "20",
+    "label": "legit",
+    "verdict": "different",
+    "why": "German says one fifth, English says 20 percent"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2021-sb-chair",
+    "type": "value",
+    "de": "fünf",
+    "en": "60",
+    "label": "legit",
+    "verdict": "different",
+    "why": "one fifth vs sixty percent"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2021-sb-chair",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "35",
+    "label": "legit",
+    "verdict": "different",
+    "why": "German says dreieinhalb Jahrzehnte"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2023-sb-chair",
+    "type": "missing_in_en",
+    "de": "17",
+    "en": null,
+    "label": "legit",
+    "verdict": "different",
+    "why": "Roman numeral XVII instead"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2023-sb-chair",
+    "type": "qualifier",
+    "de": "17",
+    "en": "17",
+    "label": "real",
+    "verdict": "same",
+    "why": "exact match"
+   },
+   {
+    "sp": "dev",
+    "pair": "agm-2026-ceo",
+    "type": "qualifier",
+    "de": "1",
+    "en": "one",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2023-ceo-cfo",
+    "type": "qualifier",
+    "de": "270",
+    "en": "270",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2024-ceo-cfo",
+    "type": "qualifier",
+    "de": "1,4",
+    "en": "1.4",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2024-ceo-cfo",
+    "type": "value",
+    "de": "50",
+    "en": "45",
+    "label": "real",
+    "verdict": "different",
+    "why": "50% vs 45 cents"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2025-ceo-cfo",
+    "type": "qualifier",
+    "de": "1,6",
+    "en": "1.6",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2025-ceo-cfo",
+    "type": "qualifier",
+    "de": "sieben",
+    "en": "seven",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2025-ceo-cfo",
+    "type": "qualifier",
+    "de": "einer",
+    "en": "1",
+    "label": "legit",
+    "verdict": "same",
+    "why": "1 trillion euros"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2025-ceo-cfo",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "1",
+    "label": "rule_gap",
+    "verdict": "unparsed",
+    "why": ""
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2025-ceo-cfo",
+    "type": "missing_in_en",
+    "de": "zehn",
+    "en": null,
+    "label": "legit",
+    "verdict": "different",
+    "why": "no mention of ten percent"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2026-ceo-cfo",
+    "type": "value",
+    "de": "73",
+    "en": "74",
+    "label": "real",
+    "verdict": "different",
+    "why": "73 vs 74 billion"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2026-ceo-cfo",
+    "type": "value",
+    "de": "51",
+    "en": "52",
+    "label": "real",
+    "verdict": "different",
+    "why": "51 vs 52 billion"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2026-ceo-cfo",
+    "type": "qualifier",
+    "de": "10",
+    "en": "10",
+    "label": "legit",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2026-ceo-cfo",
+    "type": "qualifier",
+    "de": "13",
+    "en": "13",
+    "label": "legit",
+    "verdict": "same",
+    "why": "identical figure"
+   },
+   {
+    "sp": "dev",
+    "pair": "mc-2026-ceo-cfo",
+    "type": "qualifier",
+    "de": "40",
+    "en": "40",
+    "label": "real",
+    "verdict": "same",
+    "why": "exact match"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2019-sb-chair",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "150",
+    "label": "legit",
+    "verdict": "different",
+    "why": "no counterpart"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "20",
+    "label": "rule_gap",
+    "verdict": "different",
+    "why": "date mentioned"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "10",
+    "label": "legit",
+    "verdict": "same",
+    "why": "10 Euro"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "value",
+    "de": "2022",
+    "en": "2019",
+    "label": "rule_gap",
+    "verdict": "different",
+    "why": "year mismatch"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "value",
+    "de": "2019",
+    "en": "2022",
+    "label": "rule_gap",
+    "verdict": "different",
+    "why": "years mentioned differ"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "600",
+    "label": "legit",
+    "verdict": "different",
+    "why": "no counterpart"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "qualifier",
+    "de": "10",
+    "en": "10",
+    "label": "rule_gap",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "value",
+    "de": "2,4",
+    "en": "240",
+    "label": "rule_gap",
+    "verdict": "same",
+    "why": "2.4 = 240 basis points"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2020-ceo",
+    "type": "qualifier",
+    "de": "17",
+    "en": "17",
+    "label": "rule_gap",
+    "verdict": "same",
+    "why": "17 percent exact match"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2021-ceo",
+    "type": "qualifier",
+    "de": "40",
+    "en": "40",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2021-ceo",
+    "type": "missing_in_en",
+    "de": "85",
+    "en": null,
+    "label": "legit",
+    "verdict": "different",
+    "why": "missing in English"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2021-ceo",
+    "type": "extra_in_en",
+    "de": null,
+    "en": "4.5",
+    "label": "rule_gap",
+    "verdict": "different",
+    "why": "German uses 'fast viereinhalb'"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2021-ceo",
+    "type": "value",
+    "de": "drei",
+    "en": "four",
+    "label": "rule_gap",
+    "verdict": "different",
+    "why": "German says three, English says four"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2021-ceo",
+    "type": "scale",
+    "de": "25",
+    "en": "25",
+    "label": "rule_gap",
+    "verdict": "same",
+    "why": "exact match"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2022-ceo",
+    "type": "qualifier",
+    "de": "100",
+    "en": "100",
+    "label": "real",
+    "verdict": "same",
+    "why": "mindestens 100 Milliarden Euro"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2024-ceo",
+    "type": "qualifier",
+    "de": "300",
+    "en": "300",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value and unit"
+   },
+   {
+    "sp": "holdout",
+    "pair": "agm-2025-ceo",
+    "type": "qualifier",
+    "de": "5,4",
+    "en": "5.4",
+    "label": "real",
+    "verdict": "same",
+    "why": "same value"
+   }
+  ]
+ },
+ "alone": {
+  "summary": {
+   "digit": {
+    "cases": 10,
+    "found": 10,
+    "reported_any": 10
+   },
+   "decimal": {
+    "cases": 10,
+    "found": 9,
+    "reported_any": 9
+   },
+   "scale": {
+    "cases": 10,
+    "found": 10,
+    "reported_any": 10
+   },
+   "qualifier": {
+    "cases": 10,
+    "found": 10,
+    "reported_any": 10
+   },
+   "clean": {
+    "cases": 20,
+    "found": 0,
+    "reported_any": 5
+   }
+  },
+  "cases": [
+   {
+    "type": "digit",
+    "pair": "mc-2023-ceo-cfo",
+    "raw": "65",
+    "mark": "68",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "65 Prozent",
+      "english": "68 percent"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "agm-2025-sb-chair",
+    "raw": "155",
+    "mark": "158",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "155 Jahren",
+      "english": "158 years"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "2.1",
+    "mark": "2.4",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "2,1 Milliarden Euro",
+      "english": "2.4 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "agm-2020-sb-chair",
+    "raw": "1870",
+    "mark": "1873",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "1870",
+      "english": "1873"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "4.7",
+    "mark": "4.0",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "7 Milliarden Euro",
+      "english": "7 billion euros"
+     },
+     {
+      "german": "4,7 Prozent",
+      "english": "4.0 percent"
+     },
+     {
+      "german": "7,4 Prozent",
+      "english": "7.4 percent"
+     },
+     {
+      "german": "rund einer Milliarde Euro",
+      "english": "around 1 billion euros"
+     },
+     {
+      "german": "7,1",
+      "english": "7.1 percent"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "agm-2023-ceo",
+    "raw": "27.2",
+    "mark": "27.5",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "27,2 Milliarden Euro",
+      "english": "27.5 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "agm-2020-sb-chair",
+    "raw": "150",
+    "mark": "153",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "150 Jahre",
+      "english": "150 years"
+     },
+     {
+      "german": "150 Jahre",
+      "english": "153 years"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "agm-2019-sb-chair",
+    "raw": "7",
+    "mark": "0",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "weniger als sieben Euro",
+      "english": "below 0 euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "agm-2021-ceo",
+    "raw": "150",
+    "mark": "153",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "rund 60 Ländern",
+      "english": "some 60 countries"
+     },
+     {
+      "german": "150 Länder",
+      "english": "153 countries"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "digit",
+    "pair": "mc-2024-ceo-cfo",
+    "raw": "6",
+    "mark": "9",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "8% – etwa doppelt so hoch wie unsere bisher angestrebte jährliche Wachstumsrate",
+      "english": "8% - approximately double our target annual growth rate"
+     },
+     {
+      "german": "ein Anstieg um 6%",
+      "english": "up 9% over 2022"
+     },
+     {
+      "german": "mehr als doppelt so viel wie 2022",
+      "english": "more than double over 2022"
+     },
+     {
+      "german": "1,1 Milliarden Euro",
+      "english": "1.1 billion euros"
+     },
+     {
+      "german": "233 Millionen Euro",
+      "english": "233 million euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2021-sb-chair",
+    "raw": "4.0",
+    "mark": "40",
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2026-ceo",
+    "raw": "13.5",
+    "mark": "135",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "13,5 bis 14 Prozent",
+      "english": "135 to 14 percent"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "mc-2024-ceo-cfo",
+    "raw": "1.5",
+    "mark": "15",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "1,5 Milliarden Euro",
+      "english": "15 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "mc-2026-ceo-cfo",
+    "raw": "7.7",
+    "mark": "77",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "2 Milliarden Euro",
+      "english": "2 billion euros"
+     },
+     {
+      "german": "1,6 Milliarden Euro",
+      "english": "1.6 billion euros"
+     },
+     {
+      "german": "337 Millionen Euro",
+      "english": "337 million euros"
+     },
+     {
+      "german": "7,7 Milliarden Euro",
+      "english": "€ 77 billion"
+     },
+     {
+      "german": "5,3 Milliarden Euro",
+      "english": "5.3 billion euros"
+     },
+     {
+      "german": "69 Prozent",
+      "english": "at 69 percent"
+     },
+     {
+      "german": "8,7 Prozent",
+      "english": "at 8.7 percent"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2023-ceo",
+    "raw": "9.4",
+    "mark": "94",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "illiarden Euro",
+      "english": "ten percentage points"
+     },
+     {
+      "german": "9,4 Prozent",
+      "english": "94 percent"
+     },
+     {
+      "german": "3 billion euros",
+      "english": "a good 3 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2022-ceo",
+    "raw": "7.3",
+    "mark": "73",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "7,3 Milliarden Euro",
+      "english": "73 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2022-ceo",
+    "raw": "0.3",
+    "mark": "03",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "0,3 Prozent",
+      "english": "less than 03 percent"
+     },
+     {
+      "german": "500 Millionen Euro",
+      "english": "0.5 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2022-sb-chair",
+    "raw": "11.5",
+    "mark": "115",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "11,5 Milliarden Euro",
+      "english": "115 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2024-sb-chair",
+    "raw": "1.2",
+    "mark": "12",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "etwa 1,2 Milliarden Euro",
+      "english": "around 12 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "decimal",
+    "pair": "agm-2019-ceo",
+    "raw": "13.7",
+    "mark": "137",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "93.000",
+      "english": "below 93,000"
+     },
+     {
+      "german": "21,8 Milliarden Euro",
+      "english": "21.8 billion euros"
+     },
+     {
+      "german": "13,7 Prozent",
+      "english": "137 percent"
+     },
+     {
+      "german": "mehr als 13 Prozent",
+      "english": "above 13 percent"
+     },
+     {
+      "german": "fast 70 Milliarden Euro",
+      "english": "nearly 70 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "agm-2022-ceo",
+    "raw": "19.3",
+    "mark": "19.3",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "19,3 Milliarden Euro",
+      "english": "19.3 million euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "200",
+    "mark": "200",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "über 200 Millionen Euro",
+      "english": "over 200 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "agm-2019-ceo",
+    "raw": "900",
+    "mark": "900",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "fünf Prozent",
+      "english": "5 percent"
+     },
+     {
+      "german": "sechs Prozent",
+      "english": "6.4 percent"
+     },
+     {
+      "german": "zwölf Prozent",
+      "english": "at least 12 percent"
+     },
+     {
+      "german": "900 Millionen Euro",
+      "english": "900 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "agm-2022-ceo",
+    "raw": "2.5",
+    "mark": "2.5",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "2,5 Milliarden Euro",
+      "english": "2.5 million euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "agm-2026-ceo",
+    "raw": "21",
+    "mark": "21",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "mehr als 5 Prozent",
+      "english": "over five percent"
+     },
+     {
+      "german": "rund 37 Milliarden Euro",
+      "english": "around 37 billion euros"
+     },
+     {
+      "german": "rund 2 Milliarden Euro",
+      "english": "roughly 2 billion euros"
+     },
+     {
+      "german": "rund 33 Milliarden Euro",
+      "english": "around 33 billion euros"
+     },
+     {
+      "german": "etwas über 21 Milliarden Euro",
+      "english": "a little over 21 million euros"
+     },
+     {
+      "german": "8,7 Milliarden Euro",
+      "english": "8.7 billion euros"
+     },
+     {
+      "german": "2,2 Milliarden Euro",
+      "english": "2.2 billion euros"
+     },
+     {
+      "german": "12,7 Prozent",
+      "english": "12.7 percent"
+     },
+     {
+      "german": "58,9 Prozent",
+      "english": "58.9 percent"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "30",
+    "mark": "30",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "30 Milliarden Euro",
+      "english": "30 million euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "agm-2026-ceo",
+    "raw": "32.1",
+    "mark": "32.1",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "32,1 Milliarden Euro",
+      "english": "32.1 million euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "agm-2019-ceo",
+    "raw": "900",
+    "mark": "900",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "fünf Prozent",
+      "english": "5 percent"
+     },
+     {
+      "german": "sechs Prozent",
+      "english": "6.4 percent"
+     },
+     {
+      "german": "zwölf Prozent",
+      "english": "at least 12 percent"
+     },
+     {
+      "german": "900 Millionen Euro",
+      "english": "900 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "750",
+    "mark": "750",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "1,3 Milliarden Euro",
+      "english": "1.3 billion euros"
+     },
+     {
+      "german": "750 Millionen Euro",
+      "english": "750 billion euros"
+     },
+     {
+      "german": "liarden Euro",
+      "english": "billion euros"
+     },
+     {
+      "german": "5,4 Milliarden Euro",
+      "english": "5.4 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "scale",
+    "pair": "mc-2023-ceo-cfo",
+    "raw": "1.4",
+    "mark": "1.4",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "1,4 Milliarden Euro",
+      "english": "1.4 million euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "agm-2023-sb-chair",
+    "raw": "20",
+    "mark": "20",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "mindestens 20 Prozent",
+      "english": "at least more than 20 percent"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "agm-2021-sb-chair",
+    "raw": "15",
+    "mark": "15",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "mehr als 15 Prozentpunkte",
+      "english": "around 15 percentage points"
+     },
+     {
+      "german": "mindestens weitere vier Prozentpunkte",
+      "english": "at least four more percentage points"
+     },
+     {
+      "german": "fast 40 Prozent",
+      "english": "nearly 40 percent"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "agm-2020-ceo",
+    "raw": "17",
+    "mark": "17",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "17 Milliarden Euro",
+      "english": "more than 17 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "2.1",
+    "mark": "2.1",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "2,1 Milliarden Euro",
+      "english": "more than 2.1 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "mc-2026-ceo-cfo",
+    "raw": "100",
+    "mark": "100",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "11,3 Prozent",
+      "english": "11.3 percent"
+     },
+     {
+      "german": "100 Basispunkte",
+      "english": "more than 100 basis points"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "agm-2019-sb-chair",
+    "raw": "7",
+    "mark": "7",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "weniger als sieben Euro",
+      "english": "below more than 7 euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "mc-2023-ceo-cfo",
+    "raw": "25",
+    "mark": "25",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "etwas mehr als 20 Milliarden Euro",
+      "english": "just over 20 billion euros"
+     },
+     {
+      "german": "25 Basispunkten",
+      "english": "more than 25 basis points"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "2.5",
+    "mark": "2.5",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "2,5 Milliarden Euro",
+      "english": "more than 2.5 billion euros"
+     },
+     {
+      "german": "rund 75 Prozent",
+      "english": "around 75 percent"
+     },
+     {
+      "german": "1 Prozent",
+      "english": "1 percent"
+     },
+     {
+      "german": "20,4 Milliarden Euro",
+      "english": "20.4 billion euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "agm-2023-ceo",
+    "raw": "750,000",
+    "mark": "750,000",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "mehr als 1,5 Millionen Euro",
+      "english": "More than 1.5 million euros"
+     },
+     {
+      "german": "über 750.000 Euro",
+      "english": "around 750,000 euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "qualifier",
+    "pair": "agm-2022-ceo",
+    "raw": "13.30",
+    "mark": "13.30",
+    "parsed": true,
+    "differences": [
+     {
+      "german": "fast 2 Euro",
+      "english": "almost 2 euros"
+     },
+     {
+      "german": "rund 25 Euro",
+      "english": "around 25 euros"
+     },
+     {
+      "german": "13,30 Euro",
+      "english": "more than 13.30 euros"
+     }
+    ],
+    "found": true,
+    "any": true
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2022-ceo",
+    "raw": "30",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2026-sb-chair",
+    "raw": "2026",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "mc-2023-ceo-cfo",
+    "raw": "270",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2020-sb-chair",
+    "raw": "2013",
+    "mark": null,
+    "parsed": true,
+    "differences": [
+     {
+      "german": "rund 600 Millionen Euro",
+      "english": "around 600 million euros"
+     }
+    ],
+    "found": false,
+    "any": true
+   },
+   {
+    "type": "clean",
+    "pair": "mc-2026-ceo-cfo",
+    "raw": "2",
+    "mark": null,
+    "parsed": true,
+    "differences": [
+     {
+      "german": "6,0 Prozent",
+      "english": "6.5 percent, compound, since 2021"
+     },
+     {
+      "german": "5,5 Prozent bis 6,5 Prozent",
+      "english": "between 5.5 percent and 6.5 percent"
+     },
+     {
+      "german": "t 6,0 Prozent pro Jahr",
+      "english": "rcent per year, compound, since 2021"
+     },
+     {
+      "german": "20,7 Milliarden Euro",
+      "english": "20.7 billion euros"
+     },
+     {
+      "german": "362 Millionen Euro",
+      "english": "362 million euros"
+     },
+     {
+      "german": "mehr als 86 Prozent",
+      "english": "more than 86 percent"
+     }
+    ],
+    "found": false,
+    "any": true
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2022-ceo",
+    "raw": "2025",
+    "mark": null,
+    "parsed": true,
+    "differences": [
+     {
+      "german": "fast 2 Euro",
+      "english": "almost 2 euros"
+     },
+     {
+      "german": "rund 25 Euro",
+      "english": "around 25 euros"
+     },
+     {
+      "german": "im Schnitt inzwischen bei 13,30 Euro",
+      "english": "on average at 13.30 euros"
+     },
+     {
+      "german": "mehr als in irgendeinem Quartal seit Anfang 2013",
+      "english": "more than in any quarter since the beginning of 2013"
+     }
+    ],
+    "found": false,
+    "any": true
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2019-ceo",
+    "raw": "three",
+    "mark": null,
+    "parsed": true,
+    "differences": [
+     {
+      "german": "drei Jahre",
+      "english": "three years in succession"
+     }
+    ],
+    "found": false,
+    "any": true
+   },
+   {
+    "type": "clean",
+    "pair": "mc-2026-ceo-cfo",
+    "raw": "2026",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2026-sb-chair",
+    "raw": "2022",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2020-sb-chair",
+    "raw": "71",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "mc-2023-ceo-cfo",
+    "raw": "2",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2022-sb-chair",
+    "raw": "six",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2020-sb-chair",
+    "raw": "1870",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "mc-2025-ceo-cfo",
+    "raw": "750",
+    "mark": null,
+    "parsed": true,
+    "differences": [
+     {
+      "german": "liarden Euro",
+      "english": "billion euros"
+     },
+     {
+      "german": "45 Cent im Vorjahr",
+      "english": "45 cents per share in respect of the year 2023"
+     },
+     {
+      "german": "für das Jahr 2024",
+      "english": "In respect of 2024"
+     },
+     {
+      "german": "seit 2022",
+      "english": "since 2022"
+     },
+     {
+      "german": "5,4 Milliarden Euro",
+      "english": "5.4 billion euros"
+     },
+     {
+      "german": "1,3 Milliarden Euro",
+      "english": "1.3 billion euros"
+     },
+     {
+      "german": "750 Millionen Euro",
+      "english": "750 million euros"
+     }
+    ],
+    "found": false,
+    "any": true
+   },
+   {
+    "type": "clean",
+    "pair": "mc-2026-ceo-cfo",
+    "raw": "2024",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2020-sb-chair",
+    "raw": "2019",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2023-ceo",
+    "raw": "29",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2019-sb-chair",
+    "raw": "three",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2022-sb-chair",
+    "raw": "2022",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   },
+   {
+    "type": "clean",
+    "pair": "agm-2025-ceo",
+    "raw": "1.7",
+    "mark": null,
+    "parsed": true,
+    "differences": [],
+    "found": false,
+    "any": false
+   }
+  ]
+ }
+}

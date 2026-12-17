@@ -62,7 +62,7 @@ const QUALIFIERS = {
   ],
 };
 // "über fünf Jahre" and "over five years" describe a period, not "more than"
-const OF_BEFORE = /(?:rückkauf|rückkaufs|programm|programms|anleihe|kredit|auftrag|vertrag|vergleich|zahlung|summe|volumen|betrag|scheck|zusage|investition)\s+über $/iu;
+const OF_BEFORE = /(?:rückkauf|rückkaufs|programm|programms|anleihe|kredit|kredite|auftrag|aufträge|vertrag|verträge|vergleich|zahlung|zahlungen|summe|volumen|betrag|scheck|zusage|investition|investitionen|anleihen)\s+über $/iu;
 const PERIOD_AFTER = /^(?:years?|months?|decades?|Jahre[n]?|Monate[n]?|Jahrzehnte[n]?)\b/iu;
 
 const WORDS = {
