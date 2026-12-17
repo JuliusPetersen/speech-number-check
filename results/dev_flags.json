@@ -1,0 +1,1976 @@
+[
+ {
+  "pair": "agm-2019-ceo",
+  "de_count": 83,
+  "en_count": 86,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "Unternehmens- und Investmentbank ist die Transaktionsbank – die Nummer 1 bei Euro-Zahlungen weltweit. Wir wickeln mehr als fünf Prozent des weltweiten"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "five",
+     "total": 5,
+     "unit": null,
+     "q": null,
+     "ctx": "billion euros of client assets under management, and ranks among the top five in Europe. Those are just a few facts and figures which demonstrate that"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2018",
+     "total": 2018,
+     "unit": null,
+     "q": null,
+     "ctx": "was to lay the foundations for the next phase that began at the end of 2018. In ‘phase two’, it’s about transformation and growth. If we look back"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "2018, we had already achieved our target for end-2019.  In our other two business divisions we have also reached our targets: we successfully floated"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "zuletzt deshalb sind wir nun auf einem guten Weg zu unserem Kostenziel für 2019, das wir noch einmal verschärft haben: Dieses Jahr sollen die bereinigten Kosten"
+    },
+    "en": null
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "90",
+     "total": 90,
+     "unit": "%",
+     "q": "almost",
+     "ctx": "Rechtsrisiken erheblich reduziert. Von den 20 Fällen, auf die 2016 fast 90 Prozent unserer Rückstellungen für Rechtstreitigkeiten entfielen, sind"
+    },
+    "en": {
+     "raw": "90",
+     "total": 90,
+     "unit": "%",
+     "q": null,
+     "ctx": "reduced litigation risks considerably. Of the 20 cases which accounted for 90 percent of our provisions for litigation risk at the beginning of 2016, 19"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2018",
+     "total": 2018,
+     "unit": null,
+     "q": null,
+     "ctx": "since 2014 - generating net income of 341 million euros for the full year 2018. We were also able to improve our pre-tax profit slightly compared to"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "profitable again. And we remain on track this year: In the first quarter of 2019 we performed despite a difficult market environment. We improved our net"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2018",
+     "total": 2018,
+     "unit": null,
+     "q": null,
+     "ctx": "Aktionäre. Kosten Beginnen wir beim Thema Kosten. Nach dem Erfolg von 2018 müssen wir nun den Umbau noch grundsätzlicher angehen. Hier müssen wir"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "move things along faster. Here’s a first example: in recent weeks we merged the two building societies, earlier than planned. Now, we’ll fast-track further"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "we’ll fast-track further projects – for example the integration of the two corporate centres. At the same time we are already launching our growth"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "wir nach wie vor eine sehr starke Position – zum Beispiel als Nummer 1 bei Euro-Zahlungen weltweit. Diese Position wollen wir nun ausbauen. Genau"
+    },
+    "en": null
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "60",
+     "total": 60,
+     "unit": null,
+     "q": null,
+     "ctx": "für diesen Geschäftsbereich haben wir unser globales Netzwerk, sind in 60 Ländern vertreten – und daran, meine Damen und Herren, werden wir auch"
+    },
+    "en": {
+     "raw": "60",
+     "total": 60,
+     "unit": null,
+     "q": "approx",
+     "ctx": "this business that we have our global network, we’re represented in some 60 countries – and we don’t intend to change that. And no other business creates"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "21",
+     "total": 21000000000,
+     "unit": "EUR",
+     "q": "above",
+     "ctx": "stabil. All diese starken Bereiche haben vergangenes Jahr insgesamt mehr als 21 Milliarden Euro an verlässlichen, wiederkehrenden Erträgen erzielt. Das"
+    },
+    "en": {
+     "raw": "21",
+     "total": 21000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "areas. Last year, these strong and stable businesses together contributed 21 billion euros in relatively stable, recurring revenues. That’s around"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2020-sb-chair",
+  "de_count": 36,
+  "en_count": 37,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "150",
+     "total": 150,
+     "unit": null,
+     "q": null,
+     "ctx": "new strategy builds on precisely these roots. Deutsche Bank’s vision 150 years ago was to be a global Hausbank for its domestic economy. And that’s"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "million euros in protecting the bank against non - financial risks – that’s three times the amount we invested back in 2013. You can read more about that"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "low",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "Ihnen Theodor Weimer für die Wahl in den Aufsichtsrat vor. Er ist seit drei Jahrzehnten in der Fina nzbranche tätig, hat große Erfahrung im Kapitalmarkt-,"
+    },
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": "above",
+     "ctx": "Theodor Weimer. He has worked in the financial industry for more than three decades and has a lot of experience in the capital markets business, in"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "über Jahre unseren Prüfungsausschuss souverän leitete und im Sommer 2019 ausgeschieden ist . Es waren schwierige Jahre des Übergangs und der Veränderungen,"
+    },
+    "en": null
+   }
+  ]
+ },
+ {
+  "pair": "agm-2021-sb-chair",
+  "de_count": 49,
+  "en_count": 50,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "21",
+     "total": 21,
+     "unit": null,
+     "q": null,
+     "ctx": "Der Klimaschutz gilt zu Recht als die größte Aufgabe der Menschheit im 21. Jahrhundert. Klimaneutralität im Jahr 2050 ist die richtige Vision –"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "15",
+     "total": 15,
+     "unit": null,
+     "q": null,
+     "ctx": "investors. Especially as the loose monetary policy worldwide over the last 15 years has sent investment assets to record highs. According t o a report"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": "above",
+     "ctx": "vom Kapitalmarkt. In den Vereinigten Staaten sind es dagegen mehr als drei von fünf US -Dollar. Und auch der Markt für Eigenkapital ist dort ein"
+    },
+    "en": {
+     "raw": "20",
+     "total": 20,
+     "unit": "%",
+     "q": null,
+     "ctx": "astonishingly little has changed during the last 25 years: in Europe not even 20 percent of corporate funding is raised on the capital market. In the US,"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "fünf",
+     "total": 5,
+     "unit": null,
+     "q": null,
+     "ctx": "Kapitalmarkt. In den Vereinigten Staaten sind es dagegen mehr als drei von fünf US -Dollar. Und auch der Markt für Eigenkapital ist dort ein viel größerer"
+    },
+    "en": {
+     "raw": "60",
+     "total": 60,
+     "unit": "%",
+     "q": "above",
+     "ctx": "capital market. In the US, by contrast, this proportion is more than 60 percent. And each time we use products that conquered the global market"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "35",
+     "total": 35,
+     "unit": null,
+     "q": null,
+     "ctx": "extremely grateful to him for all he achieved for Deutsche Bank in his 35 -year tenure. A fter Christian Sewing became CEO in April 2018, Frank"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2022-sb-chair",
+  "de_count": 79,
+  "en_count": 78,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "vergangenen Dekade war. Ein Jahr, in dem der umfassende Umbau unserer Bank seit 2019 erstmals deutlich Früchte getragen hat. Dies konnten wir dann auch im"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2012",
+     "total": 2012,
+     "unit": null,
+     "q": null,
+     "ctx": "verringern würden und gleichzeitig für diese viel kleinere Bilanz als 2012 heute sogar mehr Kapital vorhalten müssen als damals? — … und dass"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "ten",
+     "total": 10,
+     "unit": null,
+     "q": null,
+     "ctx": "Supervisory Board had four committees and a total of 25 meetings. Last year, ten years later, the Supervisory Board and its eight committees – more than"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "six",
+     "total": 6,
+     "unit": null,
+     "q": null,
+     "ctx": "and we have significantly improved in terms of diversity. Today, of the six individuals who chair our different committees, three of those are women. Of"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "diversity. Today, of the six individuals who chair our different committees, three of those are women. Of course, we have always attached great importance"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "sechs",
+     "total": 6,
+     "unit": null,
+     "q": null,
+     "ctx": "dabei auch in Sachen Diversität deutlich verbessert: Wir haben heute sechs verschiedene Ausschussvorsitzende, drei davon sind Frauen. Natürlich haben"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "verbessert: Wir haben heute sechs verschiedene Ausschussvorsitzende, drei davon sind Frauen. Natürlich haben wir stets großen Wert darauf gelegt,"
+    },
+    "en": null
+   }
+  ]
+ },
+ {
+  "pair": "agm-2023-ceo",
+  "de_count": 90,
+  "en_count": 94,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "transformation in July 2019 and defined our goals, we gave ourselves three and a half years to achieve these. Back then, we plotted a course, which"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "zwei",
+     "total": 2,
+     "unit": null,
+     "q": "above",
+     "ctx": "verdoppelt. Gemeinsam mit der Vermögensverwaltung standen sie im vergangenen Jahr für gut zwei Drittel der Gewinne. Das sind Zahlen, auf die ich sehr stolz bin. Zahlen,"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "only does this far exceed the 25 billion euro target we set ourselves three and a half years ago for 2022; our revenues are also a good two billion"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "goals for 2025 last year – goals which I presented to you here at the 2022 Annual General Meeting. Based on the success of 2022 and what was another"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "even more: • We now expect to be able to increase revenues in the next two years at a stronger rate than previously assumed. This year alone, we"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "and have been building up in-house expertise. In 2022, we achieved our 2025 goal of facilitating 200 billion euros in sustainable investments and"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2023-sb-chair",
+  "de_count": 35,
+  "en_count": 33,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "8",
+     "total": 8,
+     "unit": null,
+     "q": null,
+     "ctx": "Aufsichtsrats finden Sie im Geschäftsbericht der Bank auf den Seiten römisch 8 bis 17. Veränderungen im Vorstand Zu den wichtigsten Aufgaben des Aufsichtsrats"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "medium",
+    "de": {
+     "raw": "17",
+     "total": 17,
+     "unit": null,
+     "q": null,
+     "ctx": "finden Sie im Geschäftsbericht der Bank auf den Seiten römisch 8 bis 17. Veränderungen im Vorstand Zu den wichtigsten Aufgaben des Aufsichtsrats"
+    },
+    "en": null
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "17",
+     "total": 17,
+     "unit": null,
+     "q": "approx",
+     "ctx": "Amerika-Chefin Christiana Riley die Deutsche Bank verlassen. Nach rund 17 Jahren in unserem Haus und drei Jahren im Vorstand hat sie sich entschieden,"
+    },
+    "en": {
+     "raw": "17",
+     "total": 17,
+     "unit": null,
+     "q": null,
+     "ctx": "Meeting, our Americas CEO, Christiana Riley, will leave Deutsche Bank. After 17 years in our bank and three years on the Management Board, she has decided"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2024-sb-chair",
+  "de_count": 18,
+  "en_count": 19,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "Shareholders, Ladies and Gentlemen, Welcome to our Annual General Meeting 2024. It is a particular pleasure for me to welcome you here for the second"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "agm-2025-sb-chair",
+  "de_count": 23,
+  "en_count": 23,
+  "placeholders": [],
+  "flags": []
+ },
+ {
+  "pair": "agm-2026-ceo",
+  "de_count": 114,
+  "en_count": 113,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "1",
+     "total": 1000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "übertreffen wir. Mit der vorgeschlagenen Dividende und dem Aktienrückkauf über 1 Milliarde Euro, den wir im Februar gestartet haben, kommen wir auf 8,5"
+    },
+    "en": {
+     "raw": "one",
+     "total": 1000000000,
+     "unit": "EUR",
+     "q": "above",
+     "ctx": "exceed that. With this proposed dividend and the share buyback of over one billion euros, which we launched in February, we will reach 8.5 billion"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "2025 haben wir dafür mehr als 1 Milliarde Euro investiert. Von 2019 bis 2025 waren es insgesamt über 7 Milliarden Euro. Langjährige Maßnahmen, um Defizite"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2026",
+     "total": 2026,
+     "unit": null,
+     "q": null,
+     "ctx": "the first step in this direction this year, with expected revenues for 2026 of around 33 billion euros and noninterest expenses a little over 21 billion euros. We"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2026",
+     "total": 2026,
+     "unit": null,
+     "q": null,
+     "ctx": "efficiencies of around two billion euros. And with the first quarter of 2026 behind us, we see even greater potential. This is not least due to rapid"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2026",
+     "total": 2026,
+     "unit": null,
+     "q": null,
+     "ctx": "– von mindestens 900 Milliarden Euro erreichen. Ende des ersten Quartals 2026 standen wir bei 492 Milliarden Euro. 2025 haben wir gute Fortschritte"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "als einen wichtigen Teil ihrer Risikostrategie. Gleichzeitig haben wir 2025 gemeinsam mit unseren Kunden die CO₂ -Emissionen, die wir mit unserem"
+    },
+    "en": null
+   }
+  ]
+ },
+ {
+  "pair": "agm-2026-sb-chair",
+  "de_count": 13,
+  "en_count": 14,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "further strategic development of the bank in the run-up to the November 2025 investor day. In several meetings and in different formats, we engaged"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "low",
+    "de": {
+     "raw": "vier",
+     "total": 4,
+     "unit": null,
+     "q": "above",
+     "ctx": "vorstellen. Auch ich stelle mich heute zur Wiederwahl. Als ich mich vor gut vier Jahren für diese Aufgabe entschieden habe, war für mich eines ausschlaggebend:"
+    },
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "for re-election today. When I decided to take on this role just over four years ago, what mattered to me was that Europe needs a strong, responsible"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "mc-2023-ceo-cfo",
+  "de_count": 226,
+  "en_count": 240,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "to further reductions in costs. Let's start with revenues. Compared to 2021, which was already very good, we were able to grow revenues by another"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "year and is well above the 25 billion euros revenue benchmark we set for 2022 at the beginning of our transformation. At the same time, we maintained"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "management. Transformation targets for the end of 2022 achieved These results show two things: • First, how well we have held up in another challenging year,"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "and • Second, how successful our transformation has been over the past three and a half years. We achieved the key goals we set ourselves in 2019,"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "unsere Nachsteuerrendite auf das materielle Eigenkapital hatten wir für 2022 einen Zielwert von 8 Prozent ausgegeben. Heute haben wir eine Eigenkapitalrendite"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "When we look back at what we planned and what we have achieved after three and a half years of transformation, our success is your success! Looking"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "Prioritäten entlang bewegen, die wir uns 2019 gesetzt hatten: Priorität Nummer 1 war der Ausstieg aus nicht-strategischen Geschäftsfeldern und Aktivitäten,"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "potential. In 2022, both divisions have achieved double-digit Priority number 1 was the exit from non-strategic business areas and activities, and here"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "remained above our target of 12.5 percent in every quarter of the past three and a half years and it only fell slightly below 13 percent twice in that"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "1",
+     "total": 1,
+     "unit": null,
+     "q": null,
+     "ctx": "fact that regulatory changes during this period negatively impacted our CET 1 ratio, as did the costs of our transformation. We offset these effects"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "too early to make any statements on volume and timing for buybacks in 2023. We are optimistic, however, that the uncertainties will further diminish"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "low",
+    "de": {
+     "raw": "vier",
+     "total": 4,
+     "unit": null,
+     "q": "above",
+     "ctx": "positive Rückmeldungen. In den vergangenen 18 Monaten konnten wir uns über vier Hochstufungen durch führende Ratingagenturen freuen. Zuletzt hat Moody’s"
+    },
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "other positive reactions, too. In the past 18 months, we have received four upgrades from leading rating agencies. Most recently, in October last"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Christian, and a warm welcome from my side! I would like to discuss our 2022 financial results in more detail. Profit before tax As Christian mentioned,"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Christian mentioned, pre-tax profit was 5.6 billion euros for the year 2022, up 65% over 2021. Despite the headwinds in the global economy, we delivered"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "of this profit growth, starting with revenues. Revenues Revenues in 2022 grew 7% year on year, to over 27 billion euros. As a result, we have increased"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "vier",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "unsicheren wirtschaftlichen Umfeld besonders gut unterstützen können. Jeder unserer vier starken Geschäftsbereiche trug zu diesem Ertragswachstum seit 2019 bei. Kostenentwicklung Parallel"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "Adjusted costs ex-transformation charges and bank levies were flat to 2021, but down 3% if adjusted for FX movements. We achieved these reductions"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "war in Ukraine. Provision for credit losses was 1.2 billion euros in 2022, higher than in the more favorable economic conditions of 2021, but still"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "euros in 2022, higher than in the more favorable economic conditions of 2021, but still contained, at 25 basis points of average loans, in line with"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "270",
+     "total": 270,
+     "unit": "bp",
+     "q": "approx",
+     "ctx": "Änderungen. Beide Faktoren zusammen haben unsere Kapitalquote um rund 270 Basispunkte geschmälert. Diese Effekte konnten wir jedoch ausgleichen"
+    },
+    "en": {
+     "raw": "270",
+     "total": 270,
+     "unit": "bp",
+     "q": "above",
+     "ctx": "regulation. Together, these impacts have had a negative impact of over 270 basis points on our CET1 ratio. However, these impacts have been offset"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "in deposit growth and a 9 billion euro increase in average loans during 2022, contributed to 39% growth in net interest income, while fee and commission income"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "Bank. We also attracted net new business volumes of 41 billion euros in 2022, including 30 billion euros of net inflows into assets under management"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "five",
+     "total": 5,
+     "unit": null,
+     "q": "above",
+     "ctx": "Private Bank delivered profit before tax of 2 billion euros, more than five times higher than in 2021. This was also driven by a reduction of noninterest"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2019",
+     "total": 2019,
+     "unit": null,
+     "q": null,
+     "ctx": "Aktiva für operationelle Risiken heraus, beträgt der Rückgang seit Mitte 2019 sogar 83 Prozent. Darüber hinaus hat die CRU auch die Kosten für den Risikoabbau"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "somit auf 932 Millionen Euro, ein Rückgang von 32 Prozent im Vergleich zu 2021. Gegenüber dem Niveau vor der Transformation hat sie die bereinigten Kosten"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "expect our costs to be essentially flat in absolute terms compared to 2022. And our provisions for credit losses should also be roughly where they"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "mc-2024-ceo-cfo",
+  "de_count": 158,
+  "en_count": 169,
+  "placeholders": [
+   {
+    "type": "placeholder",
+    "severity": "high",
+    "lang": "de",
+    "raw": "-",
+    "start": 32588,
+    "context": "Rückkaufvolumen von 2023. Und wir werden auch die Dividende um 50% auf - Cent je Aktie anheben, wenn die Hauptversammlung im Mai zustimmt. Für"
+   }
+  ],
+  "flags": [
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "vier",
+     "total": 4,
+     "unit": null,
+     "q": "almost",
+     "ctx": "angestrebt. Unser Ertragsmix zeigt, wie weit wir hier gekommen sind: Fast vier Fünftel unserer Erträge stammten im vergangenen Jahr aus Geschäftsfeldern,"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "im vergangenen Jahr wieder ein wesentliches Element. Wir haben diese 2023 sogar aufgestockt, weil wir überzeugt sind, dass wir so unseren Wachstumskurs forcieren"
+    },
+    "en": null
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "sich bereits in Einsparungen niederschlagen. Damit konnten wir bereits 2023 Teile der Investitionen in unsere Geschäftsbereiche gegenfinanzieren."
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "in the global economy. As Christian has indicated, profit growth in 2023 was driven by business growth, with revenues growing significantly ahead"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "1,4",
+     "total": 1400000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "geringer: Im Jahr 2023 betrugen sie rund eine Milliarde Euro, verglichen mit 1,4 Milliarden Euro im Vorjahr. Zweitens: Auch wenn man diese Bewertungsanpassungen"
+    },
+    "en": {
+     "raw": "1.4",
+     "total": 1400000000,
+     "unit": "EUR",
+     "q": "approx",
+     "ctx": "However, in 2023, DTAs were around 1 billion euros, compared to about 1.4 billion euros in 2022. Second, our tax rate, adjusted for these DTA effects,"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "DTAs were around 1 billion euros, compared to about 1.4 billion euros in 2022. Second, our tax rate, adjusted for these DTA effects, was around 32%,"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "rate, adjusted for these DTA effects, was around 32%, up from 24% in 2022, which benefited from a favorable geographical mix of income. Group revenues Revenues"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "revenues Revenues were just under 29 billion euros in 2023, up 6% over 2022 and marking four consecutive years of growth. This is well ahead of our"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "development Noninterest expenses were 21.7 billion euros in 2023, up 6% over 2022. The increase was driven predominantly by nonoperating costs related to"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "euros per quarter. Cost/income ratio Our cost/income ratio was 75% in 2023, in line with 2022, and thus remained nearly 20 percentage points below"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "credit losses Now let me turn to a key dimension of our performance in 2023: our resilience. In 2023, we faced a more challenging credit environment,"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "capital: Our Common Equity Tier 1 or ‘CET1’ ratio was 13.7% at the end of 2023, up from 13.4% at the end of 2022, well ahead of our goal of around 13%"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "zwölf",
+     "total": 12,
+     "unit": null,
+     "q": null,
+     "ctx": "unsere Kernkapitalquote am Jahresende dennoch deutlich höher lag als vor zwölf Monaten. Deutliche Fortschritte verzeichnen wir auch bei der Kapitaleffizienz."
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "primarily by Debt Origination, where revenues were significantly higher in 2023, thanks in large part to a non-repeat of 2022’s mark-to-market losses"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "billion euros. Adjusted for the non-repeat of specific revenue items in 2022, primarily the gain on the sale of our Deutsche Bank Financial Advisors"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "the Private Bank Germany, which delivered revenues 14% higher than in 2022. The International Private Bank delivered growth of 3% if adjusted for"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2022",
+     "total": 2022,
+     "unit": null,
+     "q": null,
+     "ctx": "of 3% if adjusted for the nonrepeat of the specific revenue items in 2022 I just mentioned. Assets under management rose to about 560 billion euros"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "fangen mit den Erträgen an: Wie eben schon gezeigt, haben wir diese seit 2021 im Jahresschnitt um fast 7% gesteigert und damit deutlich stärker als"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2021",
+     "total": 2021,
+     "unit": null,
+     "q": null,
+     "ctx": "compound annual revenue growth of between 5.5% and 6.5% for the years 2021 to 2025. By the end of 2025, this would bring us to a revenue level of"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "annual revenue growth of between 5.5% and 6.5% for the years 2021 to 2025. By the end of 2025, this would bring us to a revenue level of around"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "haben. All dies stimmt uns zuversichtlich, dass wir für die Jahre 2021 bis 2025 ein durchschnittliches jährliches Ertragswachstum von 5,5% bis 6,5% erzielen"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "our strategy in 2023, we are now at an inflection point. In the next two years, we expect costs to decline significantly – both in non-operating"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "network in 2023 and already determined the next steps for this year and 2025. And overall, we have launched a programme to cut around 3,500 roles,"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "track here as well. Higher capital distributions This is important for two reasons: first, with a higher return on tangible equity, we can continue"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "50",
+     "total": 50,
+     "unit": "%",
+     "q": null,
+     "ctx": "über dem Rückkaufvolumen von 2023. Und wir werden auch die Dividende um 50% auf - Cent je Aktie anheben, wenn die Hauptversammlung im Mai zustimmt. Für"
+    },
+    "en": {
+     "raw": "45",
+     "total": 45,
+     "unit": null,
+     "q": null,
+     "ctx": "buyback volume of 2023. And we will also increase the dividend by half to 45 cents per share, provided the Annual General Meeting approves this in"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "mc-2025-ceo-cfo",
+  "de_count": 220,
+  "en_count": 233,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "1,6",
+     "total": 1600000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "dazu beigetragen, dass wir bankweit nun auf ein verwaltetes Vermögen von 1,6 Billionen Euro kommen, mit Rekordwerten in der Privatkundenbank und in"
+    },
+    "en": {
+     "raw": "1.6",
+     "total": 1600000000000,
+     "unit": "EUR",
+     "q": "above",
+     "ctx": "has contributed to the fact that we now have assets under management of more than 1.6 trillion euros across the bank, with record levels both in Private Banking"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "unserer Geschäftsbereiche gleich näher erläutern. Ausschüttungen: Erneuter Anstieg im Jahr 2025, auf Kurs zu Ausschüttungsziel Ehe ich an ihn übergebe, möchte ich aber"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "very closely watching what we do for our shareholders. As in the past two years, I can report good news here. We will propose a dividend of 68 cents"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "sieben",
+     "total": 7000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "haben, haben wir die Erträge damit in jedem Jahr gesteigert, insgesamt um sieben Milliarden Euro. Seit 2021 betrug das Wachstum im Schnitt knapp 6 Prozent"
+    },
+    "en": {
+     "raw": "seven",
+     "total": 7000000000,
+     "unit": "EUR",
+     "q": "approx",
+     "ctx": "launched our transformation of Deutsche Bank in 2019. We have added around seven billion euros in annual revenues since then. Since 2021, revenues have"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "in 2025. Noninterest expenses Noninterest expenses increased to 23 billion euros in 2024. This is due to nonoperating costs, which more than doubled to around"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "before tax for the year was 5.3 billion euros – down from 5.7 billion in 2023. The predominant driver of this development was the action we took to"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "zweiten Halbjahr 2024. Gewinn vor Steuern Unser Vorsteuer-Ergebnis lag 2024 bei 5,3 Milliarden Euro und damit unter den 5,7 Milliarden Euro im Vorjahr. Das"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "our RoTE was 4.7 percent on a reported basis, down from 7.4 percent in 2023. Where does this difference come from? You may recall that in 2023, we"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "billion euros in the fourth quarter. This specific item did not recur in 2024. In addition, the specific litigation items had a considerable impact"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "year. Our cost/income ratio in 2024 was 76 percent, compared to 75 percent in 2023. If adjusted for the specific litigation items, the ratio would have been"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "68 cents per share, up from 45 cents per share in respect of the year 2023 – a payout of 1.3 billion euros. In addition, this morning we announced"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "full-year revenues were slightly down after strong growth of 22 percent in 2023. We saw deposit margins normalise, as we expected, given the interest"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2023",
+     "total": 2023,
+     "unit": null,
+     "q": null,
+     "ctx": "euros for the first time, 115 billion euros higher than at the end of 2023 – also thanks to net inflows of 26 billion euros, which partly reflected"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "einer",
+     "total": 1000000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "Gesamtjahr um 115 Milliarden Euro und übertraf erstmals die Marke von einer Billion Euro – auch dank Nettomittelzuflüssen in Höhe von 26 Milliarden"
+    },
+    "en": {
+     "raw": "1",
+     "total": 1000000000000,
+     "unit": "EUR",
+     "q": "above",
+     "ctx": "up 16 percent to 148 million euros. Assets under management rose above 1 trillion euros for the first time, 115 billion euros higher than at the"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "medium",
+    "de": null,
+    "en": {
+     "raw": "1",
+     "total": 1,
+     "unit": "%",
+     "q": null,
+     "ctx": "with confidence. In the Investment Bank, we planned for revenue growth of 1 to 2 percent on average annually. In fact, the figure was already 3 percent"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "one, because the record level of assets under management we achieved in 2024 will lead to higher management fees, and because we expect continued growth"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "2025 by 2 billion euros and essentially flat adjusted costs compared to 2024. We are now aiming for a cost/income-ratio of less than 65 percent. This"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "medium",
+    "de": {
+     "raw": "zehn",
+     "total": 10,
+     "unit": "%",
+     "q": "above",
+     "ctx": "wie schon erwähnt auf Kurs sind, eine Eigenkapitalrendite von mehr als zehn Prozent zu erreichen – in Erwartung eines Ertragsanstiegs um zwei Milliarden Euro"
+    },
+    "en": null
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "in the years ahead. The Global Hausbank is in high demand Hitting our 2025 targets is by no means the end of our path at Deutsche Bank. A return"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "“Deutsche Bank 3.0” – later this year. But I can explain to you today which two aspects are central to this – and we are already implementing measures to"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "two",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "thing is certain: The more determined and disciplined we are in these two areas, the faster we will move Deutsche Bank forward: - By becoming even"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "creating the scope for a return on tangible equity that clearly exceeds the 2025 target of above 10 percent. - Finally, with discipline in capital deployment,"
+    }
+   }
+  ]
+ },
+ {
+  "pair": "mc-2026-ceo-cfo",
+  "de_count": 238,
+  "en_count": 249,
+  "placeholders": [],
+  "flags": [
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "Ukraine – our CET1 ratio has been above 13 percent in every quarter. For three and a half years, it has even been significantly higher and – as already"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "fourth-quarter performance. Group revenues Group revenues rose 7 percent to 32.1 billion euros in 2025, as already mentioned. With this, we have grown revenues by 6.0 percent"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "well-diversified business mix. Net commission and fee income grew by 5 percent in 2025, in line with our strategy. Net interest income in key segments of the"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "the reason being that some specific litigation items did not recur in 2025, as we put these behind us in 2024. We also reduced adjusted costs, which"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "ratio. With a cost/income ratio of 64 percent, we hit our target for 2025 of below 65 percent. We improved considerably over 2024, when this ratio"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "to 62 percent. As a result, post-tax RoTE improved to 15.3 percent in 2025. Investment Bank The Investment Bank also delivered significant profit"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "percent to 70 percent, and RoTE more than doubled, from 5.1 percent in 2024 to 10.5 percent. In addition, the Private Bank grew assets under management"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "our Global Hausbank delivered strength across the board in 2025. All four businesses delivered an RoTE above our Group target of 10 percent; all"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "73",
+     "total": 73000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "auf 29,1 Prozent. Das verwaltete Vermögen wuchs im Jahresverlauf um 73 Milliarden Euro auf fast 1,1 Billionen Euro. Auch hier entfiel der Großteil"
+    },
+    "en": {
+     "raw": "74",
+     "total": 74000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "29.1 percent. Furthermore, the business grew assets under management by 74 billion euros during the year, to just under 1.1 trillion euros. Most"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "four",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "businesses delivered an RoTE above our Group target of 10 percent; all four have materially improved their cost/income ratio; and all four generated"
+    }
+   },
+   {
+    "type": "value",
+    "severity": "high",
+    "de": {
+     "raw": "51",
+     "total": 51000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "entfiel der Großteil des Wachstums auf Nettomittelzuflüsse, konkret: 51 Milliarden Euro. Zusammenfassend lässt sich sagen: Unsere Globale Hausbank"
+    },
+    "en": {
+     "raw": "52",
+     "total": 52000000000,
+     "unit": "EUR",
+     "q": null,
+     "ctx": "euros during the year, to just under 1.1 trillion euros. Most of this growth, or 52 billion euros, was net new client money. To sum up: our Global Hausbank"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "10",
+     "total": 10,
+     "unit": "%",
+     "q": "above",
+     "ctx": "wachsenden Gewinnen, verbesserter Aufwand-Ertrag-Relation und Renditen über 10 Prozent in jedem Geschäftsbereich. Bevor ich an Christian zurückgebe,"
+    },
+    "en": {
+     "raw": "10",
+     "total": 10,
+     "unit": "%",
+     "q": null,
+     "ctx": "2025. All four businesses delivered an RoTE above our Group target of 10 percent; all four have materially improved their cost/income ratio; and"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": "above",
+     "ctx": "profit before tax was also a record, at 2 billion euros, up by more than three times compared to the fourth quarter of 2024. Post-tax profit was 1.6"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2025",
+     "total": 2025,
+     "unit": null,
+     "q": null,
+     "ctx": "delivered strength across all four businesses in the fourth quarter of 2025. The Corporate Bank raised profits by 66 percent, driven by stable revenues"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "4",
+     "total": 4,
+     "unit": null,
+     "q": null,
+     "ctx": "einer Eigenkapitalrendite nach Steuern von 8,7 Prozent. Geschäftsbereiche im 4. Quartal Erneut haben wir in allen vier Geschäftsbereichen Stärke gezeigt: Die"
+    },
+    "en": null
+   },
+   {
+    "type": "qualifier",
+    "severity": "low",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "und Währungen, und gesunkene Kosten. Der Vorsteuergewinn der Privatkundenbank war drei mal so hoch wie im Vorjahr. Auch hier war das Bild das Gleiche: höhere"
+    },
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": "above",
+     "ctx": "year-on-year cost reductions. The Private Bank’s profit before tax was more than three times higher year on year. Growth in revenues was accompanied by lower"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2024",
+     "total": 2024,
+     "unit": null,
+     "q": null,
+     "ctx": "quarterly result with profit before tax up 73 percent over the same period in 2024. Revenues were up 25 percent, while costs were essentially flat. To sum"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "low",
+    "de": {
+     "raw": "drei",
+     "total": 3,
+     "unit": null,
+     "q": "above",
+     "ctx": "ermöglichen. Zuhause und in der Welt. Beschleunigte Wertschöpfung über drei Hebel Genau deshalb geht es in der nächsten Phase unserer Strategie darum,"
+    },
+    "en": {
+     "raw": "three",
+     "total": 3,
+     "unit": null,
+     "q": null,
+     "ctx": "financial security at home and abroad. Accelerated value creation via three levers This is precisely why the next phase of our strategy is about"
+    }
+   },
+   {
+    "type": "missing_in_en",
+    "severity": "low",
+    "de": {
+     "raw": "Zwei",
+     "total": 2,
+     "unit": null,
+     "q": null,
+     "ctx": "ausbauen. Eine zentrale Rolle in unserer Wachstumsstrategie spielt Deutschland. Zwei Fünftel unseres Wachstums erwarten wir auf unserem Heimatmarkt – weil"
+    },
+    "en": null
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "13",
+     "total": 13,
+     "unit": "%",
+     "q": "above",
+     "ctx": "unseren Händen liegen. Wir wissen aber genau, was wir tun müssen, um über 13 Prozent zu kommen. Wir müssen den Anteil der Geschäfte, die einen positiven"
+    },
+    "en": {
+     "raw": "13",
+     "total": 13,
+     "unit": "%",
+     "q": null,
+     "ctx": "only partly in our hands. We know exactly what we have to do to exceed 13 percent. We must continue to increase the share of businesses that generate"
+    }
+   },
+   {
+    "type": "qualifier",
+    "severity": "medium",
+    "de": {
+     "raw": "40",
+     "total": 40,
+     "unit": "%",
+     "q": null,
+     "ctx": "weiter steigern. In den vergangenen Jahren haben wir ihn bereits auf 40 Prozent verdoppelt, wir wollen aber auf mehr als 70 Prozent kommen. Das"
+    },
+    "en": {
+     "raw": "40",
+     "total": 40,
+     "unit": "%",
+     "q": "approx",
+     "ctx": "positive SVA. In recent years, we have already doubled this share to around 40 percent, but our goal is to reach more than 70 percent. This will once"
+    }
+   },
+   {
+    "type": "extra_in_en",
+    "severity": "low",
+    "de": null,
+    "en": {
+     "raw": "2026",
+     "total": 2026,
+     "unit": null,
+     "q": null,
+     "ctx": "further increase in business volume. We expect our full-year revenues for 2026 to increase to around 33 billion euros and non-interest expenses to come"
+    }
+   }
+  ]
+ }
+]

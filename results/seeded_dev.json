@@ -1,0 +1,2226 @@
+{
+ "split": "dev",
+ "per_type": 3,
+ "summary": {
+  "digit": {
+   "seeded": 40,
+   "flagged": 40,
+   "flagged_medium_or_high": 38
+  },
+  "swap": {
+   "seeded": 42,
+   "flagged": 42,
+   "flagged_medium_or_high": 41
+  },
+  "decimal": {
+   "seeded": 25,
+   "flagged": 25,
+   "flagged_medium_or_high": 25
+  },
+  "scale": {
+   "seeded": 26,
+   "flagged": 26,
+   "flagged_medium_or_high": 26
+  },
+  "qualifier": {
+   "seeded": 34,
+   "flagged": 34,
+   "flagged_medium_or_high": 34
+  },
+  "placeholder": {
+   "seeded": 33,
+   "flagged": 33,
+   "flagged_medium_or_high": 33
+  },
+  "year": {
+   "seeded": 42,
+   "flagged": 41,
+   "flagged_medium_or_high": 36
+  }
+ },
+ "all": {
+  "seeded": 242,
+  "flagged": 241,
+  "flagged_medium_or_high": 233
+ },
+ "results": [
+  {
+   "pair": "agm-2019-ceo",
+   "type": "digit",
+   "raw": "11",
+   "context": "Naturally, we want to be in a position to pay you a higher dividend than the 11 cents per share that we’re once again proposing today. Commerzbank discussions O",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "digit",
+   "raw": "21.8",
+   "context": "more demanding cost target we have set ourselves: to reduce adjusted costs to 21.8 billion euros this year.  At the same time, we didn’t just maintain our",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "digit",
+   "raw": "23",
+   "context": "billion euros in 2018. At 22.8 billion euros we even beat our target of 23 billion euros. And we maintained this trend into the start of 2019. Adjusted",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "swap",
+   "raw": "70",
+   "context": "economics. Today, on this very day, the Federal Republic of Germany is 70 years old. And during this time Deutsche Bank has played an important",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "swap",
+   "raw": "50",
+   "context": "in the not-too-distant future, large platforms in banking will serve 50 or 100 million customers. That’s exactly what we have to aim for. That",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "swap",
+   "raw": "12",
+   "context": "equity was already 6.4 percent in the first quarter. Our aim is at least 12 percent by 2021. The first step on that road is the integration of Deutsche",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "decimal",
+   "raw": "22.8",
+   "context": "reduced our adjusted costs by more than one billion euros in 2018. At 22.8 billion euros we even beat our target of 23 billion euros. And we maintained",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "decimal",
+   "raw": "21.8",
+   "context": "more demanding cost target we have set ourselves: to reduce adjusted costs to 21.8 billion euros this year.  At the same time, we didn’t just maintain our",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "decimal",
+   "raw": "21.8",
+   "context": "more demanding cost target we have set ourselves: to reduce adjusted costs to 21.8 billion euros this year.  At the same time, we didn’t just maintain our",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "scale",
+   "raw": "three",
+   "context": "Tikehau Capital and Zurich Insurance, brought in net new money of more than three billion euros in the first quarter of 2019 alone.  In the US, we have",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "scale",
+   "raw": "22.8",
+   "context": "reduced our adjusted costs by more than one billion euros in 2018. At 22.8 billion euros we even beat our target of 23 billion euros. And we maintained",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "scale",
+   "raw": "300",
+   "context": "and lender in this country. Our German clients trust us with more than 300 billion euros of client assets. In our Private & Commercial Bank we increased",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "qualifier",
+   "raw": "18",
+   "context": "management business achieved a return on tangible equity or ‘RoTE’ of almost 18%. Not least because of this, DWS is part of our plan to boost profitability",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "qualifier",
+   "raw": "21.8",
+   "context": "more demanding cost target we have set ourselves: to reduce adjusted costs to 21.8 billion euros this year.  At the same time, we didn’t just maintain our",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "qualifier",
+   "raw": "three",
+   "context": "Tikehau Capital and Zurich Insurance, brought in net new money of more than three billion euros in the first quarter of 2019 alone.  In the US, we have",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "placeholder",
+   "raw": "6.4",
+   "context": "deposits, loans and assets under management. Return on equity was already 6.4 percent in the first quarter. Our aim is at least 12 percent by 2021. The",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "placeholder",
+   "raw": "13",
+   "context": "end of the first quarter of 2019 is consistent with our target of above 13 percent. We are among the best in our peer group. Our provision for credit",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "placeholder",
+   "raw": "21.8",
+   "context": "more demanding cost target we have set ourselves: to reduce adjusted costs to 21.8 billion euros this year.  At the same time, we didn’t just maintain our",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "year",
+   "raw": "2014",
+   "context": "with our clients. By year end, we reported the first net profit since 2014 - generating net income of 341 million euros for the full year 2018. We",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "year",
+   "raw": "2008",
+   "context": "That wasn’t a given. In the years following the financial crisis, from 2008 until April last year, Deutsche Bank hardly achieved any of its publicly",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2019-ceo",
+   "type": "year",
+   "raw": "2018",
+   "context": "Investment Bank by more than 130 billion euros. This meant that by year-end 2018, we had already achieved our target for end-2019.  In our other two business",
+   "flagged": false,
+   "severity": null,
+   "flag_type": null
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "digit",
+   "raw": "24",
+   "context": "She has held numerous positions in the financial industry during her 24 -year career, in Germany, the UK, Spain, Greece, Switzerland and Luxembourg.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "digit",
+   "raw": "1870",
+   "context": "often emerging even stronger than before. The bank’s foundation back in 1870 as a modest start-up, as we would call it today, in Berlin was to some",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "digit",
+   "raw": "12",
+   "context": "Meeting. So much has happened and our world looks so different compared to 12 months ago. One of the many tangible differences is that our Annual General",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "swap",
+   "raw": "30",
+   "context": "who will start his well -deserved retirement this summer after almost 30 years at Deutsche Bank. We would like to thank Werner for his hard work",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "swap",
+   "raw": "20",
+   "context": "Supervisory Board Deutsche Bank AG Annual General Meeting Frankfurt am Main, 20 May 2020 Text of the speech published in advance on May 12, 2020 The",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "swap",
+   "raw": "12",
+   "context": "society as a whole overcome this situation. In the last major crisis 12 years ago banks were the problem. This time, we can and want to be part",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "scale",
+   "raw": "600",
+   "context": "further progress in both these areas. In 2019 Deutsche Bank invested around 600 million euros in protecting the bank against non - financial risks – that’s",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "qualifier",
+   "raw": "1",
+   "context": "thank firstly the fact that we have slimmed our balance sheet by almost 1 trillion euros in the past eight years and reduced risks accordingly.",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "qualifier",
+   "raw": "1",
+   "context": "thank firstly the fact that we have slimmed our balance sheet by almost 1 trillion euros in the past eight years and reduced risks accordingly.",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "placeholder",
+   "raw": "1",
+   "context": "thank firstly the fact that we have slimmed our balance sheet by almost 1 trillion euros in the past eight years and reduced risks accordingly.",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "placeholder",
+   "raw": "600",
+   "context": "further progress in both these areas. In 2019 Deutsche Bank invested around 600 million euros in protecting the bank against non - financial risks – that’s",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "year",
+   "raw": "2008",
+   "context": "can see how the current measures dwarf even those enormous interventions of 2008. We do not know how far-reaching the economic, political and social changes",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "year",
+   "raw": "2013",
+   "context": "- financial risks – that’s three times the amount we invested back in 2013. You can read more about that in our Annual Report. And please be assured:",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2020-sb-chair",
+   "type": "year",
+   "raw": "2013",
+   "context": "- financial risks – that’s three times the amount we invested back in 2013. You can read more about that in our Annual Report. And please be assured:",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "digit",
+   "raw": "30",
+   "context": "most recently, Werner Steinmüller, who retired last August after almost 30 years at Deutsche Bank – although he may have a very personal interpretation",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "digit",
+   "raw": "15",
+   "context": "the coronavirus pandemic. The debt ratio of OECD states rose by over 15 percentage points in 2020 as a result, and it is forecast to climb by",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "digit",
+   "raw": "30",
+   "context": "most recently, Werner Steinmüller, who retired last August after almost 30 years at Deutsche Bank – although he may have a very personal interpretation",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "swap",
+   "raw": "40",
+   "context": "PricewaterhouseCoopers, institutionally managed assets increased by over 40 percent between 2015 and 2020 – and could grow by a further 30 percent",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "swap",
+   "raw": "40",
+   "context": "PricewaterhouseCoopers, institutionally managed assets increased by over 40 percent between 2015 and 2020 – and could grow by a further 30 percent",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "swap",
+   "raw": "40",
+   "context": "you that Deutsche Bank alone has trimmed its balance sheet by nearly 40 percent over the last nine years. This constitutes the huge sum of more",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "unit"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "decimal",
+   "raw": "4.0",
+   "context": "first factor. Artificial intelligence, machine learning and Industry 4.0 all present huge opportunities. But they also bring enormous risks for",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "scale",
+   "raw": "17",
+   "context": "otherwise? The biggest social bond in history – the European Union’s 17 billion euro SURE bond – could not have been financed via bank balance",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "scale",
+   "raw": "17",
+   "context": "otherwise? The biggest social bond in history – the European Union’s 17 billion euro SURE bond – could not have been financed via bank balance",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "qualifier",
+   "raw": "17",
+   "context": "otherwise? The biggest social bond in history – the European Union’s 17 billion euro SURE bond – could not have been financed via bank balance",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "qualifier",
+   "raw": "40",
+   "context": "PricewaterhouseCoopers, institutionally managed assets increased by over 40 percent between 2015 and 2020 – and could grow by a further 30 percent",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "qualifier",
+   "raw": "30",
+   "context": "by over 40 percent between 2015 and 2020 – and could grow by a further 30 percent by 2025 to nearly 150 trillion dollars. For these assets searching",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "placeholder",
+   "raw": "40",
+   "context": "you that Deutsche Bank alone has trimmed its balance sheet by nearly 40 percent over the last nine years. This constitutes the huge sum of more",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "placeholder",
+   "raw": "150",
+   "context": "2015 and 2020 – and could grow by a further 30 percent by 2025 to nearly 150 trillion dollars. For these assets searching for investment opportunities,",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "placeholder",
+   "raw": "40",
+   "context": "you that Deutsche Bank alone has trimmed its balance sheet by nearly 40 percent over the last nine years. This constitutes the huge sum of more",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "year",
+   "raw": "2020",
+   "context": "PricewaterhouseCoopers, institutionally managed assets increased by over 40 percent between 2015 and 2020 – and could grow by a further 30 percent by 2025 to ne",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "year",
+   "raw": "2019",
+   "context": "this made Fabrizio the perfect choice to join the Management Board in 2019 as Chief Transformation Office r. Now he has assumed Management Board",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2021-sb-chair",
+   "type": "year",
+   "raw": "2015",
+   "context": "Management Board members. In contrast to the radical restructuring in 2015 when we basically replaced the entire Management Board with the exception",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "digit",
+   "raw": "11.5",
+   "context": "investors subscribed to two capital increases with a total volume of 11.5 billion euros. Investors based their decision back then on the business",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "digit",
+   "raw": "11",
+   "context": "year. Text of the speech Paul Achleitner published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 — Overall, after years",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "digit",
+   "raw": "11",
+   "context": "company. Text of the speech Paul Achleitner published in advance on May 11, 2022 Deutsche Bank Annual General Meeting 2022 Three phases I will not",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "swap",
+   "raw": "25",
+   "context": "grown. In 2011, the Supervisory Board had four committees and a total of 25 meetings. Last year, ten years later, the Supervisory Board and its eight committees",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "swap",
+   "raw": "25",
+   "context": "grown. In 2011, the Supervisory Board had four committees and a total of 25 meetings. Last year, ten years later, the Supervisory Board and its eight committees",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "swap",
+   "raw": "25",
+   "context": "grown. In 2011, the Supervisory Board had four committees and a total of 25 meetings. Last year, ten years later, the Supervisory Board and its eight committees",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "decimal",
+   "raw": "11.5",
+   "context": "investors subscribed to two capital increases with a total volume of 11.5 billion euros. Investors based their decision back then on the business",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "scale",
+   "raw": "11.5",
+   "context": "investors subscribed to two capital increases with a total volume of 11.5 billion euros. Investors based their decision back then on the business",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "qualifier",
+   "raw": "11.5",
+   "context": "investors subscribed to two capital increases with a total volume of 11.5 billion euros. Investors based their decision back then on the business",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "qualifier",
+   "raw": "1",
+   "context": "past? — ... that we would reduce Deutsche Bank’s balance sheet by almost 1 trillion euros over the next ten years and at the same time have to hold",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "placeholder",
+   "raw": "1",
+   "context": "past? — ... that we would reduce Deutsche Bank’s balance sheet by almost 1 trillion euros over the next ten years and at the same time have to hold",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "placeholder",
+   "raw": "11.5",
+   "context": "investors subscribed to two capital increases with a total volume of 11.5 billion euros. Investors based their decision back then on the business",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "year",
+   "raw": "2022",
+   "context": "Main, 19 May 2022 Text of the speech published in advance on May 11, 2022 The speech delivered during the Annual General Meeting may deviate from",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "year",
+   "raw": "2012",
+   "context": "would like to say, though, the bank’s own situation was overestimated in 2012. The apparent strength with which Deutsche Bank had emerged from the financial",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2022-sb-chair",
+   "type": "year",
+   "raw": "2011",
+   "context": "figures demonstrate just how much our Supervisory Board has grown. In 2011, the Supervisory Board had four committees and a total of 25 meetings.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "digit",
+   "raw": "12.5",
+   "context": "capital ratio stood at 13.4 percent, well above our minimum target of 12.5 percent; our leverage ratio was 4.6 percent and our liquidity coverage",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "digit",
+   "raw": "7",
+   "context": "beginning of our transformation. Last year, we increased revenues by 7 percent to 27.2 billion euros. Not only does this far exceed the 25 billion",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "digit",
+   "raw": "1.5",
+   "context": "they have donated to numerous charities and to people in need. More than 1.5 million euros were raised for aid to Ukraine alone, in addition to all",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "swap",
+   "raw": "17",
+   "context": "Officer Deutsche Bank AG Annual General Meeting Frankfurt am Main, 17 May 2023 Text of the speech published in advance on May 9, 2023 The",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "swap",
+   "raw": "30",
+   "context": "completely realistic. In 2025, we should be able to convincingly exceed 30 billion euros. Developments in the first quarter have opened up new opportunities",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "swap",
+   "raw": "200",
+   "context": "in-house expertise. In 2022, we achieved our 2025 goal of facilitating 200 billion euros in sustainable investments and financing, which we brought",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "decimal",
+   "raw": "13.4",
+   "context": "the end of the year show: our Common Equity Tier 1 capital ratio stood at 13.4 percent, well above our minimum target of 12.5 percent; our leverage ratio",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "decimal",
+   "raw": "2.5",
+   "context": "than originally planned over the next few years. That would be a saving of 2.5 billion euros in total. By reinvesting the costs saved in our business,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "decimal",
+   "raw": "5.7",
+   "context": "5.6 billion euros, 65 percent higher than in the previous year. And at 5.7 billion euros, our net profit more than doubled. This figure includes",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "scale",
+   "raw": "1.5",
+   "context": "they have donated to numerous charities and to people in need. More than 1.5 million euros were raised for aid to Ukraine alone, in addition to all",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "scale",
+   "raw": "3",
+   "context": "75 percent. Compared to our 2018 baseline, adjusted costs have fallen by a good 3 billion euros. I think that's remarkable, although I can only repeat what",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "scale",
+   "raw": "29",
+   "context": "assumed. This year alone, we consider a figure somewhere in between 28 and 29 billion euros to be completely realistic. In 2025, we should be able to",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "qualifier",
+   "raw": "1.5",
+   "context": "they have donated to numerous charities and to people in need. More than 1.5 million euros were raised for aid to Ukraine alone, in addition to all",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "qualifier",
+   "raw": "65",
+   "context": "results since 2007. Specifically, pretax profit was 5.6 billion euros, 65 percent higher than in the previous year. And at 5.7 billion euros, our",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "qualifier",
+   "raw": "750,000",
+   "context": "this year, our bank – together with its employees – raised more than 750,000 euros in a very short time, which was donated to the Red Cross and Red",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "placeholder",
+   "raw": "27.2",
+   "context": "our transformation. Last year, we increased revenues by 7 percent to 27.2 billion euros. Not only does this far exceed the 25 billion euro target",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "placeholder",
+   "raw": "5.7",
+   "context": "5.6 billion euros, 65 percent higher than in the previous year. And at 5.7 billion euros, our net profit more than doubled. This figure includes",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "placeholder",
+   "raw": "3",
+   "context": "75 percent. Compared to our 2018 baseline, adjusted costs have fallen by a good 3 billion euros. I think that's remarkable, although I can only repeat what",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "year",
+   "raw": "2022",
+   "context": "is especially true for Deutsche Bank. As Alex Wynaendts just outlined, 2022 was – on balance – a most successful year for our bank. That is all the",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "year",
+   "raw": "2018",
+   "context": "been calling for from everyone at Deutsche Bank since I took office in 2018 – it made sense in terms of realigning our business units in the summer",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-ceo",
+   "type": "year",
+   "raw": "2026",
+   "context": "particularly important with companies in the most carbon-intensive sectors. From 2026 onwards, we aim to ensure that at least 90 percent of our clients that",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "digit",
+   "raw": "15",
+   "context": "successful year. Deutsche Bank has achieved its highest net profit in 15 years. We exceeded the key target of our strategy launched in 2019, a return",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "digit",
+   "raw": "9",
+   "context": "am Main, 17 May 2023 Text of the speech published in advance on May 9, 2023 The speech delivered during the Annual General Meeting may deviate",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "digit",
+   "raw": "13.6",
+   "context": "quarter of this year, the Common Equity Tier 1 capital ratio stood at 13.6 percent. And what we on the Supervisory Board are particularly pleased",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "swap",
+   "raw": "59",
+   "context": "Board over the past year. The Supervisory Board and its committees held 59 meetings. In the face of macroeconomic challenges, one of our priorities",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "swap",
+   "raw": "13.6",
+   "context": "quarter of this year, the Common Equity Tier 1 capital ratio stood at 13.6 percent. And what we on the Supervisory Board are particularly pleased",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "swap",
+   "raw": "13.6",
+   "context": "quarter of this year, the Common Equity Tier 1 capital ratio stood at 13.6 percent. And what we on the Supervisory Board are particularly pleased",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "decimal",
+   "raw": "13.6",
+   "context": "quarter of this year, the Common Equity Tier 1 capital ratio stood at 13.6 percent. And what we on the Supervisory Board are particularly pleased",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "qualifier",
+   "raw": "20",
+   "context": "commitment of having a share of women on the Management Board of at least 20 percent. Of course, we are not satisfied with that. The Supervisory Board",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "qualifier",
+   "raw": "13.6",
+   "context": "quarter of this year, the Common Equity Tier 1 capital ratio stood at 13.6 percent. And what we on the Supervisory Board are particularly pleased",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "qualifier",
+   "raw": "five",
+   "context": "2022; for this reason, the so -called Short Term Award was reduced by five percent. Further progress on regulatory issues will continue to be a priority",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "placeholder",
+   "raw": "20",
+   "context": "commitment of having a share of women on the Management Board of at least 20 percent. Of course, we are not satisfied with that. The Supervisory Board",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "placeholder",
+   "raw": "13.6",
+   "context": "quarter of this year, the Common Equity Tier 1 capital ratio stood at 13.6 percent. And what we on the Supervisory Board are particularly pleased",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "placeholder",
+   "raw": "20",
+   "context": "commitment of having a share of women on the Management Board of at least 20 percent. Of course, we are not satisfied with that. The Supervisory Board",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "year",
+   "raw": "2022",
+   "context": "Management Board members. That summarises some of our top priorities in 2022. The detailed report on the work of the Supervisory Board can be found",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "year",
+   "raw": "2022",
+   "context": "the bank's strategy for the coming years. Work of the Supervisory Board in 2022 The Supervisory Board has closely monitored the bank's progress and the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2023-sb-chair",
+   "type": "year",
+   "raw": "2022",
+   "context": "Management Board members. That summarises some of our top priorities in 2022. The detailed report on the work of the Supervisory Board can be found",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "digit",
+   "raw": "12",
+   "context": "new management team for the smooth transition and their hard work over the past 12 months. Under the strong and successful leadership of our CEO Christian",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "digit",
+   "raw": "45",
+   "context": "capital distributions this year and, today, we propose a dividend of 45 cents per share – 50 percent more than last year. Supervisory Board priorities Ladies",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "digit",
+   "raw": "45",
+   "context": "capital distributions this year and, today, we propose a dividend of 45 cents per share – 50 percent more than last year. Supervisory Board priorities Ladies",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "swap",
+   "raw": "50",
+   "context": "distributions this year and, today, we propose a dividend of 45 cents per share – 50 percent more than last year. Supervisory Board priorities Ladies and",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "swap",
+   "raw": "45",
+   "context": "capital distributions this year and, today, we propose a dividend of 45 cents per share – 50 percent more than last year. Supervisory Board priorities Ladies",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "swap",
+   "raw": "50",
+   "context": "distributions this year and, today, we propose a dividend of 45 cents per share – 50 percent more than last year. Supervisory Board priorities Ladies and",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "decimal",
+   "raw": "1.2",
+   "context": "sustainable profitability of our bank. To this end, the bank invested around 1.2 billion euros in 2023 and hired around 1,000 experts worldwide. Significant",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "scale",
+   "raw": "1.2",
+   "context": "sustainable profitability of our bank. To this end, the bank invested around 1.2 billion euros in 2023 and hired around 1,000 experts worldwide. Significant",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "qualifier",
+   "raw": "1.2",
+   "context": "sustainable profitability of our bank. To this end, the bank invested around 1.2 billion euros in 2023 and hired around 1,000 experts worldwide. Significant",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "qualifier",
+   "raw": "50",
+   "context": "distributions this year and, today, we propose a dividend of 45 cents per share – 50 percent more than last year. Supervisory Board priorities Ladies and",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "placeholder",
+   "raw": "1.2",
+   "context": "sustainable profitability of our bank. To this end, the bank invested around 1.2 billion euros in 2023 and hired around 1,000 experts worldwide. Significant",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "placeholder",
+   "raw": "50",
+   "context": "distributions this year and, today, we propose a dividend of 45 cents per share – 50 percent more than last year. Supervisory Board priorities Ladies and",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "year",
+   "raw": "2023",
+   "context": "more than last year. Supervisory Board priorities Ladies and gentlemen, 2023 was another intense year for the Supervisory Board. In total, the Supervisory",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "year",
+   "raw": "2024",
+   "context": "am Main, 16 May 2024 Text of the speech published in advance on 8 May 2024 The speech delivered during the Annual General Meeting may deviate from",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2024-sb-chair",
+   "type": "year",
+   "raw": "2024",
+   "context": "am Main, 16 May 2024 Text of the speech published in advance on 8 May 2024 The speech delivered during the Annual General Meeting may deviate from",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "digit",
+   "raw": "12",
+   "context": "Meeting. It is a great pleasure for me to greet you again. In the past 12 months, Deutsche Bank has accompanied its clients through challenging",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "digit",
+   "raw": "1",
+   "context": "this strong CFO in good time. Raja Akram will join Deutsche Bank on October 1, 2025 and will join the Management Board from January 1, 2026. Most recently",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "digit",
+   "raw": "55",
+   "context": "year of intensive activity for the Supervisory Board. In total, we held 55 plenary and committee-level meetings, in which we closely monitored the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "swap",
+   "raw": "15",
+   "context": "Meeting Frankfurt am Main, 22 May 2025 Text of the speech published in advance on 15 May 2025 The speech delivered during the Annual General Meeting may deviate",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "swap",
+   "raw": "15",
+   "context": "Meeting Frankfurt am Main, 22 May 2025 Text of the speech published in advance on 15 May 2025 The speech delivered during the Annual General Meeting may deviate",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "swap",
+   "raw": "12",
+   "context": "Meeting. It is a great pleasure for me to greet you again. In the past 12 months, Deutsche Bank has accompanied its clients through challenging",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "year",
+   "raw": "2024",
+   "context": "a moment. Priorities of the Supervisory Board Ladies and Gentlemen, 2024 was also a year of intensive activity for the Supervisory Board. In total,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "year",
+   "raw": "2029",
+   "context": "has renewed Christian Sewing's contract ahead of schedule until April 2029. Christian took over the leadership of the bank in 2018 at a difficult",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2025-sb-chair",
+   "type": "year",
+   "raw": "2025",
+   "context": "Main, 22 May 2025 Text of the speech published in advance on 15 May 2025 The speech delivered during the Annual General Meeting may deviate from",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "digit",
+   "raw": "60",
+   "context": "by up to 95 percent. In the mortgage business, we want to reduce it by 60 percent by 2028, the aim being to make decisions as close to instant as possible. •",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "digit",
+   "raw": "33",
+   "context": "in this direction this year, with expected revenues for 2026 of around 33 billion euros and noninterest expenses a little over 21 billion euros. We",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "digit",
+   "raw": "115,000",
+   "context": "financial literacy initiative \"How money works”, which has reached more than 115,000 school students since 2021; • Our volunteering efforts, in which more",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "swap",
+   "raw": "10.3",
+   "context": "return on tangible equity (RoTE) was back in the double-digit figures at 10.3 percent. This is a special achievement; it is a goal that has always been",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "swap",
+   "raw": "492",
+   "context": "euros. By the end of the first quarter of this year, we were already at 492 billion euros. We made solid progress in 2025, delivering 98 billion euros",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "swap",
+   "raw": "13",
+   "context": "Notably, all four business divisions achieved RoTEs close to or over 13 percent. This gives us momentum and reinforces our confidence. Of course,",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "decimal",
+   "raw": "10.3",
+   "context": "return on tangible equity (RoTE) was back in the double-digit figures at 10.3 percent. This is a special achievement; it is a goal that has always been",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "decimal",
+   "raw": "58.9",
+   "context": "tangible equity reached 12.7 percent, while the cost/income ratio stood at 58.9 percent. This performance put us close to our 2028 target on RoTE, and",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "decimal",
+   "raw": "10.3",
+   "context": "return on tangible equity (RoTE) was back in the double-digit figures at 10.3 percent. This is a special achievement; it is a goal that has always been",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "scale",
+   "raw": "100",
+   "context": "trajectory. Over the past three years, it has recorded net inflows of around 100 billion euros, half of which were in 2025 alone. This is well above the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "scale",
+   "raw": "37",
+   "context": "five percent. This would increase revenues by 5 billion euros to around 37 billion euros by 2028. We expect roughly 2 billion euros of this growth",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "scale",
+   "raw": "7",
+   "context": "than one billion euros here, taking total investments since 2019 to over 7 billion euros. This enabled us to bring long-running remediation measures to",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "qualifier",
+   "raw": "7",
+   "context": "client business, increasing our revenues to 32.1 billion euros. That is 7 percent more than in the previous year. Over five years, our revenues",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "qualifier",
+   "raw": "2",
+   "context": "5 billion euros to around 37 billion euros by 2028. We expect roughly 2 billion euros of this growth to come from the German home market. We",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "qualifier",
+   "raw": "10.3",
+   "context": "return on tangible equity (RoTE) was back in the double-digit figures at 10.3 percent. This is a special achievement; it is a goal that has always been",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "placeholder",
+   "raw": "95",
+   "context": "the time between the first touchpoints and receiving the cash by up to 95 percent. In the mortgage business, we want to reduce it by 60 percent",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "placeholder",
+   "raw": "37",
+   "context": "five percent. This would increase revenues by 5 billion euros to around 37 billion euros by 2028. We expect roughly 2 billion euros of this growth",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "placeholder",
+   "raw": "13.8",
+   "context": "crucial for us. In the first quarter, our Common Equity Tier 1 ratio was 13.8 percent – already including provisions for higher distributions. This",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "year",
+   "raw": "2021",
+   "context": "money works”, which has reached more than 115,000 school students since 2021; • Our volunteering efforts, in which more than 26,000 of our employees",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "year",
+   "raw": "2019",
+   "context": "strategic advantage Let's start with that review and go back even further, to 2019, when we set the course to fundamentally renew Deutsche Bank. We have",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-ceo",
+   "type": "year",
+   "raw": "2019",
+   "context": "strategic advantage Let's start with that review and go back even further, to 2019, when we set the course to fundamentally renew Deutsche Bank. We have",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "digit",
+   "raw": "61",
+   "context": "of our work. Last year, the Supervisory Board and its committees held 61 meetings. That is more than ten percent more than in the previous year. As",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "swap",
+   "raw": "28",
+   "context": "Supervisory Board Deutsche Bank AG Annual General Meeting Frankfurt am Main, 28 May 2026 Text of the speech published in advance on 19 May 2026 The",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "swap",
+   "raw": "19",
+   "context": "Meeting Frankfurt am Main, 28 May 2026 Text of the speech published in advance on 19 May 2026 The speech delivered during the Annual General Meeting may deviate",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "swap",
+   "raw": "19",
+   "context": "Meeting Frankfurt am Main, 28 May 2026 Text of the speech published in advance on 19 May 2026 The speech delivered during the Annual General Meeting may deviate",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "qualifier",
+   "raw": "ten",
+   "context": "Supervisory Board and its committees held 61 meetings. That is more than ten percent more than in the previous year. As always, you can find the detailed",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "year",
+   "raw": "2022",
+   "context": "his contract expires in June 2026. As Chief Financial Officer and, since 2022, also as President, he has made major contributions to the bank’s successful trans",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "year",
+   "raw": "2022",
+   "context": "his contract expires in June 2026. As Chief Financial Officer and, since 2022, also as President, he has made major contributions to the bank’s successful trans",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "agm-2026-sb-chair",
+   "type": "year",
+   "raw": "2029",
+   "context": "the contracts of Claudio de Sanctis and Alexander von zur Mühlen until 2029. This provides a clear and stable foundation for the further development",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "digit",
+   "raw": "10",
+   "context": "to 598 million euros, reflecting this modest decline in revenues and a 10% rise in noninterest expenses. The rise in costs reflected strategic",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "digit",
+   "raw": "2.5",
+   "context": "on year. The Capital Release Unit has reduced adjusted costs by around 2.5 billion euros, more than 75%, compared to pre-transformation levels. As",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "digit",
+   "raw": "9.2",
+   "context": "levies than in the previous year. The Investment Bank’s post-tax RoTE was 9.2%. Private Bank The Private Bank also had a very successful year. Revenues",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "swap",
+   "raw": "43",
+   "context": "from non-strategic activities. The unit reduced leverage exposure by 43% to 22 billion euros in the course of 2022, and that brings us to a total",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "swap",
+   "raw": "65",
+   "context": "mentioned, pre-tax profit was 5.6 billion euros for the year 2022, up 65% over 2021. Despite the headwinds in the global economy, we delivered",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "swap",
+   "raw": "13",
+   "context": "quarter of the past three and a half years and it only fell slightly below 13 percent twice in that period. This was despite the fact that regulatory",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "decimal",
+   "raw": "5.6",
+   "context": "environment. As announced this morning, we closed 2022 with a pre-tax profit of 5.6 billion euros, an increase of 65 percent. We have therefore achieved the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "decimal",
+   "raw": "27.2",
+   "context": "already very good, we were able to grow revenues by another 7 percent to 27.2 billion euros, the highest figure since 2016, even though at that time",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "decimal",
+   "raw": "27.2",
+   "context": "already very good, we were able to grow revenues by another 7 percent to 27.2 billion euros, the highest figure since 2016, even though at that time",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "scale",
+   "raw": "18",
+   "context": "business areas. Rising interest rates and business volume growth, including 18 billion euros in deposit growth and a 9 billion euro increase in average",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "scale",
+   "raw": "4",
+   "context": "of 2022 and to reinforce our internal control systems with a further 4 billion euro investment. Not only have we kept this promise, we have even",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "scale",
+   "raw": "4",
+   "context": "of 2022 and to reinforce our internal control systems with a further 4 billion euro investment. Not only have we kept this promise, we have even",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "qualifier",
+   "raw": "80",
+   "context": "Hausbank, especially in times of high volatility and uncertainty: - More than 80 percent of all revenues generated by the Corporate Bank in 2022 came from",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "qualifier",
+   "raw": "8",
+   "context": "post-tax return on tangible equity, we had set ourselves a target of 8 percent. Today we posted a reported RoTE of 9.4 percent for 2022. Admittedly, this",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "qualifier",
+   "raw": "12.5",
+   "context": "2.1 billion euros, leading to a post-tax return on tangible equity of 12.5%. Profitability was driven not only by growing revenues, but also a 5%",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "placeholder",
+   "raw": "5.6",
+   "context": "environment. As announced this morning, we closed 2022 with a pre-tax profit of 5.6 billion euros, an increase of 65 percent. We have therefore achieved the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "placeholder",
+   "raw": "4",
+   "context": "noninterest expenses. Investment Bank The Investment Bank grew revenues by 4% in 2022. Growth was driven by our Fixed Income & Currencies, or ‘FIC’",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "placeholder",
+   "raw": "75",
+   "context": "touched on this but let me mention the most important figures again. At 75 percent, our cost/income ratio is now 18 percentage points lower than",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "year",
+   "raw": "2021",
+   "context": "distributions to our shareholders totaling 8 billion euros for the years 2021 to 2025. We aim for the payout ratio to rise to 50 percent. These objectives",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "year",
+   "raw": "2025",
+   "context": "following financial targets and ambitions that we want to achieve in 2025 – and today, we are reaffirming these: - An average annual revenue growth",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2023-ceo-cfo",
+   "type": "year",
+   "raw": "2021",
+   "context": "2022, noninterest expenses were 20.4 billion euros, down 5% compared to 2021. Adjusted costs ex-transformation charges and bank levies were flat to",
+   "flagged": true,
+   "severity": "low",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "digit",
+   "raw": "300",
+   "context": "our Deutsche Bank Financial Advisors business in Italy, of more than 300 million euros. Adjusted for these specific items, revenue growth was",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "digit",
+   "raw": "5.5",
+   "context": "we will be able to achieve compound annual revenue growth of between 5.5% and 6.5% for the years 2021 to 2025. By the end of 2025, this would bring",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "digit",
+   "raw": "675",
+   "context": "path: We received approval from our regulator for share repurchases of 675 million euros. This is already 50% higher than the buyback volume of",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "swap",
+   "raw": "10",
+   "context": "terms of revenues and costs, we will achieve our target of more than 10% post-tax return on tangible equity. So, we are clearly on track here",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "swap",
+   "raw": "21.7",
+   "context": "We expect to be able to reduce noninterest expenses from the current 21.7 billion euros to around 20 billion euros per year by 2025 – i.e. to the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "swap",
+   "raw": "32",
+   "context": "in 2022. Second, our tax rate, adjusted for these DTA effects, was around 32%, up from 24% in 2022, which benefited from a favorable geographical mix",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "decimal",
+   "raw": "13.4",
+   "context": "Common Equity Tier 1 or ‘CET1’ ratio was 13.7% at the end of 2023, up from 13.4% at the end of 2022, well ahead of our goal of around 13% for the period through",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "decimal",
+   "raw": "5.7",
+   "context": "before tax Our profit before tax grew for the fourth year in a row to 5.7 billion euros, up 2% year on year, despite the headwinds of a more challenging",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "decimal",
+   "raw": "6.5",
+   "context": "be able to achieve compound annual revenue growth of between 5.5% and 6.5% for the years 2021 to 2025. By the end of 2025, this would bring us to",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "scale",
+   "raw": "20",
+   "context": "reduce noninterest expenses from the current 21.7 billion euros to around 20 billion euros per year by 2025 – i.e. to the level we reached at the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "scale",
+   "raw": "5.7",
+   "context": "before tax Our profit before tax grew for the fourth year in a row to 5.7 billion euros, up 2% year on year, despite the headwinds of a more challenging",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "scale",
+   "raw": "13",
+   "context": "capital outlook. By the end of 2023, we had already delivered around 13 billion of these reductions, roughly halfway to our 2025 target. All",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "qualifier",
+   "raw": "25",
+   "context": "very strong levels of 2022. Origination & Advisory revenues were up 25%, driven primarily by Debt Origination, where revenues were significantly",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "qualifier",
+   "raw": "560",
+   "context": "items in 2022 I just mentioned. Assets under management rose to about 560 billion euros during the year, including 29 billion euros of net inflows",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "qualifier",
+   "raw": "6",
+   "context": "development Noninterest expenses were 21.7 billion euros in 2023, up 6% over 2022. The increase was driven predominantly by nonoperating costs",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "placeholder",
+   "raw": "10",
+   "context": "Bank Financial Advisors business in Italy, underlying revenue growth was 10%, driven by strong revenues in deposit products arising from strong net",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "placeholder",
+   "raw": "700",
+   "context": "Overall, we expect to be able to reduce annual non-operating costs by around 700 million euros by 2025. - We also see further savings potential in adjusted",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "placeholder",
+   "raw": "560",
+   "context": "items in 2022 I just mentioned. Assets under management rose to about 560 billion euros during the year, including 29 billion euros of net inflows",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "year",
+   "raw": "2022",
+   "context": "have a higher capital ratio at the end of the year than at the end of 2022. This gives us leeway for our future path; we’re not just aiming for",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "year",
+   "raw": "2022",
+   "context": "clients, their feedback and their ever-growing need for our services. In 2022, I formulated our ambition to become the leading Global Hausbank in Europe.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2024-ceo-cfo",
+   "type": "year",
+   "raw": "2023",
+   "context": "we have gained over the past few years. This was put to the test in 2023 when the global banking sector suddenly came into focus and markets became",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "digit",
+   "raw": "2.1",
+   "context": "euros, which we announced today. Taken together, we so far aim to distribute 2.1 billion euros to our shareholders this year. And of course we will look",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "digit",
+   "raw": "10",
+   "context": "in January has further strengthened our optimism. Return on equity: 10 percent firmly in sight Based on this forecast, we are also convinced",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "digit",
+   "raw": "420",
+   "context": "provision for credit losses come down by 14 percent compared to 2023, to 420 million euros. This partly reflects the release of provisions during the",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "swap",
+   "raw": "23",
+   "context": "euros in 2025. Noninterest expenses Noninterest expenses increased to 23 billion euros in 2024. This is due to nonoperating costs, which more than",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "swap",
+   "raw": "49",
+   "context": "22 percent to 709 million euros, and assets under management grew by 49 billion euros in those three months alone. Also in Asset Management, we",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "swap",
+   "raw": "75",
+   "context": "total income. That’s exactly how we planned it. At the same time, around 75 percent of revenues last year came from reliable and more predictable",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "decimal",
+   "raw": "1.3",
+   "context": "up from 45 cents per share in respect of the year 2023 – a payout of 1.3 billion euros. In addition, this morning we announced that we have received",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "decimal",
+   "raw": "5.5",
+   "context": "just under 6 percent per year, compound, and within our target range of 5.5-6.5 percent for the period up to 2025. This momentum positions us well",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "decimal",
+   "raw": "5.5",
+   "context": "just under 6 percent per year, compound, and within our target range of 5.5-6.5 percent for the period up to 2025. This momentum positions us well",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "scale",
+   "raw": "55",
+   "context": "more than offset lower deposit revenues. Assets under management rose by 55 billion euros in 2024 to 633 billion euros, their highest-ever level.",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "extra_in_en"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "scale",
+   "raw": "2.6",
+   "context": "exceptionally high nonoperating costs. These more than doubled compared to 2023 to 2.6 billion euros. The main factors for this were: - More than 500 million",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "scale",
+   "raw": "7",
+   "context": "specific litigation issues behind us. Without this, profit before tax would have been 7 billion euros – which we consider to be a more realistic year-on-year",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "qualifier",
+   "raw": "2.5",
+   "context": "that we relented in any way. On the contrary: as James has shown, the 2.5 billion euros in savings that we aimed for remain firmly in view, and",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "qualifier",
+   "raw": "32",
+   "context": "direction here as well. Revenue forecast for 2025: on track to reach 32 billion euros We expect Asset Management to see substantial revenue growth",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "qualifier",
+   "raw": "1",
+   "context": "Private Banking and Asset Management, with the latter breaking through the 1 trillion euro mark for the first time. Since 2019, the Private Bank has increased",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "placeholder",
+   "raw": "49",
+   "context": "22 percent to 709 million euros, and assets under management grew by 49 billion euros in those three months alone. Also in Asset Management, we",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "placeholder",
+   "raw": "30.1",
+   "context": "our business momentum continued to be strong. In 2024, revenues were 30.1 billion euros, up 4 percent over the prior year, despite an environment",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "placeholder",
+   "raw": "62.5",
+   "context": "than 65 percent. This is a bit more than our previous target of below 62.5 percent and reflects the measures we have taken so far along with other",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "year",
+   "raw": "2019",
+   "context": "around a third higher than at the beginning of our transformation in 2019. This is an enormous achievement – especially since, I can only emphasise",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "year",
+   "raw": "2024",
+   "context": "because such additional revenues require additional capacity. In 2023 and 2024, we decided to take on these costs in order to seize opportunities in",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2025-ceo-cfo",
+   "type": "year",
+   "raw": "2022",
+   "context": "different to what we expected at the time – in particular in the years 2022 and 2023. Compared to our competitors, DWS did very well. And the consistently",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "digit",
+   "raw": "4.7",
+   "context": "of 10.3 percent - in line with our target of above 10 percent, and up from 4.7 percent on a reported basis, or 7.1 percent if adjusted for specific litigation",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "digit",
+   "raw": "9.4",
+   "context": "ratio of 58 percent while post-tax RoTE improved to 11.2 percent, up from 9.4 percent in 2024. Private Bank 2025 was a highly successful year for our",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "digit",
+   "raw": "20.3",
+   "context": "also reduced adjusted costs, which exclude these items, by 1 percent to 20.3 billion euros. At the same time, we continued investing in our future. By",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "swap",
+   "raw": "329",
+   "context": "client franchise paid off: deposit volumes were up by 17 billion euros, to 329 billion euros, during 2025. Thanks to cost reductions and lower credit",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "swap",
+   "raw": "13.5",
+   "context": "Tier 1 (CET1) ratio at the end of the year was above our target range of 13.5 to 14 percent. Our capital plan fully covered the regulatory relief that",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "swap",
+   "raw": "32.1",
+   "context": "fourth-quarter performance. Group revenues Group revenues rose 7 percent to 32.1 billion euros in 2025, as already mentioned. With this, we have grown",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "decimal",
+   "raw": "7.1",
+   "context": "tax would still have been up 40 percent year on year. Our post-tax profit was 7.1 billion euros in 2025, roughly double the 2024 result. Return on tangible",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "decimal",
+   "raw": "2.9",
+   "context": "share buyback, this will take total distributions so far this year to 2.9 billion euros – in line with our commitment to a payout ratio of 50 percent",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "decimal",
+   "raw": "2.5",
+   "context": "investing in our future. By the end of 2025, we delivered on our goal of 2.5 billion euros in operational efficiencies over the past three years. We",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "missing_in_en"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "scale",
+   "raw": "2.3",
+   "context": "a highly successful year for our Private Bank: profit before tax was 2.3 billion euros, nearly double the 2024 level. This reflected revenues up",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "scale",
+   "raw": "2.6",
+   "context": "year since the IPO of DWS in 2018. Management fees were up 5 percent to 2.6 billion euros, while performance and transaction fees more than doubled",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "scale",
+   "raw": "33",
+   "context": "volume. We expect our full-year revenues for 2026 to increase to around 33 billion euros and non-interest expenses to come in slightly above 21 billion",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "scale"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "qualifier",
+   "raw": "6",
+   "context": "level. This reflected revenues up 3 percent to 9.7 billion euros, driven by 6 percent growth in Wealth Management, primarily in investment products",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "qualifier",
+   "raw": "6.0",
+   "context": "euros in 2025, as already mentioned. With this, we have grown revenues by 6.0 percent per year, compound, since 2021 – the mid-point of our target range,",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "qualifier",
+   "raw": "15.3",
+   "context": "cost/income ratio to 62 percent. As a result, post-tax RoTE improved to 15.3 percent in 2025. Investment Bank The Investment Bank also delivered significant",
+   "flagged": true,
+   "severity": "medium",
+   "flag_type": "qualifier"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "placeholder",
+   "raw": "21",
+   "context": "33 billion euros and non-interest expenses to come in slightly above 21 billion euros. The very strong start to the year gives us additional confidence. With",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "placeholder",
+   "raw": "7.1",
+   "context": "of above 10 percent, and up from 4.7 percent on a reported basis, or 7.1 percent if adjusted for specific litigation items, in 2024. Cost/income",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "placeholder",
+   "raw": "32",
+   "context": "particularly in nonoperating costs. The Investment Bank grew profits by 32 percent, as revenue growth, notably in FIC markets, was accompanied by",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "placeholder"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "year",
+   "raw": "2025",
+   "context": "increased our revenues by 7 percent to 32.1 billion euros, hitting our 2025 goal. • Second, we continued to reduce costs, bringing the cost/income",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "year",
+   "raw": "2026",
+   "context": "dividend proposal for 2025, we are already at 8.5 billion euros – and 2026 has only just begun. We have achieved all our 2025 goals. We have delivered.",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  },
+  {
+   "pair": "mc-2026-ceo-cfo",
+   "type": "year",
+   "raw": "2021",
+   "context": "grown our revenues to a new level. They are now a quarter higher than in 2021 – an increase of almost seven billion euros. Perhaps more important, we",
+   "flagged": true,
+   "severity": "high",
+   "flag_type": "value"
+  }
+ ]
+}

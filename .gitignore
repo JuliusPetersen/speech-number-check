@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+.cache/
+# Deutsche Bank's PDFs and their full text stay local; scripts/download.sh fetches them from db.com
+data/raw/*.pdf
+data/text/
+proxy/.wrangler/

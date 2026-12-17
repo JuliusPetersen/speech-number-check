@@ -1,0 +1,29 @@
+{
+  "chosen_on": "2026-12-17",
+  "seed": 20261217,
+  "rule": "6 of 19 pairs drawn at random before any result was looked at; agm-2026-ceo always dev (case study)",
+  "holdout": [
+    "agm-2019-sb-chair",
+    "agm-2020-ceo",
+    "agm-2021-ceo",
+    "agm-2022-ceo",
+    "agm-2024-ceo",
+    "agm-2025-ceo"
+  ],
+  "dev": [
+    "agm-2019-ceo",
+    "agm-2020-sb-chair",
+    "agm-2021-sb-chair",
+    "agm-2022-sb-chair",
+    "agm-2023-ceo",
+    "agm-2023-sb-chair",
+    "agm-2024-sb-chair",
+    "agm-2025-sb-chair",
+    "agm-2026-ceo",
+    "agm-2026-sb-chair",
+    "mc-2023-ceo-cfo",
+    "mc-2024-ceo-cfo",
+    "mc-2025-ceo-cfo",
+    "mc-2026-ceo-cfo"
+  ]
+}
